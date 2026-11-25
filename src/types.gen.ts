@@ -93,6 +93,14 @@ export type ApiResponseAngelNumberResponse = {
      * The endpoint response payload
      */
     data: AngelNumberResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -115,28 +123,14 @@ export type ApiResponseAshtakavargaResponse = {
      * The endpoint response payload
      */
     data: AshtakavargaResponse;
-};
-
-/**
- * ApiResponse[AshtottariEndpointResponse]
- */
-export type ApiResponseAshtottariEndpointResponse = {
     /**
-     * Success
+     * Key Labels
      *
-     * True if the request succeeded
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
      */
-    success?: boolean;
-    /**
-     * Message
-     *
-     * Human-readable status message
-     */
-    message?: string;
-    /**
-     * The endpoint response payload
-     */
-    data: AshtottariEndpointResponse;
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -159,6 +153,14 @@ export type ApiResponseAtmakarakaResponse = {
      * The endpoint response payload
      */
     data: AtmakarakaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -181,6 +183,14 @@ export type ApiResponseAyanamshaResponse = {
      * The endpoint response payload
      */
     data: AyanamshaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -203,6 +213,14 @@ export type ApiResponseBusinessNameAnalysisResponse = {
      * The endpoint response payload
      */
     data: BusinessNameAnalysisResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -225,6 +243,14 @@ export type ApiResponseCardOfDayResponse = {
      * The endpoint response payload
      */
     data: CardOfDayResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -247,6 +273,14 @@ export type ApiResponseChaldeanResponse = {
      * The endpoint response payload
      */
     data: ChaldeanResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -269,6 +303,14 @@ export type ApiResponseCharDashaResponse = {
      * The endpoint response payload
      */
     data: CharDashaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -291,6 +333,14 @@ export type ApiResponseChartResponse = {
      * The endpoint response payload
      */
     data: ChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -313,6 +363,14 @@ export type ApiResponseChoghadiyaResponse = {
      * The endpoint response payload
      */
     data: ChoghadiyaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -335,6 +393,14 @@ export type ApiResponseCompositeResponse = {
      * The endpoint response payload
      */
     data: CompositeResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -357,6 +423,14 @@ export type ApiResponseCrystalEntry = {
      * The endpoint response payload
      */
     data: CrystalEntry;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -379,6 +453,14 @@ export type ApiResponseCrystalListResponse = {
      * The endpoint response payload
      */
     data: CrystalListResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -401,6 +483,14 @@ export type ApiResponseCrystalRecommendResponse = {
      * The endpoint response payload
      */
     data: CrystalRecommendResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -423,6 +513,14 @@ export type ApiResponseCrystalsByPlanetResponse = {
      * The endpoint response payload
      */
     data: CrystalsByPlanetResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -445,6 +543,14 @@ export type ApiResponseDailyTransitResponse = {
      * The endpoint response payload
      */
     data: DailyTransitResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -467,6 +573,14 @@ export type ApiResponseDashaEndpointResponse = {
      * The endpoint response payload
      */
     data: DashaEndpointResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -489,6 +603,14 @@ export type ApiResponseDashaTransitsResponse = {
      * The endpoint response payload
      */
     data: DashaTransitsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -511,6 +633,14 @@ export type ApiResponseDashakootResponse = {
      * The endpoint response payload
      */
     data: DashakootResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -533,6 +663,14 @@ export type ApiResponseDigitNumberAnalysisResponse = {
      * The endpoint response payload
      */
     data: DigitNumberAnalysisResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -555,6 +693,14 @@ export type ApiResponseDivisionalResponse = {
      * The endpoint response payload
      */
     data: DivisionalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -577,6 +723,14 @@ export type ApiResponseDoshaEndpointResponse = {
      * The endpoint response payload
      */
     data: DoshaEndpointResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -599,6 +753,14 @@ export type ApiResponseDrawResponse = {
      * The endpoint response payload
      */
     data: DrawResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -621,6 +783,14 @@ export type ApiResponseDreamSymbolListResponse = {
      * The endpoint response payload
      */
     data: DreamSymbolListResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -643,6 +813,14 @@ export type ApiResponseDreamSymbol = {
      * The endpoint response payload
      */
     data: DreamSymbol;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -665,6 +843,14 @@ export type ApiResponseEclipsesResponse = {
      * The endpoint response payload
      */
     data: EclipsesResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -687,6 +873,14 @@ export type ApiResponseFestivalCalendarResponse = {
      * The endpoint response payload
      */
     data: FestivalCalendarResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -709,6 +903,14 @@ export type ApiResponseGemstoneResponse = {
      * The endpoint response payload
      */
     data: GemstoneResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -731,6 +933,14 @@ export type ApiResponseGeocodeResponse = {
      * The endpoint response payload
      */
     data: GeocodeResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -753,6 +963,14 @@ export type ApiResponseGhatChakraResponse = {
      * The endpoint response payload
      */
     data: GhatChakraResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -775,6 +993,14 @@ export type ApiResponseGocharResponse = {
      * The endpoint response payload
      */
     data: GocharResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -797,6 +1023,14 @@ export type ApiResponseHarshaBalaResponse = {
      * The endpoint response payload
      */
     data: HarshaBalaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -819,6 +1053,14 @@ export type ApiResponseHoraResponse = {
      * The endpoint response payload
      */
     data: HoraResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -841,6 +1083,14 @@ export type ApiResponseHoroscopeData = {
      * The endpoint response payload
      */
     data: HoroscopeData;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -863,6 +1113,14 @@ export type ApiResponseIshtaDevtaResponse = {
      * The endpoint response payload
      */
     data: IshtaDevtaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -885,6 +1143,14 @@ export type ApiResponseKpChartResponse = {
      * The endpoint response payload
      */
     data: KpChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -907,6 +1173,14 @@ export type ApiResponseKpRulingPlanetsResponse = {
      * The endpoint response payload
      */
     data: KpRulingPlanetsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -929,6 +1203,14 @@ export type ApiResponseKpSignificatorsResponse = {
      * The endpoint response payload
      */
     data: KpSignificatorsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -951,6 +1233,14 @@ export type ApiResponseKarmicLessonsResponse = {
      * The endpoint response payload
      */
     data: KarmicLessonsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -973,6 +1263,14 @@ export type ApiResponseLalKitabChartResponse = {
      * The endpoint response payload
      */
     data: LalKitabChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -995,6 +1293,14 @@ export type ApiResponseLalKitabRemediesResponse = {
      * The endpoint response payload
      */
     data: LalKitabRemediesResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1017,6 +1323,14 @@ export type ApiResponseLifePathResponse = {
      * The endpoint response payload
      */
     data: LifePathResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1039,6 +1353,14 @@ export type ApiResponseLoShuResponse = {
      * The endpoint response payload
      */
     data: LoShuResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1061,6 +1383,14 @@ export type ApiResponseLuckyNumbersApiResponse = {
      * The endpoint response payload
      */
     data: LuckyNumbersApiResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1083,6 +1413,14 @@ export type ApiResponseMatchmakingResponse = {
      * The endpoint response payload
      */
     data: MatchmakingResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1105,6 +1443,14 @@ export type ApiResponseMaturityNumberResponse = {
      * The endpoint response payload
      */
     data: MaturityNumberResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1127,6 +1473,14 @@ export type ApiResponseMonthlyTransitResponse = {
      * The endpoint response payload
      */
     data: MonthlyTransitResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1149,6 +1503,14 @@ export type ApiResponseMoonPhaseResponse = {
      * The endpoint response payload
      */
     data: MoonPhaseResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1171,6 +1533,14 @@ export type ApiResponseMuhurtaResponse = {
      * The endpoint response payload
      */
     data: MuhurtaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1193,6 +1563,14 @@ export type ApiResponseMyUsageResponse = {
      * The endpoint response payload
      */
     data: MyUsageResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1215,6 +1593,14 @@ export type ApiResponseNakshatraPredictionResponse = {
      * The endpoint response payload
      */
     data: NakshatraPredictionResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1237,6 +1623,14 @@ export type ApiResponseNakshatraProfileResponse = {
      * The endpoint response payload
      */
     data: NakshatraProfileResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1259,6 +1653,14 @@ export type ApiResponseNameCorrectionResponse = {
      * The endpoint response payload
      */
     data: NameCorrectionResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1281,6 +1683,14 @@ export type ApiResponseNameNumberResponse = {
      * The endpoint response payload
      */
     data: NameNumberResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1303,6 +1713,14 @@ export type ApiResponseNatalCrystalResponse = {
      * The endpoint response payload
      */
     data: NatalCrystalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1325,6 +1743,14 @@ export type ApiResponseNatalResponse = {
      * The endpoint response payload
      */
     data: NatalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1347,6 +1773,14 @@ export type ApiResponseNumberMeaningResponse = {
      * The endpoint response payload
      */
     data: NumberMeaningResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1369,6 +1803,14 @@ export type ApiResponseNumerologyProfileResponse = {
      * The endpoint response payload
      */
     data: NumerologyProfileResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1391,6 +1833,14 @@ export type ApiResponsePanchangaCalendarResponse = {
      * The endpoint response payload
      */
     data: PanchangaCalendarResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1413,6 +1863,14 @@ export type ApiResponsePanchangaResponse = {
      * The endpoint response payload
      */
     data: PanchangaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1435,6 +1893,14 @@ export type ApiResponsePapasamyamResponse = {
      * The endpoint response payload
      */
     data: PapasamyamResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1457,6 +1923,14 @@ export type ApiResponsePersonalAngelNumberResponse = {
      * The endpoint response payload
      */
     data: PersonalAngelNumberResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1479,6 +1953,14 @@ export type ApiResponsePersonalCycleResponse = {
      * The endpoint response payload
      */
     data: PersonalCycleResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1501,6 +1983,14 @@ export type ApiResponsePersonalYearResponse = {
      * The endpoint response payload
      */
     data: PersonalYearResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1523,6 +2013,14 @@ export type ApiResponsePitruDoshaResponse = {
      * The endpoint response payload
      */
     data: PitruDoshaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1545,6 +2043,14 @@ export type ApiResponsePlanetaryHoursResponse = {
      * The endpoint response payload
      */
     data: PlanetaryHoursResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1567,6 +2073,14 @@ export type ApiResponsePoruthamResponse = {
      * The endpoint response payload
      */
     data: PoruthamResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1589,6 +2103,14 @@ export type ApiResponsePrashnaResponse = {
      * The endpoint response payload
      */
     data: PrashnaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1611,6 +2133,14 @@ export type ApiResponseProfectionsResponse = {
      * The endpoint response payload
      */
     data: ProfectionsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1633,6 +2163,14 @@ export type ApiResponseRahuKaalResponse = {
      * The endpoint response payload
      */
     data: RahuKaalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1655,6 +2193,14 @@ export type ApiResponseRangeEventsResponse = {
      * The endpoint response payload
      */
     data: RangeEventsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1677,6 +2223,14 @@ export type ApiResponseReferenceChartsResponse = {
      * The endpoint response payload
      */
     data: ReferenceChartsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1699,6 +2253,14 @@ export type ApiResponseRemediesResponse = {
      * The endpoint response payload
      */
     data: RemediesResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1721,6 +2283,14 @@ export type ApiResponseReturnChartResponse = {
      * The endpoint response payload
      */
     data: ReturnChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1743,6 +2313,14 @@ export type ApiResponseSadeSatiResponse = {
      * The endpoint response payload
      */
     data: SadeSatiResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1765,6 +2343,14 @@ export type ApiResponseSahamResponse = {
      * The endpoint response payload
      */
     data: SahamResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1787,6 +2373,14 @@ export type ApiResponseSecondaryProgressionResponse = {
      * The endpoint response payload
      */
     data: SecondaryProgressionResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1809,6 +2403,14 @@ export type ApiResponseSignificationsResponse = {
      * The endpoint response payload
      */
     data: SignificationsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1831,6 +2433,14 @@ export type ApiResponseSolarArcResponse = {
      * The endpoint response payload
      */
     data: SolarArcResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1853,6 +2463,14 @@ export type ApiResponseSpreadResponse = {
      * The endpoint response payload
      */
     data: SpreadResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1875,6 +2493,14 @@ export type ApiResponseStrengthResponse = {
      * The endpoint response payload
      */
     data: StrengthResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1897,6 +2523,14 @@ export type ApiResponseSynastryResponse = {
      * The endpoint response payload
      */
     data: SynastryResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1919,6 +2553,14 @@ export type ApiResponseTamilPanchangaResponse = {
      * The endpoint response payload
      */
     data: TamilPanchangaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1941,6 +2583,14 @@ export type ApiResponseTarabalaResponse = {
      * The endpoint response payload
      */
     data: TarabalaResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1963,6 +2613,14 @@ export type ApiResponseTarotCardSchema = {
      * The endpoint response payload
      */
     data: TarotCardSchema;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -1985,6 +2643,14 @@ export type ApiResponseThirumanaPoruthamResponse = {
      * The endpoint response payload
      */
     data: ThirumanaPoruthamResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2007,6 +2673,14 @@ export type ApiResponseTimezoneResponse = {
      * The endpoint response payload
      */
     data: TimezoneResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2029,6 +2703,14 @@ export type ApiResponseTodayAngelNumberResponse = {
      * The endpoint response payload
      */
     data: TodayAngelNumberResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2051,6 +2733,46 @@ export type ApiResponseTransitsResponse = {
      * The endpoint response payload
      */
     data: TransitsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
+};
+
+/**
+ * ApiResponse[Union[AshtottariEndpointResponse, AshtottariNotApplicableResponse]]
+ */
+export type ApiResponseUnionAshtottariEndpointResponseAshtottariNotApplicableResponse = {
+    /**
+     * Success
+     *
+     * True if the request succeeded
+     */
+    success?: boolean;
+    /**
+     * Message
+     *
+     * Human-readable status message
+     */
+    message?: string;
+    /**
+     * Data
+     *
+     * The endpoint response payload
+     */
+    data: AshtottariEndpointResponse | AshtottariNotApplicableResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2075,6 +2797,14 @@ export type ApiResponseUnionBiorhythmSingleDayResponseBiorhythmRangeResponse = {
      * The endpoint response payload
      */
     data: BiorhythmSingleDayResponse | BiorhythmRangeResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2099,6 +2829,14 @@ export type ApiResponseUnionPlanetNatureAllResponsePlanetNatureSingleResponse = 
      * The endpoint response payload
      */
     data: PlanetNatureAllResponse | PlanetNatureSingleResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2123,6 +2861,14 @@ export type ApiResponseUnionPujaSuggestionsAllResponsePujaSuggestionSingleRespon
      * The endpoint response payload
      */
     data: PujaSuggestionsAllResponse | PujaSuggestionSingleResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2147,6 +2893,14 @@ export type ApiResponseUnionRudrakshaAllResponseRudrakshaSingleResponse = {
      * The endpoint response payload
      */
     data: RudrakshaAllResponse | RudrakshaSingleResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2169,6 +2923,14 @@ export type ApiResponseVarshaphalResponse = {
      * The endpoint response payload
      */
     data: VarshaphalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2191,6 +2953,14 @@ export type ApiResponseVedicDailyFactorsResponse = {
      * The endpoint response payload
      */
     data: VedicDailyFactorsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2213,6 +2983,14 @@ export type ApiResponseVoidOfCourseResponse = {
      * The endpoint response payload
      */
     data: VoidOfCourseResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2235,6 +3013,14 @@ export type ApiResponseWeeklyTransitResponse = {
      * The endpoint response payload
      */
     data: WeeklyTransitResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2257,6 +3043,14 @@ export type ApiResponseWesternAspectsResponse = {
      * The endpoint response payload
      */
     data: WesternAspectsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2279,6 +3073,14 @@ export type ApiResponseWesternChartResponse = {
      * The endpoint response payload
      */
     data: WesternChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2301,6 +3103,14 @@ export type ApiResponseWesternDailyFactorsResponse = {
      * The endpoint response payload
      */
     data: WesternDailyFactorsResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2323,6 +3133,14 @@ export type ApiResponseWesternDayResponse = {
      * The endpoint response payload
      */
     data: WesternDayResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2345,6 +3163,14 @@ export type ApiResponseWesternHoraryResponse = {
      * The endpoint response payload
      */
     data: WesternHoraryResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2367,6 +3193,14 @@ export type ApiResponseWesternHoroscopeData = {
      * The endpoint response payload
      */
     data: WesternHoroscopeData;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2389,6 +3223,14 @@ export type ApiResponseWesternNatalResponse = {
      * The endpoint response payload
      */
     data: WesternNatalResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2411,6 +3253,14 @@ export type ApiResponseYesNoResponse = {
      * The endpoint response payload
      */
     data: YesNoResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2433,6 +3283,14 @@ export type ApiResponseYogaEndpointResponse = {
      * The endpoint response payload
      */
     data: YogaEndpointResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2455,6 +3313,14 @@ export type ApiResponseYoginiEndpointResponse = {
      * The endpoint response payload
      */
     data: YoginiEndpointResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2477,6 +3343,14 @@ export type ApiResponseZodiacCompatibilityResponse = {
      * The endpoint response payload
      */
     data: ZodiacCompatibilityResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2501,6 +3375,14 @@ export type ApiResponseListMoonPhaseResponse = {
      * The endpoint response payload
      */
     data: Array<MoonPhaseResponse>;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2525,6 +3407,14 @@ export type ApiResponseListTarotCardSchema = {
      * The endpoint response payload
      */
     data: Array<TarotCardSchema>;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -2667,9 +3557,71 @@ export type AshtakavargaResponse = {
 export type AshtottariEndpointResponse = {
     periods: AshtottariResponse;
     /**
+     * Both classical applicability conditions
+     */
+    niyama: AshtottariNiyama;
+    /**
      * Birth Time Provided
      *
      * Whether a precise birth time was provided. False when birth time was not supplied or treated as unknown — calculations using this field will have lagna-dependent accuracy limits.
+     */
+    birth_time_provided?: boolean;
+};
+
+/**
+ * AshtottariNiyama
+ */
+export type AshtottariNiyama = {
+    /**
+     * Rahu Condition
+     *
+     * BPHS Ch.46 v.17: Rahu in a Kendra or Trikona from the sign of the Lagna lord, not in the Lagna. This is the condition `applicable` follows.
+     */
+    rahu_condition: boolean;
+    /**
+     * Paksha Condition
+     *
+     * BPHS Ch.46 v.23: a day birth in Krishna paksha or a night birth in Shukla paksha. Reported only; null when the birth time is unknown or the Sun does not rise or set.
+     */
+    paksha_condition?: boolean | null;
+    /**
+     * Birth Period
+     *
+     * 'day' or 'night' (sunrise to sunset at the birth place)
+     */
+    birth_period?: string | null;
+    /**
+     * Paksha
+     *
+     * 'shukla' (Moon less than 180 degrees ahead of the Sun) or 'krishna'
+     */
+    paksha: string;
+};
+
+/**
+ * AshtottariNotApplicableResponse
+ */
+export type AshtottariNotApplicableResponse = {
+    /**
+     * Applicable
+     *
+     * False when Ashtottari Dasha does not apply to this chart
+     */
+    applicable?: boolean;
+    /**
+     * Reason
+     *
+     * Explanation of why the system does not apply
+     */
+    reason?: string;
+    /**
+     * Both classical applicability conditions
+     */
+    niyama?: AshtottariNiyama | null;
+    /**
+     * Birth Time Provided
+     *
+     * Whether a precise birth time was provided (see the applicable answer).
      */
     birth_time_provided?: boolean;
 };
@@ -2684,6 +3636,18 @@ export type AshtottariPeriod = {
      * Planetary lord of this Dasha period
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Start Jd
      *
@@ -2876,7 +3840,7 @@ export type AtmakarakaResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -2896,13 +3860,49 @@ export type AtmakarakaResponse = {
      */
     atmakaraka: string;
     /**
+     * Atmakaraka Id
+     *
+     * Fixed id of `atmakaraka` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    atmakaraka_id?: string | null;
+    /**
+     * Atmakaraka Label
+     *
+     * `atmakaraka` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    atmakaraka_label?: string | null;
+    /**
      * Atmakaraka Sign
      */
     atmakaraka_sign: string;
     /**
+     * Atmakaraka Sign Id
+     *
+     * Fixed id of `atmakaraka_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    atmakaraka_sign_id?: string | null;
+    /**
+     * Atmakaraka Sign Label
+     *
+     * `atmakaraka_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    atmakaraka_sign_label?: string | null;
+    /**
      * Atmakaraka Nakshatra
      */
     atmakaraka_nakshatra: string | null;
+    /**
+     * Atmakaraka Nakshatra Id
+     *
+     * Fixed id of `atmakaraka_nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    atmakaraka_nakshatra_id?: string | null;
+    /**
+     * Atmakaraka Nakshatra Label
+     *
+     * `atmakaraka_nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    atmakaraka_nakshatra_label?: string | null;
     /**
      * Details
      */
@@ -2922,11 +3922,35 @@ export type Ayana = {
      */
     vedic: string;
     /**
+     * Vedic Id
+     *
+     * Fixed id of `vedic` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vedic_id?: string | null;
+    /**
+     * Vedic Label
+     *
+     * `vedic` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_label?: string | null;
+    /**
      * Drik
      *
      * From the tropical Sun (Uttarayana from the winter solstice).
      */
     drik: string;
+    /**
+     * Drik Id
+     *
+     * Fixed id of `drik` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    drik_id?: string | null;
+    /**
+     * Drik Label
+     *
+     * `drik` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    drik_label?: string | null;
 };
 
 /**
@@ -3034,6 +4058,18 @@ export type BhadraWindow = {
      */
     residence: string;
     /**
+     * Residence Id
+     *
+     * Fixed id of `residence` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    residence_id?: string | null;
+    /**
+     * Residence Label
+     *
+     * `residence` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    residence_label?: string | null;
+    /**
      * Residence English
      */
     residence_english: string;
@@ -3061,6 +4097,18 @@ export type BhavaMadhyaEntry = {
      * Sanskrit sign name
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Num
      *
@@ -3097,6 +4145,18 @@ export type BiorhythmCycleDetail = {
      * Phase label: High (value above +0.5), Low (below -0.5), otherwise Rising or Falling by the direction the curve is moving that day (see trend).
      */
     phase: string;
+    /**
+     * Phase Id
+     *
+     * Fixed id of `phase` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    phase_id?: string | null;
+    /**
+     * Phase Label
+     *
+     * `phase` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    phase_label?: string | null;
     /**
      * Trend
      *
@@ -3340,6 +4400,18 @@ export type BirthNakshatraRef = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Index
      */
     index: number;
@@ -3464,6 +4536,18 @@ export type CalendarDay = {
      */
     paksha?: string | null;
     /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
+    /**
      * Lunar month at sunrise, amanta and purnimanta.
      */
     masa?: Masa | null;
@@ -3516,6 +4600,18 @@ export type CalendarKarana = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Number
      *
      * Karana number.
@@ -3539,6 +4635,18 @@ export type CalendarNakshatra = {
      * Nakshatra name.
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Index
      *
@@ -3612,6 +4720,18 @@ export type CalendarTithi = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Number
      *
      * Tithi number, 1 to 30.
@@ -3623,6 +4743,18 @@ export type CalendarTithi = {
      * Shukla or Krishna.
      */
     paksha: string;
+    /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
     /**
      * End Time
      *
@@ -3642,6 +4774,18 @@ export type CalendarVara = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Number
      *
      * Weekday number, 1 to 7.
@@ -3653,6 +4797,18 @@ export type CalendarVara = {
      * Planetary lord of the weekday.
      */
     lord?: string | null;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
 };
 
 /**
@@ -3665,6 +4821,18 @@ export type CalendarYoga = {
      * Yoga name.
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Index
      *
@@ -3832,6 +5000,18 @@ export type CharAntardasha = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Rashi Index
      */
     rashi_index: number;
@@ -3927,7 +5107,7 @@ export type CharDashaResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -3935,9 +5115,33 @@ export type CharDashaResponse = {
      */
     atmakaraka: string | null;
     /**
+     * Atmakaraka Id
+     *
+     * Fixed id of `atmakaraka` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    atmakaraka_id?: string | null;
+    /**
+     * Atmakaraka Label
+     *
+     * `atmakaraka` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    atmakaraka_label?: string | null;
+    /**
      * Start Rashi
      */
     start_rashi: string;
+    /**
+     * Start Rashi Id
+     *
+     * Fixed id of `start_rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    start_rashi_id?: string | null;
+    /**
+     * Start Rashi Label
+     *
+     * `start_rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    start_rashi_label?: string | null;
     /**
      * Start Rashi Index
      */
@@ -3953,9 +5157,33 @@ export type CharDashaResponse = {
      */
     current_mahadasha: string | null;
     /**
+     * Current Mahadasha Id
+     *
+     * Fixed id of `current_mahadasha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    current_mahadasha_id?: string | null;
+    /**
+     * Current Mahadasha Label
+     *
+     * `current_mahadasha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    current_mahadasha_label?: string | null;
+    /**
      * Current Antardasha
      */
     current_antardasha: string | null;
+    /**
+     * Current Antardasha Id
+     *
+     * Fixed id of `current_antardasha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    current_antardasha_id?: string | null;
+    /**
+     * Current Antardasha Label
+     *
+     * `current_antardasha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    current_antardasha_label?: string | null;
     /**
      * Periods
      */
@@ -3970,6 +5198,18 @@ export type CharMahadasha = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Rashi Index
      */
@@ -4229,17 +5469,53 @@ export type ChoghadiyaPeriod = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Type
      *
      * Classification: highly auspicious, auspicious, or inauspicious.
      */
     type: string;
     /**
+     * Type Id
+     *
+     * Fixed id of `type` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    type_id?: string | null;
+    /**
+     * Type Label
+     *
+     * `type` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    type_label?: string | null;
+    /**
      * Ruling Planet
      *
      * Planet ruling this Choghadiya period.
      */
     ruling_planet: string;
+    /**
+     * Ruling Planet Id
+     *
+     * Fixed id of `ruling_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ruling_planet_id?: string | null;
+    /**
+     * Ruling Planet Label
+     *
+     * `ruling_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ruling_planet_label?: string | null;
     /**
      * Suitable For
      *
@@ -4294,6 +5570,18 @@ export type ChoghadiyaPeriod = {
      * Barred ardha-prahara labels on this slot: 'Vaar Vela' (day and night), 'Kaal Vela' (day, Saturn's eighth) or 'Kaal Ratri' (night, Saturn's eighth). Avoid auspicious work in these. Empty when none.
      */
     vela?: Array<string>;
+    /**
+     * Vela Ids
+     *
+     * Fixed id of `vela` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vela_ids?: Array<string> | null;
+    /**
+     * Vela Labels
+     *
+     * `vela` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vela_labels?: Array<string> | null;
 };
 
 /**
@@ -4478,11 +5766,35 @@ export type CompositeAspectSchema = {
      */
     planet_a: string;
     /**
+     * Planet A Id
+     *
+     * Fixed id of `planet_a` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_a_id?: string | null;
+    /**
+     * Planet A Label
+     *
+     * `planet_a` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_a_label?: string | null;
+    /**
      * Planet B
      *
      * Second composite planet
      */
     planet_b: string;
+    /**
+     * Planet B Id
+     *
+     * Fixed id of `planet_b` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_b_id?: string | null;
+    /**
+     * Planet B Label
+     *
+     * `planet_b` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_b_label?: string | null;
     /**
      * Person1 Planet
      *
@@ -4490,11 +5802,35 @@ export type CompositeAspectSchema = {
      */
     person1_planet: string;
     /**
+     * Person1 Planet Id
+     *
+     * Fixed id of `person1_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person1_planet_id?: string | null;
+    /**
+     * Person1 Planet Label
+     *
+     * `person1_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person1_planet_label?: string | null;
+    /**
      * Person2 Planet
      *
      * Legacy name for planet_b, kept for compatibility (see person1_planet).
      */
     person2_planet: string;
+    /**
+     * Person2 Planet Id
+     *
+     * Fixed id of `person2_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person2_planet_id?: string | null;
+    /**
+     * Person2 Planet Label
+     *
+     * `person2_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person2_planet_label?: string | null;
     /**
      * Type
      */
@@ -4518,6 +5854,18 @@ export type CompositePlanetSchema = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Longitude
      */
     longitude: number;
@@ -4525,6 +5873,18 @@ export type CompositePlanetSchema = {
      * Sign
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      */
@@ -4540,7 +5900,7 @@ export type CompositePlanetSchema = {
     /**
      * Dignity Score
      *
-     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). Full traditional scoring is in essential_dignities (natal and return charts).
+     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
      */
     dignity_score: number;
     /**
@@ -4579,12 +5939,26 @@ export type CompositeResponse = {
     planets: Array<CompositePlanetSchema>;
     /**
      * Ascendant Longitude
+     *
+     * Midpoint of the two natal Ascendants (shorter arc): the midpoint method. The reference-place method (Ascendant derived from the composite MC for a chosen latitude) is not computed.
      */
     ascendant_longitude: number;
     /**
      * Ascendant Sign
      */
     ascendant_sign: string;
+    /**
+     * Ascendant Sign Id
+     *
+     * Fixed id of `ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_sign_id?: string | null;
+    /**
+     * Ascendant Sign Label
+     *
+     * `ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_sign_label?: string | null;
     /**
      * Ascendant Sign Index
      */
@@ -4670,6 +6044,12 @@ export type CoreNumber = {
  */
 export type CrystalEntry = {
     /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Slug
      *
      * URL-safe identifier, e.g. 'amethyst', 'blue-sapphire'.
@@ -4700,11 +6080,35 @@ export type CrystalEntry = {
      */
     chakras: Array<string>;
     /**
+     * Chakra Ids
+     *
+     * Fixed id of `chakras` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    chakra_ids?: Array<string> | null;
+    /**
+     * Chakra Labels
+     *
+     * `chakras` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    chakra_labels?: Array<string> | null;
+    /**
      * Element
      *
      * Classical element: Earth, Water, Fire, Air, or All.
      */
     element: string;
+    /**
+     * Element Id
+     *
+     * Fixed id of `element` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    element_id?: string | null;
+    /**
+     * Element Label
+     *
+     * `element` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element_label?: string | null;
     /**
      * Zodiac Signs
      *
@@ -4712,11 +6116,35 @@ export type CrystalEntry = {
      */
     zodiac_signs: Array<string>;
     /**
+     * Zodiac Sign Ids
+     *
+     * Fixed id of `zodiac_signs` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    zodiac_sign_ids?: Array<string> | null;
+    /**
+     * Zodiac Sign Labels
+     *
+     * `zodiac_signs` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    zodiac_sign_labels?: Array<string> | null;
+    /**
      * Vedic Planet
      *
      * Vedic planet: the planet of a navaratna gem, or the planet an uparatna substitutes for. Null if the stone has no Vedic gem use.
      */
     vedic_planet?: string | null;
+    /**
+     * Vedic Planet Id
+     *
+     * Fixed id of `vedic_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vedic_planet_id?: string | null;
+    /**
+     * Vedic Planet Label
+     *
+     * `vedic_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_planet_label?: string | null;
     /**
      * Vedic Correspondence
      *
@@ -4729,6 +6157,18 @@ export type CrystalEntry = {
      * Western metaphysical planetary correspondence.
      */
     western_planet?: string | null;
+    /**
+     * Western Planet Id
+     *
+     * Fixed id of `western_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    western_planet_id?: string | null;
+    /**
+     * Western Planet Label
+     *
+     * `western_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    western_planet_label?: string | null;
     /**
      * Keywords
      *
@@ -4762,7 +6202,9 @@ export type CrystalEntry = {
     /**
      * Origins
      *
-     * Primary geographic origins.
+     * Deprecated, removed on 2026-12-21: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
+     *
+     * @deprecated
      */
     origins: Array<string>;
     /**
@@ -4898,6 +6340,18 @@ export type DailyFactor = {
      */
     planet?: string | null;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Frame
      *
      * What the houses or distances are counted from. See frames.
@@ -4968,6 +6422,18 @@ export type DailyScore = {
      * Label
      */
     label: string;
+    /**
+     * Label Id
+     *
+     * Fixed id of `label` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    label_id?: string | null;
+    /**
+     * Label Text
+     *
+     * `label` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label_text?: string | null;
 };
 
 /**
@@ -5046,6 +6512,18 @@ export type DashaPeriod = {
      * Dasha lord for this period
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Start Jd
      *
@@ -5265,7 +6743,7 @@ export type DashaTransitsResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -5331,9 +6809,33 @@ export type DashakootDoshas = {
      */
     rajju_group_boy: string | null;
     /**
+     * Rajju Group Boy Id
+     *
+     * Fixed id of `rajju_group_boy` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rajju_group_boy_id?: string | null;
+    /**
+     * Rajju Group Boy Label
+     *
+     * `rajju_group_boy` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rajju_group_boy_label?: string | null;
+    /**
      * Rajju Group Girl
      */
     rajju_group_girl: string | null;
+    /**
+     * Rajju Group Girl Id
+     *
+     * Fixed id of `rajju_group_girl` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rajju_group_girl_id?: string | null;
+    /**
+     * Rajju Group Girl Label
+     *
+     * `rajju_group_girl` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rajju_group_girl_label?: string | null;
     /**
      * Vedha Dosha
      */
@@ -5397,15 +6899,51 @@ export type DashakootResponse = {
      */
     compatibility_level: string;
     /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
+    /**
      * Breakdown
+     *
+     * Deprecated, removed on 2026-12-21: points per koota keyed by the old names (Dina, Gana, Mahendra, StreeDeergha, Yoni, Rasi, RasiAdhipati, Vashya, Rajju, Vedha). Use kootas.
+     *
+     * @deprecated
      */
     breakdown: {
         [key: string]: number;
     };
     /**
      * Max Per Koota
+     *
+     * Deprecated, removed on 2026-12-21: maximum points per koota keyed by the old names. Use koota_max.
+     *
+     * @deprecated
      */
     max_per_koota: {
+        [key: string]: number;
+    };
+    /**
+     * Kootas
+     *
+     * Points per koota, keyed by fixed id: dina, gana, mahendra, stree_deergha, yoni, rasi, rasi_adhipati, vashya, rajju, vedha.
+     */
+    kootas?: {
+        [key: string]: number;
+    };
+    /**
+     * Koota Max
+     *
+     * Maximum points per koota, keyed like kootas.
+     */
+    koota_max?: {
         [key: string]: number;
     };
     doshas: DashakootDoshas;
@@ -5480,9 +7018,33 @@ export type DayKarana = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Lord
      */
     lord?: string | null;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
     /**
      * Is Vishti
      *
@@ -5560,11 +7122,35 @@ export type DayNakshatra = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Lord
      *
      * Vimshottari lord.
      */
     lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
     /**
      * Padas
      *
@@ -5762,17 +7348,53 @@ export type DayTithi = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Paksha
      *
      * Shukla or Krishna.
      */
     paksha: string;
     /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
+    /**
      * Fivefold
      *
      * Nanda, Bhadra, Jaya, Rikta or Purna.
      */
     fivefold: string;
+    /**
+     * Fivefold Id
+     *
+     * Fixed id of `fivefold` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    fivefold_id?: string | null;
+    /**
+     * Fivefold Label
+     *
+     * `fivefold` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    fivefold_label?: string | null;
     /**
      * Is Chidra
      */
@@ -5843,6 +7465,18 @@ export type DayYoga = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Is Inauspicious
      */
@@ -6137,6 +7771,8 @@ export type DivisionalResponse = {
 export type DoshaEndpointResponse = {
     /**
      * Doshas
+     *
+     * Every dosha, keyed by fixed id. Three keys were renamed on 2026-11-19 (kala_sarpa -> kaal_sarp, kala_amrita -> kaal_amrit, paap_kartari -> papa_kartari); until 2026-12-21 the old keys are returned too, with the same content: count only one of each pair.
      */
     doshas: {
         [key: string]: DoshaResult;
@@ -6225,6 +7861,18 @@ export type DoshaResult = {
      * Dosha subtypes or tags detected for this dosha
      */
     types?: Array<string>;
+    /**
+     * Type Ids
+     *
+     * Fixed ids of the entries in types, in the same order (e.g. "anant" for Anant Kaal Sarp). Safe to store and compare; the display names in types may change spelling.
+     */
+    type_ids?: Array<string>;
+    /**
+     * Type Labels
+     *
+     * `types` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    type_labels?: Array<string> | null;
     /**
      * Details
      *
@@ -6337,6 +7985,12 @@ export type DrawnCardSchema = {
  */
 export type DreamSymbol = {
     /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Slug
      *
      * URL-safe identifier.
@@ -6366,6 +8020,18 @@ export type DreamSymbol = {
      * Primary Jungian archetype activated by this symbol.
      */
     jungian_archetype: string;
+    /**
+     * Jungian Archetype Id
+     *
+     * Fixed id of `jungian_archetype` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    jungian_archetype_id?: string | null;
+    /**
+     * Jungian Archetype Label
+     *
+     * `jungian_archetype` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    jungian_archetype_label?: string | null;
     /**
      * Vedic Meaning
      *
@@ -6489,6 +8155,18 @@ export type EclipseEventSchema = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Sign Index
      */
     sign_index: number;
@@ -6544,6 +8222,18 @@ export type EclipseNatalContact = {
      * Natal planet, Ascendant or MC.
      */
     natal_point: string;
+    /**
+     * Natal Point Id
+     *
+     * Fixed id of `natal_point` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    natal_point_id?: string | null;
+    /**
+     * Natal Point Label
+     *
+     * `natal_point` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    natal_point_label?: string | null;
     /**
      * Natal Longitude
      */
@@ -6796,6 +8486,12 @@ export type FestivalEclipse = {
  */
 export type FestivalEntry = {
     /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Name
      *
      * Festival name.
@@ -6849,6 +8545,18 @@ export type FestivalEntry = {
      */
     paksha?: string | null;
     /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
+    /**
      * The tithi the festival follows, with its exact start and end.
      */
     tithi?: FestivalTithi | null;
@@ -6889,11 +8597,35 @@ export type FestivalMasa = {
      */
     amanta: string;
     /**
+     * Amanta Id
+     *
+     * Fixed id of `amanta` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    amanta_id?: string | null;
+    /**
+     * Amanta Label
+     *
+     * `amanta` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    amanta_label?: string | null;
+    /**
      * Purnimanta
      *
      * Purnimanta month name.
      */
     purnimanta: string;
+    /**
+     * Purnimanta Id
+     *
+     * Fixed id of `purnimanta` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    purnimanta_id?: string | null;
+    /**
+     * Purnimanta Label
+     *
+     * `purnimanta` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    purnimanta_label?: string | null;
     /**
      * Is Adhik
      */
@@ -6910,6 +8642,18 @@ export type FestivalSankranti = {
      * Sidereal sign the Sun enters.
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Moment
      *
@@ -6932,6 +8676,18 @@ export type FestivalTithi = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Start
      *
@@ -7029,13 +8785,13 @@ export type GemstoneResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
      * Primary
      *
-     * Lagna lord's gem: planet, reason, gemstone, substitute_gemstone, metal, colour, note. The lagna lord is always a functional benefic (BPHS Ch.34), so this is never withheld for lordship; it can still be contraindicated when the planet is debilitated or combust. Every slot also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
+     * Lagna lord's gem: planet, reason, gemstone, substitute_gemstone, metal, colour, note. The lagna lord is always a functional benefic (BPHS Ch.34), so this is never withheld for lordship; it can still be contraindicated when the planet is debilitated or combust. Every gem slot (primary, yogakaraka_gem, fifth_lord_gem, ninth_lord_gem, atmakaraka_gem) also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
      */
     primary: {
         [key: string]: unknown;
@@ -7051,7 +8807,7 @@ export type GemstoneResponse = {
     /**
      * Yogakaraka Gem
      *
-     * Yogakaraka's gem (planet, gemstone); null when the lagna has no yogakaraka. Every slot also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
+     * Yogakaraka's gem (planet, gemstone); null when the lagna has no yogakaraka; contraindicated and caution as under primary.
      */
     yogakaraka_gem?: {
         [key: string]: unknown;
@@ -7059,7 +8815,7 @@ export type GemstoneResponse = {
     /**
      * Fifth Lord Gem
      *
-     * 5th lord's gem (planet, gemstone). Every slot also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
+     * 5th lord's gem (planet, gemstone); contraindicated and caution as under primary.
      */
     fifth_lord_gem?: {
         [key: string]: unknown;
@@ -7067,7 +8823,7 @@ export type GemstoneResponse = {
     /**
      * Ninth Lord Gem
      *
-     * 9th lord's gem (planet, gemstone). Every slot also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
+     * 9th lord's gem (planet, gemstone); contraindicated and caution as under primary.
      */
     ninth_lord_gem?: {
         [key: string]: unknown;
@@ -7075,7 +8831,7 @@ export type GemstoneResponse = {
     /**
      * Atmakaraka Gem
      *
-     * Atmakaraka's gem (planet, gemstone). Every slot also carries `contraindicated` (bool) and `caution` (string or null): when the slot's planet appears in `contraindicated`, the slot says `contraindicated: true` with a caution — do not wear that gem for this role. A 5th/9th lord that also owns a dusthana keeps `contraindicated: false` with a caution naming the dusthana.
+     * Atmakaraka's gem (planet, gemstone); contraindicated and caution as under primary.
      */
     atmakaraka_gem?: {
         [key: string]: unknown;
@@ -7083,7 +8839,7 @@ export type GemstoneResponse = {
     /**
      * Contraindicated
      *
-     * Planets whose gem must not be worn in this chart (planet, gemstone, reason): dusthana (6/8/12) lords that own no trikona, debilitated planets, combust planets. Same rule as POST /v1/crystals/recommend/natal.
+     * Planets whose gem must not be worn in this chart (planet, gemstone, reason): dusthana (6/8/12) and 3rd/11th lords that own no trikona, debilitated planets, combust planets. Same rule as POST /v1/crystals/recommend/natal.
      */
     contraindicated: Array<{
         [key: string]: unknown;
@@ -7253,13 +9009,25 @@ export type GhatChakraResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
      * Janma Rasi
      */
     janma_rasi: string;
+    /**
+     * Janma Rasi Id
+     *
+     * Fixed id of `janma_rasi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    janma_rasi_id?: string | null;
+    /**
+     * Janma Rasi Label
+     *
+     * `janma_rasi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    janma_rasi_label?: string | null;
     /**
      * Janma Rasi Index
      */
@@ -7284,6 +9052,18 @@ export type GhatakMasa = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Description
      */
     description: string;
@@ -7297,6 +9077,18 @@ export type GhatakNakshatra = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Description
      */
@@ -7322,6 +9114,18 @@ export type GhatakTithi = {
      */
     group: string;
     /**
+     * Group Id
+     *
+     * Fixed id of `group` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    group_id?: string | null;
+    /**
+     * Group Label
+     *
+     * `group` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    group_label?: string | null;
+    /**
      * Tithi Numbers
      */
     tithi_numbers: Array<number>;
@@ -7340,6 +9144,18 @@ export type GhatakVara = {
      */
     day: string;
     /**
+     * Day Id
+     *
+     * Fixed id of `day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_id?: string | null;
+    /**
+     * Day Label
+     *
+     * `day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_label?: string | null;
+    /**
      * Description
      */
     description: string;
@@ -7354,6 +9170,18 @@ export type GocharNatalRef = {
      */
     moon_sign: string;
     /**
+     * Moon Sign Id
+     *
+     * Fixed id of `moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_sign_id?: string | null;
+    /**
+     * Moon Sign Label
+     *
+     * `moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_label?: string | null;
+    /**
      * Moon Sign Index
      */
     moon_sign_index: number;
@@ -7361,6 +9189,18 @@ export type GocharNatalRef = {
      * Ascendant Sign
      */
     ascendant_sign: string;
+    /**
+     * Ascendant Sign Id
+     *
+     * Fixed id of `ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_sign_id?: string | null;
+    /**
+     * Ascendant Sign Label
+     *
+     * `ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_sign_label?: string | null;
     /**
      * Ascendant Sign Index
      */
@@ -7372,11 +9212,35 @@ export type GocharNatalRef = {
      */
     moon_tropical_sign?: string | null;
     /**
+     * Moon Tropical Sign Id
+     *
+     * Fixed id of `moon_tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_tropical_sign_id?: string | null;
+    /**
+     * Moon Tropical Sign Label
+     *
+     * `moon_tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_tropical_sign_label?: string | null;
+    /**
      * Ascendant Tropical Sign
      *
      * Tropical sign of the natal Ascendant, English name. Label only.
      */
     ascendant_tropical_sign?: string | null;
+    /**
+     * Ascendant Tropical Sign Id
+     *
+     * Fixed id of `ascendant_tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_tropical_sign_id?: string | null;
+    /**
+     * Ascendant Tropical Sign Label
+     *
+     * `ascendant_tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_tropical_sign_label?: string | null;
 };
 
 /**
@@ -7469,7 +9333,7 @@ export type GocharResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     natal: GocharNatalRef;
@@ -7535,9 +9399,33 @@ export type GocharTransitEntry = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Transit Sign
      */
     transit_sign: string;
+    /**
+     * Transit Sign Id
+     *
+     * Fixed id of `transit_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    transit_sign_id?: string | null;
+    /**
+     * Transit Sign Label
+     *
+     * `transit_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    transit_sign_label?: string | null;
     /**
      * Transit Sign Index
      */
@@ -7559,6 +9447,18 @@ export type GocharTransitEntry = {
      */
     transit_tropical_sign?: string | null;
     /**
+     * Transit Tropical Sign Id
+     *
+     * Fixed id of `transit_tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    transit_tropical_sign_id?: string | null;
+    /**
+     * Transit Tropical Sign Label
+     *
+     * `transit_tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    transit_tropical_sign_label?: string | null;
+    /**
      * Transit Tropical Sign Index
      */
     transit_tropical_sign_index?: number | null;
@@ -7570,6 +9470,18 @@ export type GocharTransitEntry = {
      * Nakshatra
      */
     nakshatra: string | null;
+    /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
     /**
      * Nakshatra Pada
      */
@@ -7593,7 +9505,7 @@ export type GocharTransitEntry = {
     /**
      * Bindu Override
      *
-     * True when the bindus in ashtakavarga_score decided is_favorable_from_moon and is_favorable_from_lagna (5 or more: favourable; 3 or fewer: unfavourable) instead of the house from the Moon or Lagna. False when the score is 4 or unavailable and the house rule stands.
+     * True when the bindus in ashtakavarga_score decided is_favorable_from_moon and is_favorable_from_lagna (5 or more: favourable; 3 or fewer: unfavourable) instead of the house from the Moon or Lagna (Phaladeepika 26.41: more bindus give good results even in the 6th, 8th or 12th; 23.11: 0-3 bindus give death, loss, expense, fear). False when the score is 4 or unavailable and the house rule stands.
      */
     bindu_override?: boolean;
     /**
@@ -7604,6 +9516,18 @@ export type GocharTransitEntry = {
      * Vedha Blocking Planet
      */
     vedha_blocking_planet: string | null;
+    /**
+     * Vedha Blocking Planet Id
+     *
+     * Fixed id of `vedha_blocking_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vedha_blocking_planet_id?: string | null;
+    /**
+     * Vedha Blocking Planet Label
+     *
+     * `vedha_blocking_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedha_blocking_planet_label?: string | null;
     /**
      * Ashtakavarga Score
      *
@@ -7669,6 +9593,18 @@ export type HarshaBalaEntry = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Harsha Bala
      *
      * Harsha Bala score for this planet (0-20).
@@ -7693,6 +9629,18 @@ export type HarshaBalaEntry = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Components
      *
      * Breakdown of the 4 Harsha Bala components.
@@ -7713,7 +9661,7 @@ export type HarshaBalaResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -7758,6 +9706,18 @@ export type HoraPeriod = {
      * Planet ruling this hora.
      */
     ruling_planet: string;
+    /**
+     * Ruling Planet Id
+     *
+     * Fixed id of `ruling_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ruling_planet_id?: string | null;
+    /**
+     * Ruling Planet Label
+     *
+     * `ruling_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ruling_planet_label?: string | null;
     /**
      * Start
      *
@@ -7944,6 +9904,18 @@ export type HoraWindow = {
      * Planet ruling the hour (weekday lord first, then the Chaldean order).
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Period
      *
@@ -8210,6 +10182,18 @@ export type HouseData = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Sign Num
      *
      * Zero-based zodiac sign index for house cusp
@@ -8240,6 +10224,18 @@ export type HouseSignifications = {
      */
     name: string;
     /**
+     * Name Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    name_id?: string | null;
+    /**
+     * Name Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    name_label?: string | null;
+    /**
      * Label
      */
     label: string;
@@ -8264,6 +10260,18 @@ export type IngressEvent = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * From Sign
      *
      * Zero-based sign index the planet is leaving, 0 for Aries through 11 for Pisces
@@ -8282,11 +10290,35 @@ export type IngressEvent = {
      */
     from_sign_name?: string | null;
     /**
+     * From Sign Name Id
+     *
+     * Fixed id of `from_sign_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    from_sign_name_id?: string | null;
+    /**
+     * From Sign Name Label
+     *
+     * `from_sign_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    from_sign_name_label?: string | null;
+    /**
      * To Sign Name
      *
      * Name of the sign the planet is entering, e.g. Aries
      */
     to_sign_name?: string | null;
+    /**
+     * To Sign Name Id
+     *
+     * Fixed id of `to_sign_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    to_sign_name_id?: string | null;
+    /**
+     * To Sign Name Label
+     *
+     * `to_sign_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    to_sign_name_label?: string | null;
     /**
      * Jd
      *
@@ -8402,7 +10434,7 @@ export type IshtaDevtaResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -8410,9 +10442,33 @@ export type IshtaDevtaResponse = {
      */
     atmakaraka: string;
     /**
+     * Atmakaraka Id
+     *
+     * Fixed id of `atmakaraka` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    atmakaraka_id?: string | null;
+    /**
+     * Atmakaraka Label
+     *
+     * `atmakaraka` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    atmakaraka_label?: string | null;
+    /**
      * Karakamsha Lagna
      */
     karakamsha_lagna: string;
+    /**
+     * Karakamsha Lagna Id
+     *
+     * Fixed id of `karakamsha_lagna` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    karakamsha_lagna_id?: string | null;
+    /**
+     * Karakamsha Lagna Label
+     *
+     * `karakamsha_lagna` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    karakamsha_lagna_label?: string | null;
     /**
      * Karakamsha Lagna Index
      */
@@ -8422,9 +10478,33 @@ export type IshtaDevtaResponse = {
      */
     jivanmuktamsa_planet?: string | null;
     /**
+     * Jivanmuktamsa Planet Id
+     *
+     * Fixed id of `jivanmuktamsa_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    jivanmuktamsa_planet_id?: string | null;
+    /**
+     * Jivanmuktamsa Planet Label
+     *
+     * `jivanmuktamsa_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    jivanmuktamsa_planet_label?: string | null;
+    /**
      * Navamsa Lagna
      */
     navamsa_lagna: string;
+    /**
+     * Navamsa Lagna Id
+     *
+     * Fixed id of `navamsa_lagna` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    navamsa_lagna_id?: string | null;
+    /**
+     * Navamsa Lagna Label
+     *
+     * `navamsa_lagna` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    navamsa_lagna_label?: string | null;
     /**
      * Navamsa Lagna Index
      */
@@ -8434,6 +10514,18 @@ export type IshtaDevtaResponse = {
      */
     twelfth_house_sign: string;
     /**
+     * Twelfth House Sign Id
+     *
+     * Fixed id of `twelfth_house_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    twelfth_house_sign_id?: string | null;
+    /**
+     * Twelfth House Sign Label
+     *
+     * `twelfth_house_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    twelfth_house_sign_label?: string | null;
+    /**
      * Twelfth House Index
      */
     twelfth_house_index: number;
@@ -8442,9 +10534,33 @@ export type IshtaDevtaResponse = {
      */
     planets_in_12th: Array<string>;
     /**
+     * Planets In 12Th Ids
+     *
+     * Fixed id of `planets_in_12th` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planets_in_12th_ids?: Array<string> | null;
+    /**
+     * Planets In 12Th Labels
+     *
+     * `planets_in_12th` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planets_in_12th_labels?: Array<string> | null;
+    /**
      * Ishta Devta Planet
      */
     ishta_devta_planet: string;
+    /**
+     * Ishta Devta Planet Id
+     *
+     * Fixed id of `ishta_devta_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ishta_devta_planet_id?: string | null;
+    /**
+     * Ishta Devta Planet Label
+     *
+     * `ishta_devta_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ishta_devta_planet_label?: string | null;
     /**
      * Deity
      */
@@ -8539,7 +10655,7 @@ export type KpChartResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -8584,11 +10700,35 @@ export type KpHouseSignificators = {
      */
     sign_lord: string;
     /**
+     * Sign Lord Id
+     *
+     * Fixed id of `sign_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_lord_id?: string | null;
+    /**
+     * Sign Lord Label
+     *
+     * `sign_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_lord_label?: string | null;
+    /**
      * Occupants
      *
      * Planets in the house (cusp to cusp).
      */
     occupants: Array<string>;
+    /**
+     * Occupant Ids
+     *
+     * Fixed id of `occupants` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    occupant_ids?: Array<string> | null;
+    /**
+     * Occupant Labels
+     *
+     * `occupants` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    occupant_labels?: Array<string> | null;
     /**
      * Nak Of Occupants
      *
@@ -8596,11 +10736,35 @@ export type KpHouseSignificators = {
      */
     nak_of_occupants: Array<string>;
     /**
+     * Nak Of Occupant Ids
+     *
+     * Fixed id of `nak_of_occupants` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nak_of_occupant_ids?: Array<string> | null;
+    /**
+     * Nak Of Occupant Labels
+     *
+     * `nak_of_occupants` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nak_of_occupant_labels?: Array<string> | null;
+    /**
      * Nak Of Lord
      *
      * Planets in the nakshatra of the cusp sign lord.
      */
     nak_of_lord: Array<string>;
+    /**
+     * Nak Of Lord Ids
+     *
+     * Fixed id of `nak_of_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nak_of_lord_ids?: Array<string> | null;
+    /**
+     * Nak Of Lord Labels
+     *
+     * `nak_of_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nak_of_lord_labels?: Array<string> | null;
     /**
      * All Significators
      *
@@ -8608,11 +10772,35 @@ export type KpHouseSignificators = {
      */
     all_significators: Array<string>;
     /**
+     * All Significator Ids
+     *
+     * Fixed id of `all_significators` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    all_significator_ids?: Array<string> | null;
+    /**
+     * All Significator Labels
+     *
+     * `all_significators` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    all_significator_labels?: Array<string> | null;
+    /**
      * Strength Order
      *
      * The same planets ranked strongest first per Krishnamurti: planets in the star of occupants, occupants, planets in the star of the sign lord, the sign lord. Each planet appears once, at its strongest level.
      */
     strength_order: Array<string>;
+    /**
+     * Strength Order Ids
+     *
+     * Fixed id of `strength_order` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    strength_order_ids?: Array<string> | null;
+    /**
+     * Strength Order Labels
+     *
+     * `strength_order` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    strength_order_labels?: Array<string> | null;
 };
 
 /**
@@ -8623,6 +10811,18 @@ export type KpLagna = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Rashi Index
      */
@@ -8636,9 +10836,33 @@ export type KpLagna = {
      */
     nakshatra_lord: string;
     /**
+     * Nakshatra Lord Id
+     *
+     * Fixed id of `nakshatra_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_lord_id?: string | null;
+    /**
+     * Nakshatra Lord Label
+     *
+     * `nakshatra_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_lord_label?: string | null;
+    /**
      * Sub Lord
      */
     sub_lord: string;
+    /**
+     * Sub Lord Id
+     *
+     * Fixed id of `sub_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sub_lord_id?: string | null;
+    /**
+     * Sub Lord Label
+     *
+     * `sub_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sub_lord_label?: string | null;
 };
 
 /**
@@ -8661,6 +10885,18 @@ export type KpPlanet = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Degree
      *
@@ -8698,11 +10934,35 @@ export type KpPlanet = {
      */
     nakshatra_lord: string;
     /**
+     * Nakshatra Lord Id
+     *
+     * Fixed id of `nakshatra_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_lord_id?: string | null;
+    /**
+     * Nakshatra Lord Label
+     *
+     * `nakshatra_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_lord_label?: string | null;
+    /**
      * Sub Lord
      *
      * KP sub-lord.
      */
     sub_lord: string;
+    /**
+     * Sub Lord Id
+     *
+     * Fixed id of `sub_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sub_lord_id?: string | null;
+    /**
+     * Sub Lord Label
+     *
+     * `sub_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sub_lord_label?: string | null;
 };
 
 /**
@@ -8718,17 +10978,65 @@ export type KpRulingPlanetBody = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Sign Lord
      */
     sign_lord: string;
+    /**
+     * Sign Lord Id
+     *
+     * Fixed id of `sign_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_lord_id?: string | null;
+    /**
+     * Sign Lord Label
+     *
+     * `sign_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_lord_label?: string | null;
     /**
      * Nakshatra Lord
      */
     nakshatra_lord: string;
     /**
+     * Nakshatra Lord Id
+     *
+     * Fixed id of `nakshatra_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_lord_id?: string | null;
+    /**
+     * Nakshatra Lord Label
+     *
+     * `nakshatra_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_lord_label?: string | null;
+    /**
      * Sub Lord
      */
     sub_lord: string;
+    /**
+     * Sub Lord Id
+     *
+     * Fixed id of `sub_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sub_lord_id?: string | null;
+    /**
+     * Sub Lord Label
+     *
+     * `sub_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sub_lord_label?: string | null;
 };
 
 /**
@@ -8797,12 +11105,36 @@ export type KpRulingPlanetsResponse = {
      * Day Lord
      */
     day_lord: string;
+    /**
+     * Day Lord Id
+     *
+     * Fixed id of `day_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_lord_id?: string | null;
+    /**
+     * Day Lord Label
+     *
+     * `day_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_lord_label?: string | null;
     moon: KpRulingPlanetBody;
     ascendant: KpRulingPlanetBody;
     /**
      * Ruling Planets
      */
     ruling_planets: Array<string>;
+    /**
+     * Ruling Planet Ids
+     *
+     * Fixed id of `ruling_planets` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ruling_planet_ids?: Array<string> | null;
+    /**
+     * Ruling Planet Labels
+     *
+     * `ruling_planets` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ruling_planet_labels?: Array<string> | null;
 };
 
 /**
@@ -8812,7 +11144,7 @@ export type KpSignificatorsResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -8906,6 +11238,18 @@ export type KaranaData = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Degrees Elapsed
      *
      * Degrees completed within the current karana
@@ -8959,6 +11303,18 @@ export type LalKitabAscendant = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
 };
 
 /**
@@ -9017,6 +11373,18 @@ export type LalKitabNotRemediable = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Lk House
      */
     lk_house: number;
@@ -9037,6 +11405,18 @@ export type LalKitabPlanetRemedy = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Lk House
      */
     lk_house: number;
@@ -9044,6 +11424,18 @@ export type LalKitabPlanetRemedy = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Pucca Ghar
      */
@@ -9232,6 +11624,18 @@ export type LalKitabRinFound = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * House
      */
     house: number;
@@ -9255,6 +11659,18 @@ export type LalKitabRinRemedy = {
      * The planet the debt belongs to.
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Houses
      *
@@ -9594,6 +12010,18 @@ export type MasaName = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Display Name
      *
      * Name with 'Adhik' prefix for an intercalary month.
@@ -9632,9 +12060,19 @@ export type MatchmakingResponse = {
     /**
      * Breakdown
      *
-     * Per-koota score breakdown
+     * Deprecated, removed on 2026-12-21: per-koota score keyed by the old names (Varna, Vashya, Tara, Yoni, GrahaMaitri, Gana, Bhakoot, Nadi). Use kootas.
+     *
+     * @deprecated
      */
     breakdown: {
+        [key: string]: number;
+    };
+    /**
+     * Kootas
+     *
+     * Per-koota score, keyed by fixed id: varna, vashya, tara, yoni, graha_maitri, gana, bhakoot, nadi. doshas.bhakoot_dosha_type_id is the fixed id of doshas.bhakoot_dosha_type when that is present.
+     */
+    kootas?: {
         [key: string]: number;
     };
     /**
@@ -9643,6 +12081,18 @@ export type MatchmakingResponse = {
      * Verdict on the published Ashtakoota bands: Excellent, Very Good, Ordinary or Not Recommended. Nadi 0 is never recommended; Bhakoot 0 is never Excellent.
      */
     compatibility_level: string;
+    /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
     /**
      * Doshas
      *
@@ -9818,6 +12268,18 @@ export type MoonNakshatraSpan = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Start
      *
      * When the Moon entered this nakshatra. ISO 8601 local time with UTC offset.
@@ -9856,6 +12318,18 @@ export type MoonPhaseResponse = {
      * Phase at 18:00 UTC on the date, in Dane Rudhyar's eight 45-degree phases: each phase begins at its angle (New Moon 0-45, Waxing Crescent 45-90, First Quarter 90-135, Waxing Gibbous 135-180, Full Moon 180-225, Waning Gibbous 225-270, Last Quarter 270-315, Waning Crescent 315-360), so the day before a full moon reads Waxing Gibbous. Use principal_phase for the day of an exact phase.
      */
     phase_name: string;
+    /**
+     * Phase Name Id
+     *
+     * Fixed id of `phase_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    phase_name_id?: string | null;
+    /**
+     * Phase Name Label
+     *
+     * `phase_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    phase_name_label?: string | null;
     /**
      * Phase Angle
      *
@@ -9899,6 +12373,18 @@ export type MoonPhaseResponse = {
      */
     next_phase_name: string;
     /**
+     * Next Phase Name Id
+     *
+     * Fixed id of `next_phase_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    next_phase_name_id?: string | null;
+    /**
+     * Next Phase Name Label
+     *
+     * `next_phase_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    next_phase_name_label?: string | null;
+    /**
      * Next Phase Date
      *
      * UTC date (YYYY-MM-DD) of the exact instant of the next principal phase
@@ -9922,6 +12408,18 @@ export type MoonPhaseResponse = {
      * The principal phase (New Moon, First Quarter, Full Moon or Last Quarter) whose exact instant falls on this UTC date, or null. Marks the one day of each phase, as in published phase tables.
      */
     principal_phase?: string | null;
+    /**
+     * Principal Phase Id
+     *
+     * Fixed id of `principal_phase` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    principal_phase_id?: string | null;
+    /**
+     * Principal Phase Label
+     *
+     * `principal_phase` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    principal_phase_label?: string | null;
     /**
      * Principal Phase At
      *
@@ -9947,9 +12445,33 @@ export type MoonSignChange = {
      */
     from_sign: string;
     /**
+     * From Sign Id
+     *
+     * Fixed id of `from_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    from_sign_id?: string | null;
+    /**
+     * From Sign Label
+     *
+     * `from_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    from_sign_label?: string | null;
+    /**
      * To Sign
      */
     to_sign: string;
+    /**
+     * To Sign Id
+     *
+     * Fixed id of `to_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    to_sign_id?: string | null;
+    /**
+     * To Sign Label
+     *
+     * `to_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    to_sign_label?: string | null;
 };
 
 /**
@@ -9966,6 +12488,18 @@ export type MoonSignSpan = {
      * Sidereal sign (Sanskrit name).
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Start
      */
@@ -10012,21 +12546,81 @@ export type MuhurtaCriteria = {
      */
     nakshatras: Array<string>;
     /**
+     * Nakshatra Ids
+     *
+     * Fixed id of `nakshatras` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_ids?: Array<string> | null;
+    /**
+     * Nakshatra Labels
+     *
+     * `nakshatras` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_labels?: Array<string> | null;
+    /**
      * Recommended Nakshatras
      */
     recommended_nakshatras: Array<string>;
+    /**
+     * Recommended Nakshatra Ids
+     *
+     * Fixed id of `recommended_nakshatras` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    recommended_nakshatra_ids?: Array<string> | null;
+    /**
+     * Recommended Nakshatra Labels
+     *
+     * `recommended_nakshatras` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    recommended_nakshatra_labels?: Array<string> | null;
     /**
      * Tithis
      */
     tithis: Array<string>;
     /**
+     * Tithi Ids
+     *
+     * Fixed id of `tithis` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tithi_ids?: Array<string> | null;
+    /**
+     * Tithi Labels
+     *
+     * `tithis` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tithi_labels?: Array<string> | null;
+    /**
      * Weekdays
      */
     weekdays: Array<string>;
     /**
+     * Weekday Ids
+     *
+     * Fixed id of `weekdays` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    weekday_ids?: Array<string> | null;
+    /**
+     * Weekday Labels
+     *
+     * `weekdays` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    weekday_labels?: Array<string> | null;
+    /**
      * Preferred Lagnas
      */
     preferred_lagnas: Array<string>;
+    /**
+     * Preferred Lagna Ids
+     *
+     * Fixed id of `preferred_lagnas` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    preferred_lagna_ids?: Array<string> | null;
+    /**
+     * Preferred Lagna Labels
+     *
+     * `preferred_lagnas` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    preferred_lagna_labels?: Array<string> | null;
     /**
      * Avoided Seasons
      */
@@ -10055,6 +12649,18 @@ export type MuhurtaLagna = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
 };
 
 /**
@@ -10069,6 +12675,18 @@ export type MuhurtaNamed = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
 };
 
 /**
@@ -10220,6 +12838,18 @@ export type MuhurtaResponse = {
      */
     activity: string;
     /**
+     * Activity Id
+     *
+     * Fixed id of `activity` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    activity_id?: string | null;
+    /**
+     * Activity Label
+     *
+     * `activity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    activity_label?: string | null;
+    /**
      * From Date
      */
     from_date: string;
@@ -10326,6 +12956,18 @@ export type MuhurtaWindow = {
      */
     choghadiya: string;
     /**
+     * Choghadiya Id
+     *
+     * Fixed id of `choghadiya` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    choghadiya_id?: string | null;
+    /**
+     * Choghadiya Label
+     *
+     * `choghadiya` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    choghadiya_label?: string | null;
+    /**
      * Choghadiya Type
      */
     choghadiya_type: string;
@@ -10336,11 +12978,35 @@ export type MuhurtaWindow = {
      */
     yoga: string;
     /**
+     * Yoga Id
+     *
+     * Fixed id of `yoga` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    yoga_id?: string | null;
+    /**
+     * Yoga Label
+     *
+     * `yoga` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    yoga_label?: string | null;
+    /**
      * Vara
      *
      * Weekday name (Sanskrit).
      */
     vara: string;
+    /**
+     * Vara Id
+     *
+     * Fixed id of `vara` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vara_id?: string | null;
+    /**
+     * Vara Label
+     *
+     * `vara` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vara_label?: string | null;
     /**
      * Vara Number
      *
@@ -10353,6 +13019,18 @@ export type MuhurtaWindow = {
      * Tithi name; see paksha and tithi_number.
      */
     tithi: string;
+    /**
+     * Tithi Id
+     *
+     * Fixed id of `tithi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tithi_id?: string | null;
+    /**
+     * Tithi Label
+     *
+     * `tithi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tithi_label?: string | null;
     /**
      * Tithi Number
      *
@@ -10418,9 +13096,33 @@ export type MuhurtaWindow = {
      */
     grade: string;
     /**
+     * Grade Id
+     *
+     * Fixed id of `grade` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    grade_id?: string | null;
+    /**
+     * Grade Label
+     *
+     * `grade` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    grade_label?: string | null;
+    /**
      * Paksha
      */
     paksha: string;
+    /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
     nakshatra: MuhurtaNamed;
     /**
      * Yoga Number
@@ -10431,9 +13133,33 @@ export type MuhurtaWindow = {
      */
     karana: string;
     /**
+     * Karana Id
+     *
+     * Fixed id of `karana` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    karana_id?: string | null;
+    /**
+     * Karana Label
+     *
+     * `karana` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    karana_label?: string | null;
+    /**
      * Vara Lord
      */
     vara_lord: string;
+    /**
+     * Vara Lord Id
+     *
+     * Fixed id of `vara_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vara_lord_id?: string | null;
+    /**
+     * Vara Lord Label
+     *
+     * `vara_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vara_lord_label?: string | null;
     /**
      * Rising sign, for activities that use lagna.
      */
@@ -10444,6 +13170,18 @@ export type MuhurtaWindow = {
      * Amanta lunar month.
      */
     masa: string;
+    /**
+     * Masa Id
+     *
+     * Fixed id of `masa` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    masa_id?: string | null;
+    /**
+     * Masa Label
+     *
+     * `masa` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    masa_label?: string | null;
     /**
      * Is Guru Pushya
      */
@@ -10549,6 +13287,18 @@ export type NakshatraData = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Pada
      *
      * Pada number, 1 to 4
@@ -10647,7 +13397,7 @@ export type NakshatraPredictionResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -10681,6 +13431,18 @@ export type NakshatraProfileResponse = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Index
      */
@@ -10747,6 +13509,18 @@ export type NakshatraSpan = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
 };
 
 /**
@@ -10787,6 +13561,18 @@ export type NakshatraWindow = {
      * Nakshatra
      */
     nakshatra: string;
+    /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
 };
 
 /**
@@ -10945,11 +13731,35 @@ export type NatalCrystalContext = {
      */
     lagna_sign: string;
     /**
+     * Lagna Sign Id
+     *
+     * Fixed id of `lagna_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lagna_sign_id?: string | null;
+    /**
+     * Lagna Sign Label
+     *
+     * `lagna_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lagna_sign_label?: string | null;
+    /**
      * Lagna Lord
      *
      * Lord of the 1st house.
      */
     lagna_lord: string;
+    /**
+     * Lagna Lord Id
+     *
+     * Fixed id of `lagna_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lagna_lord_id?: string | null;
+    /**
+     * Lagna Lord Label
+     *
+     * `lagna_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lagna_lord_label?: string | null;
     /**
      * Fifth Sign
      *
@@ -10957,11 +13767,35 @@ export type NatalCrystalContext = {
      */
     fifth_sign: string;
     /**
+     * Fifth Sign Id
+     *
+     * Fixed id of `fifth_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    fifth_sign_id?: string | null;
+    /**
+     * Fifth Sign Label
+     *
+     * `fifth_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    fifth_sign_label?: string | null;
+    /**
      * Fifth Lord
      *
      * Lord of the 5th house (Panchamesh — Lucky Stone).
      */
     fifth_lord: string;
+    /**
+     * Fifth Lord Id
+     *
+     * Fixed id of `fifth_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    fifth_lord_id?: string | null;
+    /**
+     * Fifth Lord Label
+     *
+     * `fifth_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    fifth_lord_label?: string | null;
     /**
      * Ninth Sign
      *
@@ -10969,11 +13803,35 @@ export type NatalCrystalContext = {
      */
     ninth_sign: string;
     /**
+     * Ninth Sign Id
+     *
+     * Fixed id of `ninth_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ninth_sign_id?: string | null;
+    /**
+     * Ninth Sign Label
+     *
+     * `ninth_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ninth_sign_label?: string | null;
+    /**
      * Ninth Lord
      *
      * Lord of the 9th house (Bhagyesh — Fortune Stone).
      */
     ninth_lord: string;
+    /**
+     * Ninth Lord Id
+     *
+     * Fixed id of `ninth_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ninth_lord_id?: string | null;
+    /**
+     * Ninth Lord Label
+     *
+     * `ninth_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ninth_lord_label?: string | null;
     /**
      * Yogakaraka
      *
@@ -10981,11 +13839,35 @@ export type NatalCrystalContext = {
      */
     yogakaraka?: string | null;
     /**
+     * Yogakaraka Id
+     *
+     * Fixed id of `yogakaraka` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    yogakaraka_id?: string | null;
+    /**
+     * Yogakaraka Label
+     *
+     * `yogakaraka` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    yogakaraka_label?: string | null;
+    /**
      * Contraindicated Lords
      *
-     * Planets whose gems are contraindicated in this chart: Dusthana (6/8/12) lords that own no Trikona, plus debilitated or combust planets. Same rule as POST /v1/astro/gemstones.
+     * Planets whose gems are contraindicated in this chart: Dusthana (6/8/12) and 3rd/11th lords that own no Trikona, plus debilitated or combust planets. Same rule as POST /v1/astro/gemstones.
      */
     contraindicated_lords: Array<string>;
+    /**
+     * Contraindicated Lord Ids
+     *
+     * Fixed id of `contraindicated_lords` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    contraindicated_lord_ids?: Array<string> | null;
+    /**
+     * Contraindicated Lord Labels
+     *
+     * `contraindicated_lords` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    contraindicated_lord_labels?: Array<string> | null;
     /**
      * Ayanamsa
      *
@@ -10998,6 +13880,12 @@ export type NatalCrystalContext = {
  * NatalCrystalEntry
  */
 export type NatalCrystalEntry = {
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Slug
      */
@@ -11019,17 +13907,65 @@ export type NatalCrystalEntry = {
      */
     chakras: Array<string>;
     /**
+     * Chakra Ids
+     *
+     * Fixed id of `chakras` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    chakra_ids?: Array<string> | null;
+    /**
+     * Chakra Labels
+     *
+     * `chakras` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    chakra_labels?: Array<string> | null;
+    /**
      * Element
      */
     element: string;
+    /**
+     * Element Id
+     *
+     * Fixed id of `element` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    element_id?: string | null;
+    /**
+     * Element Label
+     *
+     * `element` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element_label?: string | null;
     /**
      * Zodiac Signs
      */
     zodiac_signs: Array<string>;
     /**
+     * Zodiac Sign Ids
+     *
+     * Fixed id of `zodiac_signs` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    zodiac_sign_ids?: Array<string> | null;
+    /**
+     * Zodiac Sign Labels
+     *
+     * `zodiac_signs` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    zodiac_sign_labels?: Array<string> | null;
+    /**
      * Vedic Planet
      */
     vedic_planet: string | null;
+    /**
+     * Vedic Planet Id
+     *
+     * Fixed id of `vedic_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vedic_planet_id?: string | null;
+    /**
+     * Vedic Planet Label
+     *
+     * `vedic_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_planet_label?: string | null;
     /**
      * Vedic Correspondence
      */
@@ -11038,6 +13974,18 @@ export type NatalCrystalEntry = {
      * Western Planet
      */
     western_planet: string | null;
+    /**
+     * Western Planet Id
+     *
+     * Fixed id of `western_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    western_planet_id?: string | null;
+    /**
+     * Western Planet Label
+     *
+     * `western_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    western_planet_label?: string | null;
     /**
      * Keywords
      */
@@ -11060,6 +14008,10 @@ export type NatalCrystalEntry = {
     description: string;
     /**
      * Origins
+     *
+     * Deprecated, removed on 2026-12-21: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
+     *
+     * @deprecated
      */
     origins: Array<string>;
     /**
@@ -11160,7 +14112,7 @@ export type NatalCrystalResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     natal_context: NatalCrystalContext;
@@ -11269,6 +14221,18 @@ export type NatalResponse = {
      */
     ascendant_sign: string;
     /**
+     * Ascendant Sign Id
+     *
+     * Fixed id of `ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_sign_id?: string | null;
+    /**
+     * Ascendant Sign Label
+     *
+     * `ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_sign_label?: string | null;
+    /**
      * Ayanamsa Value
      *
      * Numerical ayanamsa value used in calculations
@@ -11313,11 +14277,35 @@ export type NatalResponse = {
      */
     moon_sign?: string | null;
     /**
+     * Moon Sign Id
+     *
+     * Fixed id of `moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_sign_id?: string | null;
+    /**
+     * Moon Sign Label
+     *
+     * `moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_label?: string | null;
+    /**
      * Moon Nakshatra
      *
      * Moon's nakshatra name, same as the Moon entry in planets
      */
     moon_nakshatra?: string | null;
+    /**
+     * Moon Nakshatra Id
+     *
+     * Fixed id of `moon_nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_nakshatra_id?: string | null;
+    /**
+     * Moon Nakshatra Label
+     *
+     * `moon_nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_nakshatra_label?: string | null;
     /**
      * Moon Sign Interpretation
      *
@@ -11397,6 +14385,18 @@ export type NatalResponse = {
      */
     ascendant_tropical_sign?: string | null;
     /**
+     * Ascendant Tropical Sign Id
+     *
+     * Fixed id of `ascendant_tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_tropical_sign_id?: string | null;
+    /**
+     * Ascendant Tropical Sign Label
+     *
+     * `ascendant_tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_tropical_sign_label?: string | null;
+    /**
      * Ascendant Tropical Sign Index
      */
     ascendant_tropical_sign_index?: number | null;
@@ -11406,6 +14406,18 @@ export type NatalResponse = {
      * Tropical sign of the natal Moon, English name. The sidereal moon_sign and every Moon-based rule are unchanged.
      */
     moon_tropical_sign?: string | null;
+    /**
+     * Moon Tropical Sign Id
+     *
+     * Fixed id of `moon_tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_tropical_sign_id?: string | null;
+    /**
+     * Moon Tropical Sign Label
+     *
+     * `moon_tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_tropical_sign_label?: string | null;
 };
 
 /**
@@ -11795,6 +14807,18 @@ export type PanchangaResponse = {
      */
     paksha?: string | null;
     /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
+    /**
      * Tithis
      *
      * Every tithi active between this sunrise and the next, with start and end.
@@ -11916,11 +14940,35 @@ export type PapasamyamResponse = {
      */
     compatibility_level: string;
     /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
+    /**
      * Imbalance
      *
      * Balanced, Groom heavier or Bride heavier. Bride heavier is never compatible.
      */
     imbalance?: string | null;
+    /**
+     * Imbalance Id
+     *
+     * Fixed id of `imbalance` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    imbalance_id?: string | null;
+    /**
+     * Imbalance Label
+     *
+     * `imbalance` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    imbalance_label?: string | null;
     /**
      * Threshold
      *
@@ -12334,7 +15382,7 @@ export type PitruDoshaResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -12410,6 +15458,18 @@ export type PitruNinthLordAnalysis = {
      */
     planet?: string | null;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * House
      */
     house?: number | null;
@@ -12472,17 +15532,65 @@ export type PlanetNatureEntry = {
      */
     tattva: string | null;
     /**
+     * Tattva Id
+     *
+     * Fixed id of `tattva` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tattva_id?: string | null;
+    /**
+     * Tattva Label
+     *
+     * `tattva` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tattva_label?: string | null;
+    /**
      * Guna
      */
     guna: string;
+    /**
+     * Guna Id
+     *
+     * Fixed id of `guna` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    guna_id?: string | null;
+    /**
+     * Guna Label
+     *
+     * `guna` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    guna_label?: string | null;
     /**
      * Gender
      */
     gender: string;
     /**
+     * Gender Id
+     *
+     * Fixed id of `gender` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    gender_id?: string | null;
+    /**
+     * Gender Label
+     *
+     * `gender` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    gender_label?: string | null;
+    /**
      * Caste
      */
     caste: string;
+    /**
+     * Caste Id
+     *
+     * Fixed id of `caste` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    caste_id?: string | null;
+    /**
+     * Caste Label
+     *
+     * `caste` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    caste_label?: string | null;
     /**
      * Nature
      */
@@ -12491,6 +15599,18 @@ export type PlanetNatureEntry = {
      * Direction
      */
     direction: string;
+    /**
+     * Direction Id
+     *
+     * Fixed id of `direction` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    direction_id?: string | null;
+    /**
+     * Direction Label
+     *
+     * `direction` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    direction_label?: string | null;
     /**
      * Color
      */
@@ -12504,6 +15624,18 @@ export type PlanetNatureEntry = {
      */
     day: string;
     /**
+     * Day Id
+     *
+     * Fixed id of `day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_id?: string | null;
+    /**
+     * Day Label
+     *
+     * `day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_label?: string | null;
+    /**
      * Metal
      */
     metal: string;
@@ -12516,13 +15648,49 @@ export type PlanetNatureEntry = {
      */
     friends: Array<string>;
     /**
+     * Friend Ids
+     *
+     * Fixed id of `friends` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    friend_ids?: Array<string> | null;
+    /**
+     * Friend Labels
+     *
+     * `friends` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    friend_labels?: Array<string> | null;
+    /**
      * Enemies
      */
     enemies: Array<string>;
     /**
+     * Enemy Ids
+     *
+     * Fixed id of `enemies` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    enemy_ids?: Array<string> | null;
+    /**
+     * Enemy Labels
+     *
+     * `enemies` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    enemy_labels?: Array<string> | null;
+    /**
      * Neutrals
      */
     neutrals: Array<string>;
+    /**
+     * Neutral Ids
+     *
+     * Fixed id of `neutrals` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    neutral_ids?: Array<string> | null;
+    /**
+     * Neutral Labels
+     *
+     * `neutrals` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    neutral_labels?: Array<string> | null;
 };
 
 /**
@@ -12536,17 +15704,65 @@ export type PlanetNatureSingleResponse = {
      */
     tattva: string | null;
     /**
+     * Tattva Id
+     *
+     * Fixed id of `tattva` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tattva_id?: string | null;
+    /**
+     * Tattva Label
+     *
+     * `tattva` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tattva_label?: string | null;
+    /**
      * Guna
      */
     guna: string;
+    /**
+     * Guna Id
+     *
+     * Fixed id of `guna` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    guna_id?: string | null;
+    /**
+     * Guna Label
+     *
+     * `guna` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    guna_label?: string | null;
     /**
      * Gender
      */
     gender: string;
     /**
+     * Gender Id
+     *
+     * Fixed id of `gender` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    gender_id?: string | null;
+    /**
+     * Gender Label
+     *
+     * `gender` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    gender_label?: string | null;
+    /**
      * Caste
      */
     caste: string;
+    /**
+     * Caste Id
+     *
+     * Fixed id of `caste` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    caste_id?: string | null;
+    /**
+     * Caste Label
+     *
+     * `caste` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    caste_label?: string | null;
     /**
      * Nature
      */
@@ -12555,6 +15771,18 @@ export type PlanetNatureSingleResponse = {
      * Direction
      */
     direction: string;
+    /**
+     * Direction Id
+     *
+     * Fixed id of `direction` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    direction_id?: string | null;
+    /**
+     * Direction Label
+     *
+     * `direction` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    direction_label?: string | null;
     /**
      * Color
      */
@@ -12568,6 +15796,18 @@ export type PlanetNatureSingleResponse = {
      */
     day: string;
     /**
+     * Day Id
+     *
+     * Fixed id of `day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_id?: string | null;
+    /**
+     * Day Label
+     *
+     * `day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_label?: string | null;
+    /**
      * Metal
      */
     metal: string;
@@ -12580,13 +15820,49 @@ export type PlanetNatureSingleResponse = {
      */
     friends: Array<string>;
     /**
+     * Friend Ids
+     *
+     * Fixed id of `friends` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    friend_ids?: Array<string> | null;
+    /**
+     * Friend Labels
+     *
+     * `friends` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    friend_labels?: Array<string> | null;
+    /**
      * Enemies
      */
     enemies: Array<string>;
     /**
+     * Enemy Ids
+     *
+     * Fixed id of `enemies` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    enemy_ids?: Array<string> | null;
+    /**
+     * Enemy Labels
+     *
+     * `enemies` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    enemy_labels?: Array<string> | null;
+    /**
      * Neutrals
      */
     neutrals: Array<string>;
+    /**
+     * Neutral Ids
+     *
+     * Fixed id of `neutrals` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    neutral_ids?: Array<string> | null;
+    /**
+     * Neutral Labels
+     *
+     * `neutrals` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    neutral_labels?: Array<string> | null;
     /**
      * Planet
      */
@@ -12604,11 +15880,35 @@ export type PlanetPosition = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Sign
      *
      * Zodiac sign name where the planet is placed
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Num
      *
@@ -12627,6 +15927,18 @@ export type PlanetPosition = {
      * Nakshatra name for planetary placement
      */
     nakshatra: string;
+    /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
     /**
      * Nakshatra Pada
      *
@@ -12688,6 +16000,18 @@ export type PlanetPosition = {
      */
     tropical_sign?: string | null;
     /**
+     * Tropical Sign Id
+     *
+     * Fixed id of `tropical_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tropical_sign_id?: string | null;
+    /**
+     * Tropical Sign Label
+     *
+     * `tropical_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tropical_sign_label?: string | null;
+    /**
      * Tropical Sign Index
      *
      * Tropical sign index, 0 = Aries … 11 = Pisces.
@@ -12703,6 +16027,18 @@ export type PlanetSignifications = {
      * Planet
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Id
      */
@@ -12733,6 +16069,18 @@ export type PlanetaryHour = {
      * Planet ruling this hour.
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Start Local
      *
@@ -12834,11 +16182,35 @@ export type PlanetaryHoursResponse = {
      */
     weekday?: string | null;
     /**
+     * Weekday Id
+     *
+     * Fixed id of `weekday` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    weekday_id?: string | null;
+    /**
+     * Weekday Label
+     *
+     * `weekday` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    weekday_label?: string | null;
+    /**
      * Day Ruler
      *
      * Planet of the weekday; it rules the first hour after sunrise.
      */
     day_ruler?: string | null;
+    /**
+     * Day Ruler Id
+     *
+     * Fixed id of `day_ruler` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_ruler_id?: string | null;
+    /**
+     * Day Ruler Label
+     *
+     * `day_ruler` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_ruler_label?: string | null;
     /**
      * Convention
      *
@@ -13010,6 +16382,18 @@ export type PoruthamResponse = {
      */
     compatibility_level: string;
     /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
+    /**
      * Rajju Veto
      */
     rajju_veto: boolean;
@@ -13029,8 +16413,20 @@ export type PoruthamResponse = {
     minimum_poruthams_met?: boolean | null;
     /**
      * Breakdown
+     *
+     * Deprecated, removed on 2026-12-21: the same results keyed by the old names (Dinam, Ganam, Rasiyathipaty, Vasya, ...). Use poruthams.
+     *
+     * @deprecated
      */
     breakdown: {
+        [key: string]: unknown;
+    };
+    /**
+     * Poruthams
+     *
+     * Each porutham's result, keyed by fixed id: dina, gana, mahendra, stree_deergha, yoni, rasi, rasi_adhipati, rajju, vedha, vashya.
+     */
+    poruthams?: {
         [key: string]: unknown;
     };
 };
@@ -13054,11 +16450,35 @@ export type PrashnaHouseAnalysis = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Lord
      *
      * Lord of the quesited house by whole sign (lord of its sign), as BPHS reads lordship.
      */
     lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
     /**
      * Lord Dignity
      */
@@ -13075,6 +16495,18 @@ export type PrashnaHouseAnalysis = {
      * Occupants
      */
     occupants: Array<string>;
+    /**
+     * Occupant Ids
+     *
+     * Fixed id of `occupants` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    occupant_ids?: Array<string> | null;
+    /**
+     * Occupant Labels
+     *
+     * `occupants` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    occupant_labels?: Array<string> | null;
 };
 
 /**
@@ -13090,11 +16522,35 @@ export type PrashnaHouseCusp = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Lord
      *
      * Lord of the sign on this quadrant cusp. House lordship in house_analysis is whole sign and can differ.
      */
     lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
     /**
      * Longitude
      */
@@ -13114,6 +16570,18 @@ export type PrashnaLagna = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Longitude
      */
     longitude: number;
@@ -13121,6 +16589,18 @@ export type PrashnaLagna = {
      * Lord
      */
     lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
 };
 
 /**
@@ -13140,9 +16620,33 @@ export type PrashnaMoon = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Nakshatra
      */
     nakshatra: string;
+    /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
     /**
      * Phase
      */
@@ -13181,6 +16685,18 @@ export type PrashnaPlanetSummary = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * House
      */
@@ -13262,13 +16778,13 @@ export type PrashnaResponse = {
     /**
      * Ithsala Applying
      *
-     * Tajika Ithasala (applying) between the Lagna lord and the quesited house lord, by the Varshaphal rule: Tajika aspect by sign (same sign, 3rd/11th, 4th/10th, 5th/9th, 7th), the faster planet by mean motion (Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn) behind the slower in degrees within the mean of their Deeptamsas. Retrogression is not modelled. False when one planet rules both houses (always for 'self'; compare lagna.lord and house_analysis.lord).
+     * Tajika Ithasala (applying) between the Lagna lord and the quesited house lord, by the Varshaphal rule: Tajika aspect by sign (same sign, 3rd/11th, 4th/10th, 5th/9th, 7th), the gap between their degrees closing by their true daily motions (retrograde included: vakra-ithasala) within the mean of their Deeptamsas. False when one planet rules both houses (always for 'self'; compare lagna.lord and house_analysis.lord).
      */
     ithsala_applying: boolean;
     /**
      * Ithsala Separating
      *
-     * Tajika Musaripha (separating): the two lords in Tajika aspect within the same orb but the faster planet already past the slower one's degree. False when one planet rules both houses.
+     * Tajika Musaripha (separating): the two lords in Tajika aspect within the same orb but the gap between their degrees opening. False when one planet rules both houses.
      */
     ithsala_separating: boolean;
     /**
@@ -13320,6 +16836,18 @@ export type ProfectedSignPlanetSchema = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Degree In Sign
      */
     degree_in_sign: number;
@@ -13360,6 +16888,18 @@ export type ProfectionYearSchema = {
      */
     profected_sign: string;
     /**
+     * Profected Sign Id
+     *
+     * Fixed id of `profected_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    profected_sign_id?: string | null;
+    /**
+     * Profected Sign Label
+     *
+     * `profected_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    profected_sign_label?: string | null;
+    /**
      * Profected Sign Index
      */
     profected_sign_index: number;
@@ -13369,6 +16909,18 @@ export type ProfectionYearSchema = {
      * Traditional ruler of the profected sign (lord of the year).
      */
     year_lord: string;
+    /**
+     * Year Lord Id
+     *
+     * Fixed id of `year_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    year_lord_id?: string | null;
+    /**
+     * Year Lord Label
+     *
+     * `year_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    year_lord_label?: string | null;
 };
 
 /**
@@ -13450,7 +17002,7 @@ export type ProfectionsResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -13476,6 +17028,18 @@ export type ProfectionsResponse = {
      */
     ascendant_sign: string;
     /**
+     * Ascendant Sign Id
+     *
+     * Fixed id of `ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    ascendant_sign_id?: string | null;
+    /**
+     * Ascendant Sign Label
+     *
+     * `ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    ascendant_sign_label?: string | null;
+    /**
      * Ascendant Sign Index
      */
     ascendant_sign_index: number;
@@ -13488,6 +17052,18 @@ export type ProfectionsResponse = {
      */
     profected_sign: string;
     /**
+     * Profected Sign Id
+     *
+     * Fixed id of `profected_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    profected_sign_id?: string | null;
+    /**
+     * Profected Sign Label
+     *
+     * `profected_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    profected_sign_label?: string | null;
+    /**
      * Profected Sign Index
      */
     profected_sign_index: number;
@@ -13497,6 +17073,18 @@ export type ProfectionsResponse = {
      * Lord of the year: traditional ruler of the profected sign (Ptolemy, Tetrabiblos I.17).
      */
     year_lord: string;
+    /**
+     * Year Lord Id
+     *
+     * Fixed id of `year_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    year_lord_id?: string | null;
+    /**
+     * Year Lord Label
+     *
+     * `year_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    year_lord_label?: string | null;
     /**
      * Where the year lord sits in the birth chart.
      */
@@ -13526,6 +17114,18 @@ export type ProgressedPlanetSchema = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Longitude
      */
     longitude: number;
@@ -13533,6 +17133,18 @@ export type ProgressedPlanetSchema = {
      * Sign
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      */
@@ -13552,7 +17164,7 @@ export type ProgressedPlanetSchema = {
     /**
      * Dignity Score
      *
-     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). Full traditional scoring is in essential_dignities (natal and return charts).
+     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
      */
     dignity_score: number;
     /**
@@ -13646,6 +17258,18 @@ export type PujaSuggestionEntry = {
      */
     day: string;
     /**
+     * Day Id
+     *
+     * Fixed id of `day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_id?: string | null;
+    /**
+     * Day Label
+     *
+     * `day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_label?: string | null;
+    /**
      * Offerings
      */
     offerings: Array<string>;
@@ -13675,6 +17299,18 @@ export type PujaSuggestionSingleResponse = {
      * Day
      */
     day: string;
+    /**
+     * Day Id
+     *
+     * Fixed id of `day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    day_id?: string | null;
+    /**
+     * Day Label
+     *
+     * `day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    day_label?: string | null;
     /**
      * Offerings
      */
@@ -13792,9 +17428,33 @@ export type RangeEvent = {
      */
     planet?: string | null;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Title
      */
     title: string;
+    /**
+     * Title Id
+     *
+     * Fixed id of `title` when the event is a lunation titled by its moon phase ("full_moon"); absent for other events (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    title_id?: string | null;
+    /**
+     * Title Label
+     *
+     * `title` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    title_label?: string | null;
     /**
      * Time Utc
      *
@@ -13908,6 +17568,18 @@ export type RashiDrishtiEntry = {
      */
     from_sign: string;
     /**
+     * From Sign Id
+     *
+     * Fixed id of `from_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    from_sign_id?: string | null;
+    /**
+     * From Sign Label
+     *
+     * `from_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    from_sign_label?: string | null;
+    /**
      * From Sign Num
      *
      * Aspecting sign index 0-11
@@ -13919,6 +17591,18 @@ export type RashiDrishtiEntry = {
      * Aspected sign (Sanskrit)
      */
     to_sign: string;
+    /**
+     * To Sign Id
+     *
+     * Fixed id of `to_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    to_sign_id?: string | null;
+    /**
+     * To Sign Label
+     *
+     * `to_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    to_sign_label?: string | null;
     /**
      * To Sign Num
      *
@@ -14073,7 +17757,7 @@ export type RemediesResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -14106,6 +17790,18 @@ export type ReturnChartResponse = {
      * Planet
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Natal Longitude
      *
@@ -14141,6 +17837,18 @@ export type Ritu = {
      */
     vedic: string;
     /**
+     * Vedic Id
+     *
+     * Fixed id of `vedic` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vedic_id?: string | null;
+    /**
+     * Vedic Label
+     *
+     * `vedic` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_label?: string | null;
+    /**
      * Vedic English
      */
     vedic_english: string;
@@ -14150,6 +17858,18 @@ export type Ritu = {
      * Season from the tropical Sun.
      */
     drik: string;
+    /**
+     * Drik Id
+     *
+     * Fixed id of `drik` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    drik_id?: string | null;
+    /**
+     * Drik Label
+     *
+     * `drik` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    drik_label?: string | null;
     /**
      * Drik English
      */
@@ -14192,6 +17912,18 @@ export type RudrakshaEntry = {
      * Wearing Day
      */
     wearing_day: string;
+    /**
+     * Wearing Day Id
+     *
+     * Fixed id of `wearing_day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    wearing_day_id?: string | null;
+    /**
+     * Wearing Day Label
+     *
+     * `wearing_day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    wearing_day_label?: string | null;
     /**
      * Mala Beads
      */
@@ -14238,6 +17970,18 @@ export type RudrakshaSingleResponse = {
      * Wearing Day
      */
     wearing_day: string;
+    /**
+     * Wearing Day Id
+     *
+     * Fixed id of `wearing_day` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    wearing_day_id?: string | null;
+    /**
+     * Wearing Day Label
+     *
+     * `wearing_day` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    wearing_day_label?: string | null;
     /**
      * Mala Beads
      */
@@ -14332,6 +18076,18 @@ export type SadeSatiPhase = {
      * Saturn Sign
      */
     saturn_sign: string;
+    /**
+     * Saturn Sign Id
+     *
+     * Fixed id of `saturn_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    saturn_sign_id?: string | null;
+    /**
+     * Saturn Sign Label
+     *
+     * `saturn_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    saturn_sign_label?: string | null;
     /**
      * Intensity
      */
@@ -14430,6 +18186,18 @@ export type SadeSatiResponse = {
      * Natal Moon Sign
      */
     natal_moon_sign: string;
+    /**
+     * Natal Moon Sign Id
+     *
+     * Fixed id of `natal_moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    natal_moon_sign_id?: string | null;
+    /**
+     * Natal Moon Sign Label
+     *
+     * `natal_moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    natal_moon_sign_label?: string | null;
     /**
      * Natal Moon Sign Index
      */
@@ -14537,6 +18305,18 @@ export type SahamEntry = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Degree In Sign
      */
     degree_in_sign: number;
@@ -14546,6 +18326,18 @@ export type SahamEntry = {
      * Classical lord of the sign where this Saham falls.
      */
     saham_lord: string;
+    /**
+     * Saham Lord Id
+     *
+     * Fixed id of `saham_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    saham_lord_id?: string | null;
+    /**
+     * Saham Lord Label
+     *
+     * `saham_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    saham_lord_label?: string | null;
     /**
      * Formula Used
      *
@@ -14561,7 +18353,7 @@ export type SahamResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -14624,6 +18416,18 @@ export type Samvat = {
      * Name of the Shaka year in the 60-year Chandramana cycle.
      */
     samvatsara: string;
+    /**
+     * Samvatsara Id
+     *
+     * Fixed id of `samvatsara` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    samvatsara_id?: string | null;
+    /**
+     * Samvatsara Label
+     *
+     * `samvatsara` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    samvatsara_label?: string | null;
 };
 
 /**
@@ -14699,6 +18503,18 @@ export type SecondaryProgressionResponse = {
      */
     progressed_ascendant_sign: string;
     /**
+     * Progressed Ascendant Sign Id
+     *
+     * Fixed id of `progressed_ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    progressed_ascendant_sign_id?: string | null;
+    /**
+     * Progressed Ascendant Sign Label
+     *
+     * `progressed_ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    progressed_ascendant_sign_label?: string | null;
+    /**
      * Progressed Mc
      *
      * Progressed MC: natal MC advanced by the solar arc in longitude
@@ -14708,6 +18524,18 @@ export type SecondaryProgressionResponse = {
      * Progressed Mc Sign
      */
     progressed_mc_sign: string;
+    /**
+     * Progressed Mc Sign Id
+     *
+     * Fixed id of `progressed_mc_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    progressed_mc_sign_id?: string | null;
+    /**
+     * Progressed Mc Sign Label
+     *
+     * `progressed_mc_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    progressed_mc_sign_label?: string | null;
 };
 
 /**
@@ -14754,6 +18582,18 @@ export type SignSpan = {
      * Name
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
 };
 
 /**
@@ -14875,6 +18715,18 @@ export type SmallPanotiPeriod = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Position From Moon
      */
     position_from_moon: number;
@@ -14923,6 +18775,18 @@ export type SolarArcPlanetSchema = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Natal Longitude
      */
     natal_longitude: number;
@@ -14934,6 +18798,18 @@ export type SolarArcPlanetSchema = {
      * Sign
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      */
@@ -14949,7 +18825,7 @@ export type SolarArcPlanetSchema = {
     /**
      * Dignity Score
      *
-     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). Full traditional scoring is in essential_dignities (natal and return charts).
+     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
      */
     dignity_score: number;
     /**
@@ -15005,6 +18881,18 @@ export type SolarArcResponse = {
      */
     directed_ascendant_sign: string;
     /**
+     * Directed Ascendant Sign Id
+     *
+     * Fixed id of `directed_ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    directed_ascendant_sign_id?: string | null;
+    /**
+     * Directed Ascendant Sign Label
+     *
+     * `directed_ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    directed_ascendant_sign_label?: string | null;
+    /**
      * Directed Mc
      */
     directed_mc: number;
@@ -15012,6 +18900,18 @@ export type SolarArcResponse = {
      * Directed Mc Sign
      */
     directed_mc_sign: string;
+    /**
+     * Directed Mc Sign Id
+     *
+     * Fixed id of `directed_mc_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    directed_mc_sign_id?: string | null;
+    /**
+     * Directed Mc Sign Label
+     *
+     * `directed_mc_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    directed_mc_sign_label?: string | null;
 };
 
 /**
@@ -15281,9 +19181,33 @@ export type SynastryAspectSchema = {
      */
     person1_planet: string;
     /**
+     * Person1 Planet Id
+     *
+     * Fixed id of `person1_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person1_planet_id?: string | null;
+    /**
+     * Person1 Planet Label
+     *
+     * `person1_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person1_planet_label?: string | null;
+    /**
      * Person2 Planet
      */
     person2_planet: string;
+    /**
+     * Person2 Planet Id
+     *
+     * Fixed id of `person2_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person2_planet_id?: string | null;
+    /**
+     * Person2 Planet Label
+     *
+     * `person2_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person2_planet_label?: string | null;
     /**
      * Type
      */
@@ -15479,6 +19403,18 @@ export type TamilPanchangaResponse = {
      */
     tamil_month: string;
     /**
+     * Tamil Month Id
+     *
+     * Fixed id of `tamil_month` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    tamil_month_id?: string | null;
+    /**
+     * Tamil Month Label
+     *
+     * `tamil_month` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tamil_month_label?: string | null;
+    /**
      * Rahu Kalam — inauspicious period, avoid new beginnings.
      */
     rahu_kalam: TamilKaalPeriod;
@@ -15527,11 +19463,35 @@ export type TaraInfo = {
      */
     cycle_name: string;
     /**
+     * Cycle Name Id
+     *
+     * Fixed id of `cycle_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    cycle_name_id?: string | null;
+    /**
+     * Cycle Name Label
+     *
+     * `cycle_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    cycle_name_label?: string | null;
+    /**
      * Name
      *
-     * Tara name: Janma, Sampat, Vipat, Kshema, Pratyak, Sadhana, Naidhana, Mitra, Ati-Mitra (Anujanma/Trijanma for the 10th and 19th).
+     * Tara name: Janma, Sampat, Vipat, Kshema, Pratyak, Sadhana, Naidhana, Mitra, Parama Mitra (Anujanma/Trijanma for the 10th and 19th).
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Meaning
      */
@@ -15539,7 +19499,7 @@ export type TaraInfo = {
     /**
      * Is Favorable
      *
-     * True for Sampat, Kshema, Sadhana, Mitra and Ati-Mitra.
+     * True for Sampat, Kshema, Sadhana, Mitra and Parama Mitra.
      */
     is_favorable: boolean;
     /**
@@ -15555,7 +19515,7 @@ export type TarabalaDetail = {
     /**
      * Tara Number
      *
-     * 1-9: Janma, Sampat, Vipat, Kshema, Pratyak, Sadhana, Naidhana, Mitra, Ati-Mitra.
+     * 1-9: Janma, Sampat, Vipat, Kshema, Pratyak, Sadhana, Naidhana, Mitra, Parama Mitra.
      */
     tara_number: number;
     /**
@@ -15577,11 +19537,35 @@ export type TarabalaDetail = {
      */
     cycle_name?: string | null;
     /**
+     * Cycle Name Id
+     *
+     * Fixed id of `cycle_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    cycle_name_id?: string | null;
+    /**
+     * Cycle Name Label
+     *
+     * `cycle_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    cycle_name_label?: string | null;
+    /**
      * Name
      *
      * Tara name; the first tara of rounds 2 and 3 is Anujanma and Trijanma.
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Meaning
      */
@@ -15615,6 +19599,18 @@ export type TarabalaNatal = {
      */
     moon_nakshatra: string;
     /**
+     * Moon Nakshatra Id
+     *
+     * Fixed id of `moon_nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_nakshatra_id?: string | null;
+    /**
+     * Moon Nakshatra Label
+     *
+     * `moon_nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_nakshatra_label?: string | null;
+    /**
      * Moon Sign Index
      */
     moon_sign_index: number;
@@ -15622,6 +19618,18 @@ export type TarabalaNatal = {
      * Moon Sign
      */
     moon_sign: string;
+    /**
+     * Moon Sign Id
+     *
+     * Fixed id of `moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_sign_id?: string | null;
+    /**
+     * Moon Sign Label
+     *
+     * `moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_label?: string | null;
 };
 
 /**
@@ -15768,6 +19776,12 @@ export type TarabalaResponse = {
  */
 export type TarotCardSchema = {
     /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Id
      *
      * Unique slug identifier e.g. 'the-fool'
@@ -15896,6 +19910,18 @@ export type ThirumanaPoruthamResponse = {
      */
     compatibility_level: string;
     /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
+    /**
      * Rajju Veto
      */
     rajju_veto: boolean;
@@ -15916,13 +19942,37 @@ export type ThirumanaPoruthamResponse = {
      */
     rajju_severity_label: string | null;
     /**
+     * Rajju Severity Label Id
+     *
+     * Fixed id of `rajju_severity_label` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rajju_severity_label_id?: string | null;
+    /**
+     * Rajju Severity Label Text
+     *
+     * `rajju_severity_label` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rajju_severity_label_text?: string | null;
+    /**
      * Tradition
      */
     tradition: string;
     /**
      * Breakdown
+     *
+     * Deprecated, removed on 2026-12-21: the same results keyed by the old names ("Dina Porutham" ... "Varna Porutham"). Use poruthams.
+     *
+     * @deprecated
      */
     breakdown: {
+        [key: string]: unknown;
+    };
+    /**
+     * Poruthams
+     *
+     * Each porutham's result, keyed by fixed id: dina, gana, mahendra, stree_deergha, yoni, rasi, rasi_adhipati, rajju, vedha, vashya, nadi, varna.
+     */
+    poruthams?: {
         [key: string]: unknown;
     };
 };
@@ -16004,11 +20054,35 @@ export type TithiData = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Paksha
      *
      * Paksha — Shukla (waxing) or Krishna (waning)
      */
     paksha: string;
+    /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
     /**
      * Degrees Elapsed
      *
@@ -16096,9 +20170,33 @@ export type TransitAspectSchema = {
      */
     transit_planet: string;
     /**
+     * Transit Planet Id
+     *
+     * Fixed id of `transit_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    transit_planet_id?: string | null;
+    /**
+     * Transit Planet Label
+     *
+     * `transit_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    transit_planet_label?: string | null;
+    /**
      * Natal Planet
      */
     natal_planet: string;
+    /**
+     * Natal Planet Id
+     *
+     * Fixed id of `natal_planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    natal_planet_id?: string | null;
+    /**
+     * Natal Planet Label
+     *
+     * `natal_planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    natal_planet_label?: string | null;
     /**
      * Type
      */
@@ -16140,6 +20238,18 @@ export type TransitMoonRef = {
      */
     nakshatra: string;
     /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
+    /**
      * Nakshatra Index
      */
     nakshatra_index: number;
@@ -16158,9 +20268,33 @@ export type TransitNakshatraQuality = {
      */
     nakshatra: string;
     /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
+    /**
      * Quality Type
      */
     quality_type: string;
+    /**
+     * Quality Type Id
+     *
+     * Fixed id of `quality_type` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    quality_type_id?: string | null;
+    /**
+     * Quality Type Label
+     *
+     * `quality_type` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    quality_type_label?: string | null;
     /**
      * English
      */
@@ -16183,6 +20317,18 @@ export type TransitNakshatraTara = {
      * Nakshatra
      */
     nakshatra: string;
+    /**
+     * Nakshatra Id
+     *
+     * Fixed id of `nakshatra` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    nakshatra_id?: string | null;
+    /**
+     * Nakshatra Label
+     *
+     * `nakshatra` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nakshatra_label?: string | null;
     /**
      * Nakshatra Index
      */
@@ -16211,6 +20357,18 @@ export type TransitPlanetRowSchema = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Longitude
      */
     longitude: number;
@@ -16218,6 +20376,18 @@ export type TransitPlanetRowSchema = {
      * Sign
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      */
@@ -16329,11 +20499,35 @@ export type UpapadaLagna = {
      */
     sign_name: string;
     /**
+     * Sign Name Id
+     *
+     * Fixed id of `sign_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_name_id?: string | null;
+    /**
+     * Sign Name Label
+     *
+     * `sign_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_name_label?: string | null;
+    /**
      * Upapada Lord
      *
      * Lord of the Upapada sign
      */
     upapada_lord: string;
+    /**
+     * Upapada Lord Id
+     *
+     * Fixed id of `upapada_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    upapada_lord_id?: string | null;
+    /**
+     * Upapada Lord Label
+     *
+     * `upapada_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    upapada_lord_label?: string | null;
     /**
      * Second From Upapada Sign Index
      *
@@ -16347,11 +20541,35 @@ export type UpapadaLagna = {
      */
     second_from_upapada_sign_name?: string | null;
     /**
+     * Second From Upapada Sign Name Id
+     *
+     * Fixed id of `second_from_upapada_sign_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    second_from_upapada_sign_name_id?: string | null;
+    /**
+     * Second From Upapada Sign Name Label
+     *
+     * `second_from_upapada_sign_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    second_from_upapada_sign_name_label?: string | null;
+    /**
      * Planets In Second From Upapada
      *
      * Grahas occupying the sign second from Upapada
      */
     planets_in_second_from_upapada?: Array<string>;
+    /**
+     * Planets In Second From Upapada Ids
+     *
+     * Fixed id of `planets_in_second_from_upapada` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planets_in_second_from_upapada_ids?: Array<string> | null;
+    /**
+     * Planets In Second From Upapada Labels
+     *
+     * `planets_in_second_from_upapada` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planets_in_second_from_upapada_labels?: Array<string> | null;
     /**
      * Has Benefic In Second From Upapada
      *
@@ -16383,11 +20601,35 @@ export type VaraData = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Lord
      *
      * Planetary lord of the weekday, e.g. Sun, Moon
      */
     lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
     /**
      * End Time
      */
@@ -16426,6 +20668,18 @@ export type VarshaPati = {
      * Planet
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Role
      */
@@ -16471,6 +20725,18 @@ export type VarshaphalMuntha = {
      */
     rashi: string;
     /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
+    /**
      * Age Years
      *
      * Completed years for this varsha: target_year minus birth year (Tajika Neelakanthi), not read off the return's UTC date.
@@ -16480,6 +20746,18 @@ export type VarshaphalMuntha = {
      * Muntha Lord
      */
     muntha_lord?: string | null;
+    /**
+     * Muntha Lord Id
+     *
+     * Fixed id of `muntha_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    muntha_lord_id?: string | null;
+    /**
+     * Muntha Lord Label
+     *
+     * `muntha_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    muntha_lord_label?: string | null;
 };
 
 /**
@@ -16498,6 +20776,18 @@ export type VarshaphalPlanet = {
      * Rashi
      */
     rashi: string;
+    /**
+     * Rashi Id
+     *
+     * Fixed id of `rashi` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    rashi_id?: string | null;
+    /**
+     * Rashi Label
+     *
+     * `rashi` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rashi_label?: string | null;
     /**
      * Degree
      */
@@ -16590,7 +20880,7 @@ export type VarshaphalResponse = {
     /**
      * Birth Time Provided
      *
-     * True when a birth time was supplied. False when it was not: house, Ascendant and Moon-dependent results then carry the accuracy limits of an unknown birth time.
+     * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
      */
     birth_time_provided?: boolean;
     /**
@@ -16620,6 +20910,18 @@ export type VarshaphalResponse = {
      */
     natal_lagna: string;
     /**
+     * Natal Lagna Id
+     *
+     * Fixed id of `natal_lagna` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    natal_lagna_id?: string | null;
+    /**
+     * Natal Lagna Label
+     *
+     * `natal_lagna` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    natal_lagna_label?: string | null;
+    /**
      * Natal Lagna Index
      */
     natal_lagna_index: number;
@@ -16630,11 +20932,35 @@ export type VarshaphalResponse = {
      */
     year_lord: string;
     /**
+     * Year Lord Id
+     *
+     * Fixed id of `year_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    year_lord_id?: string | null;
+    /**
+     * Year Lord Label
+     *
+     * `year_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    year_lord_label?: string | null;
+    /**
      * Vara Lord
      *
      * Weekday (vara) lord at the solar-return instant (same value as year_lord).
      */
     vara_lord?: string | null;
+    /**
+     * Vara Lord Id
+     *
+     * Fixed id of `vara_lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    vara_lord_id?: string | null;
+    /**
+     * Vara Lord Label
+     *
+     * `vara_lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vara_lord_label?: string | null;
     muntha: VarshaphalMuntha;
     /**
      * Planets
@@ -16654,6 +20980,18 @@ export type VarshaphalResponse = {
      * Sanskrit sign name of the Varshaphal ascendant.
      */
     varshaphal_ascendant_sign?: string | null;
+    /**
+     * Varshaphal Ascendant Sign Id
+     *
+     * Fixed id of `varshaphal_ascendant_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    varshaphal_ascendant_sign_id?: string | null;
+    /**
+     * Varshaphal Ascendant Sign Label
+     *
+     * `varshaphal_ascendant_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    varshaphal_ascendant_sign_label?: string | null;
     /**
      * Varshaphal Ascendant Sign Index
      *
@@ -16682,7 +21020,7 @@ export type VarshaphalResponse = {
     /**
      * Tajika Planet Pairs
      *
-     * Pairs of the seven grahas (no Rahu/Ketu) in Tajika aspect by sign: same sign (conjunction), 3rd/11th (mitra), 4th/10th (vikrama), 5th/9th (labha), 7th (shatru). Keys: planet_a, planet_b, house_a, house_b (whole-sign houses from the Varsha lagna), diff_ab, diff_ba, aspect_ab, aspect_ba, faster_planet (by mean motion: Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn), orb_degrees (gap between their degrees within sign), orb_limit (mean of the two Deeptamsas), is_ithsala (faster planet behind the slower one within orb_limit), ithsala_type ('poorna' within 1 degree, 'vartamana' otherwise, null when not ithsala), is_musaripha (faster planet already past, within orb_limit). Retrogression is not modelled.
+     * Pairs of the seven grahas (no Rahu/Ketu) in Tajika aspect by sign: same sign (conjunction), 3rd/11th (mitra), 4th/10th (vikrama), 5th/9th (labha), 7th (shatru). Keys: planet_a, planet_b, house_a, house_b (whole-sign houses from the Varsha lagna), diff_ab, diff_ba, aspect_ab, aspect_ba, faster_planet (by true daily motion at the solar return, as Tajika Neelakanthi's commentators require), orb_degrees (gap between their degrees within sign), orb_limit (mean of the two Deeptamsas), is_ithsala (the gap is closing by the two planets' true motions, within orb_limit; with both direct, the faster planet is behind), ithsala_type ('poorna' within 1 degree, 'vartamana' otherwise, null when not ithsala), is_vakra (an ithsala with a retrograde planet: vakra-ithasala), is_musaripha (within orb_limit but the gap is opening).
      */
     tajika_planet_pairs: Array<{
         [key: string]: unknown;
@@ -16946,6 +21284,18 @@ export type VoidOfCourseLastAspect = {
      */
     planet: string;
     /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
+    /**
      * Aspect
      *
      * Aspect type: conjunction, sextile, square, trine or opposition.
@@ -16988,6 +21338,18 @@ export type VoidOfCoursePeriod = {
      */
     moon_sign: string;
     /**
+     * Moon Sign Id
+     *
+     * Fixed id of `moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_sign_id?: string | null;
+    /**
+     * Moon Sign Label
+     *
+     * `moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_label?: string | null;
+    /**
      * Moon Sign Index
      */
     moon_sign_index: number;
@@ -16997,6 +21359,18 @@ export type VoidOfCoursePeriod = {
      * Sign the Moon enters at end_utc.
      */
     next_sign: string;
+    /**
+     * Next Sign Id
+     *
+     * Fixed id of `next_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    next_sign_id?: string | null;
+    /**
+     * Next Sign Label
+     *
+     * `next_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    next_sign_label?: string | null;
     /**
      * Next Sign Index
      */
@@ -17108,6 +21482,18 @@ export type WesternAngle = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Sign Index
      *
      * Sign index 0=Aries … 11=Pisces
@@ -17130,9 +21516,33 @@ export type WesternAspect = {
      */
     planet_a: string;
     /**
+     * Planet A Id
+     *
+     * Fixed id of `planet_a` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_a_id?: string | null;
+    /**
+     * Planet A Label
+     *
+     * `planet_a` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_a_label?: string | null;
+    /**
      * Planet B
      */
     planet_b: string;
+    /**
+     * Planet B Id
+     *
+     * Fixed id of `planet_b` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_b_id?: string | null;
+    /**
+     * Planet B Label
+     *
+     * `planet_b` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_b_label?: string | null;
     /**
      * Type
      *
@@ -17666,11 +22076,35 @@ export type WesternDayMoon = {
      */
     sign_at_start: string;
     /**
+     * Sign At Start Id
+     *
+     * Fixed id of `sign_at_start` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_at_start_id?: string | null;
+    /**
+     * Sign At Start Label
+     *
+     * `sign_at_start` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_at_start_label?: string | null;
+    /**
      * Sign At End
      *
      * Tropical Moon sign at the midnight closing it.
      */
     sign_at_end: string;
+    /**
+     * Sign At End Id
+     *
+     * Fixed id of `sign_at_end` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_at_end_id?: string | null;
+    /**
+     * Sign At End Label
+     *
+     * `sign_at_end` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_at_end_label?: string | null;
     /**
      * Sign Changes
      *
@@ -17683,6 +22117,18 @@ export type WesternDayMoon = {
      * Moon phase for the date (eight 45° phases).
      */
     phase_name: string;
+    /**
+     * Phase Name Id
+     *
+     * Fixed id of `phase_name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    phase_name_id?: string | null;
+    /**
+     * Phase Name Label
+     *
+     * `phase_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    phase_name_label?: string | null;
     /**
      * Illumination Pct
      */
@@ -17809,9 +22255,33 @@ export type WesternDayVoidPeriod = {
      */
     moon_sign: string;
     /**
+     * Moon Sign Id
+     *
+     * Fixed id of `moon_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    moon_sign_id?: string | null;
+    /**
+     * Moon Sign Label
+     *
+     * `moon_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_label?: string | null;
+    /**
      * Next Sign
      */
     next_sign: string;
+    /**
+     * Next Sign Id
+     *
+     * Fixed id of `next_sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    next_sign_id?: string | null;
+    /**
+     * Next Sign Label
+     *
+     * `next_sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    next_sign_label?: string | null;
     last_aspect?: VoidOfCourseLastAspect | null;
     /**
      * Whole Sign Void
@@ -18369,6 +22839,18 @@ export type WesternHouseCusp = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Sign Index
      */
     sign_index: number;
@@ -18543,6 +23025,18 @@ export type WesternPlanetPosition = {
      */
     name: string;
     /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Longitude
      *
      * Tropical ecliptic longitude 0–360°
@@ -18554,6 +23048,18 @@ export type WesternPlanetPosition = {
      * Zodiac sign name
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      */
@@ -18583,7 +23089,7 @@ export type WesternPlanetPosition = {
     /**
      * Dignity Score
      *
-     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). Full traditional scoring is in essential_dignities (natal and return charts).
+     * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
      */
     dignity_score: number;
     /**
@@ -18621,6 +23127,12 @@ export type WesternPoint = {
      */
     name: string;
     /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
      * Longitude
      *
      * Tropical ecliptic longitude 0–360°
@@ -18632,6 +23144,18 @@ export type WesternPoint = {
      * Zodiac sign name
      */
     sign: string;
+    /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
     /**
      * Sign Index
      *
@@ -18757,6 +23281,18 @@ export type YearLordNatalSchema = {
      */
     sign: string;
     /**
+     * Sign Id
+     *
+     * Fixed id of `sign` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign_id?: string | null;
+    /**
+     * Sign Label
+     *
+     * `sign` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign_label?: string | null;
+    /**
      * Sign Index
      */
     sign_index: number;
@@ -18851,6 +23387,18 @@ export type YogaData = {
      * Yoga name, e.g. Vishkumbha, Shiva
      */
     name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
     /**
      * Is Inauspicious
      *
@@ -18956,6 +23504,18 @@ export type YogaResult = {
      */
     yoga_name: string;
     /**
+     * Yoga Id
+     *
+     * Fixed id of the yoga (e.g. "gajakesari_yoga", "raja_yoga"). The same for every chart and every variant of the label, so it is safe to store and compare; yoga_name carries the chart's details and may change wording.
+     */
+    yoga_id?: string;
+    /**
+     * Yoga Label
+     *
+     * `yoga_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    yoga_label?: string | null;
+    /**
      * Category
      *
      * Yoga category bucket
@@ -19017,11 +23577,35 @@ export type YoginiPeriod = {
      */
     yogini: string;
     /**
+     * Yogini Id
+     *
+     * Fixed id of `yogini` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    yogini_id?: string | null;
+    /**
+     * Yogini Label
+     *
+     * `yogini` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    yogini_label?: string | null;
+    /**
      * Planet
      *
      * Planetary lord of this Yogini
      */
     planet: string;
+    /**
+     * Planet Id
+     *
+     * Fixed id of `planet` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    planet_id?: string | null;
+    /**
+     * Planet Label
+     *
+     * `planet` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    planet_label?: string | null;
     /**
      * Start Jd
      *
@@ -19151,9 +23735,33 @@ export type ZodiacCompatibilityResponse = {
      */
     sign1: string;
     /**
+     * Sign1 Id
+     *
+     * Fixed id of `sign1` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign1_id?: string | null;
+    /**
+     * Sign1 Label
+     *
+     * `sign1` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign1_label?: string | null;
+    /**
      * Sign2
      */
     sign2: string;
+    /**
+     * Sign2 Id
+     *
+     * Fixed id of `sign2` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    sign2_id?: string | null;
+    /**
+     * Sign2 Label
+     *
+     * `sign2` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sign2_label?: string | null;
     /**
      * Element1
      */
@@ -19214,6 +23822,14 @@ export type AppApiResponseApiResponseCompatibilityResponse1 = {
      * The endpoint response payload
      */
     data: AppApiSchemasWesternCompatibilityResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -19236,6 +23852,14 @@ export type AppApiResponseApiResponseCompatibilityResponse2 = {
      * The endpoint response payload
      */
     data: AppApiSchemasNumerologyCompatibilityResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
 };
 
 /**
@@ -19266,6 +23890,18 @@ export type AppApiSchemasNumerologyCompatibilityResponse = {
      * Compatibility level (Excellent, Good, Fair, Challenging)
      */
     compatibility_level: string;
+    /**
+     * Compatibility Level Id
+     *
+     * Fixed id of `compatibility_level` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    compatibility_level_id?: string | null;
+    /**
+     * Compatibility Level Label
+     *
+     * `compatibility_level` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_level_label?: string | null;
     /**
      * Interpretation
      *
@@ -19343,17 +23979,65 @@ export type AppApiSchemasWesternCompatibilityResponse = {
      */
     person1_sun: string;
     /**
+     * Person1 Sun Id
+     *
+     * Fixed id of `person1_sun` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person1_sun_id?: string | null;
+    /**
+     * Person1 Sun Label
+     *
+     * `person1_sun` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person1_sun_label?: string | null;
+    /**
      * Person2 Sun
      */
     person2_sun: string;
+    /**
+     * Person2 Sun Id
+     *
+     * Fixed id of `person2_sun` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person2_sun_id?: string | null;
+    /**
+     * Person2 Sun Label
+     *
+     * `person2_sun` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person2_sun_label?: string | null;
     /**
      * Person1 Moon
      */
     person1_moon: string;
     /**
+     * Person1 Moon Id
+     *
+     * Fixed id of `person1_moon` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person1_moon_id?: string | null;
+    /**
+     * Person1 Moon Label
+     *
+     * `person1_moon` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person1_moon_label?: string | null;
+    /**
      * Person2 Moon
      */
     person2_moon: string;
+    /**
+     * Person2 Moon Id
+     *
+     * Fixed id of `person2_moon` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    person2_moon_id?: string | null;
+    /**
+     * Person2 Moon Label
+     *
+     * `person2_moon` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    person2_moon_label?: string | null;
     /**
      * Key Aspects
      */
@@ -19526,7 +24210,7 @@ export type AshtottariDashaResponses = {
     /**
      * Successful Response
      */
-    200: ApiResponseAshtottariEndpointResponse;
+    200: ApiResponseUnionAshtottariEndpointResponseAshtottariNotApplicableResponse;
 };
 
 export type AshtottariDashaResponse = AshtottariDashaResponses[keyof AshtottariDashaResponses];
