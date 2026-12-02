@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## 0.17.0 — 2026-12-02
+
+Generated from the API as deployed on 2026-12-02.
+
+### Added
+
+- **42 more name labels.** Values that are themselves names now carry a
+  label beside them too, in the same way as 0.16.0: for example
+  `nature_label`, `dignity_label`, `paksha_label`, `element_label`,
+  `verdict_label`, `phase_label`, `suit_label`, `yes_no_label` and
+  `sade_sati_phase_label`. Like the other labels they are only sent when an
+  answer is in a language other than English, so every public answer leaves
+  them empty (`undefined`) for now.
+
+### Changed
+
+- Field description: "Makar Sankranti" (was "Makara Sankranti"), the one
+  spelling used everywhere.
+
+No fields were removed or renamed.
+
 ## 0.16.0 — 2026-11-26
 
 Generated from the API as deployed on 2026-11-26.

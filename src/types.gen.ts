@@ -3591,11 +3591,23 @@ export type AshtottariNiyama = {
      */
     birth_period?: string | null;
     /**
+     * Birth Period Label
+     *
+     * `birth_period` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    birth_period_label?: string | null;
+    /**
      * Paksha
      *
      * 'shukla' (Moon less than 180 degrees ahead of the Sun) or 'krishna'
      */
     paksha: string;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
 };
 
 /**
@@ -3918,7 +3930,7 @@ export type Ayana = {
     /**
      * Vedic
      *
-     * From the sidereal Sun (Uttarayana from Makara Sankranti).
+     * From the sidereal Sun (Uttarayana from Makar Sankranti).
      */
     vedic: string;
     /**
@@ -4052,6 +4064,12 @@ export type BhadraWindow = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Residence
      *
      * Prithvi, Swarga or Patala, from the Moon's sign.
@@ -4163,6 +4181,12 @@ export type BiorhythmCycleDetail = {
      * Direction of the curve that day, from the slope of the sine: rising, falling, or turning (exactly at a peak or trough).
      */
     trend?: string | null;
+    /**
+     * Trend Label
+     *
+     * `trend` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    trend_label?: string | null;
     /**
      * Is Critical
      *
@@ -5898,6 +5922,12 @@ export type CompositePlanetSchema = {
      */
     dignity: string;
     /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
+    /**
      * Dignity Score
      *
      * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
@@ -6152,6 +6182,12 @@ export type CrystalEntry = {
      */
     vedic_correspondence: string;
     /**
+     * Vedic Correspondence Label
+     *
+     * `vedic_correspondence` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_correspondence_label?: string | null;
+    /**
      * Western Planet
      *
      * Western metaphysical planetary correspondence.
@@ -6379,6 +6415,12 @@ export type DailyFactor = {
      * What the classical rule says, or null when the texts give no single verdict.
      */
     verdict?: 'favorable' | 'unfavorable' | 'neutral' | null;
+    /**
+     * Verdict Label
+     *
+     * `verdict` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    verdict_label?: string | null;
     /**
      * Verdict Rule
      *
@@ -7008,6 +7050,12 @@ export type DayKarana = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Number
      *
      * 1 to 60 within the lunar month.
@@ -7106,6 +7154,12 @@ export type DayNakshatra = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Index
      *
      * 0 = Ashwini ... 26 = Revati.
@@ -7193,6 +7247,12 @@ export type DayPada = {
      * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
      */
     nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
     /**
      * Pada
      *
@@ -7338,6 +7398,12 @@ export type DayTithi = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Number
      *
      * 1 to 30 (1-15 Shukla, 16-30 Krishna).
@@ -7453,6 +7519,12 @@ export type DayYoga = {
      * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
      */
     nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
     /**
      * Index
      */
@@ -7961,6 +8033,12 @@ export type DrawnCardSchema = {
      */
     position?: string | null;
     /**
+     * Position Label
+     *
+     * `position` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    position_label?: string | null;
+    /**
      * Position Meaning
      *
      * What this spread position represents
@@ -8051,11 +8129,23 @@ export type DreamSymbol = {
      */
     traditions_agree: string;
     /**
+     * Traditions Agree Label
+     *
+     * `traditions_agree` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    traditions_agree_label?: string | null;
+    /**
      * Emotional Tone
      *
      * Primary emotional register: anxiety, transformation, auspicious, warning, grief, power, healing, clarity, confusion, or neutral.
      */
     emotional_tone: string;
+    /**
+     * Emotional Tone Label
+     *
+     * `emotional_tone` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    emotional_tone_label?: string | null;
     /**
      * Themes
      *
@@ -8244,6 +8334,12 @@ export type EclipseNatalContact = {
      * How the eclipse degree meets the natal point: same degree (conjunction) or opposite (opposition).
      */
     aspect: 'conjunction' | 'opposition';
+    /**
+     * Aspect Label
+     *
+     * `aspect` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    aspect_label?: string | null;
     /**
      * Orb
      *
@@ -9377,6 +9473,12 @@ export type GocharSummary = {
      */
     sade_sati_phase: string | null;
     /**
+     * Sade Sati Phase Label
+     *
+     * `sade_sati_phase` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sade_sati_phase_label?: string | null;
+    /**
      * Sade Sati Interpretation
      *
      * Phase-specific Sade Sati interpretation when active. Contains name, duration, saturn_position, and interpretation text for the current phase (rising, peak, or setting).
@@ -9565,11 +9667,23 @@ export type GocharTransitEntry = {
      */
     quality: string;
     /**
+     * Quality Label
+     *
+     * `quality` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    quality_label?: string | null;
+    /**
      * House Rule Quality
      *
      * Classical quality of this house from the Moon alone, before the bindu override.
      */
     house_rule_quality?: string | null;
+    /**
+     * House Rule Quality Label
+     *
+     * `house_rule_quality` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    house_rule_quality_label?: string | null;
     /**
      * House Rule Interpretation
      *
@@ -9893,6 +10007,12 @@ export type HoraWindow = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Hora
      *
      * 1-12 day hours from sunrise, 13-24 night hours from sunset.
@@ -9922,6 +10042,12 @@ export type HoraWindow = {
      * day or night
      */
     period: string;
+    /**
+     * Period Label
+     *
+     * `period` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    period_label?: string | null;
 };
 
 /**
@@ -10355,6 +10481,12 @@ export type IngressEvent = {
      * Zodiac the signs are measured in: sidereal or tropical.
      */
     zodiac?: 'sidereal' | 'tropical' | null;
+    /**
+     * Zodiac Label
+     *
+     * `zodiac` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    zodiac_label?: string | null;
     /**
      * Ayanamsa
      *
@@ -11455,6 +11587,12 @@ export type LalKitabPlanetRemedy = {
      */
     effect: 'doubtful';
     /**
+     * Effect Label
+     *
+     * `effect` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    effect_label?: string | null;
+    /**
      * Malefic Reasons
      *
      * Why this placement is generally malefic.
@@ -11650,6 +11788,12 @@ export type LalKitabRinRemedy = {
      */
     rin: string;
     /**
+     * Rin Label
+     *
+     * `rin` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rin_label?: string | null;
+    /**
      * Name
      */
     name: string;
@@ -11760,11 +11904,23 @@ export type LoShuNumberEntry = {
      */
     plane: string;
     /**
+     * Plane Label
+     *
+     * `plane` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    plane_label?: string | null;
+    /**
      * Lo Shu Plane
      *
      * Row of the Lo Shu square holding this number: 'mental' (top row 4-9-2), 'emotional' (middle row 3-5-7) or 'practical' (bottom row 8-1-6), matching mental_plane / emotional_plane / practical_plane in `plane_analysis`.
      */
     lo_shu_plane: string;
+    /**
+     * Lo Shu Plane Label
+     *
+     * `lo_shu_plane` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lo_shu_plane_label?: string | null;
     /**
      * Trait
      */
@@ -12027,6 +12183,12 @@ export type MasaName = {
      * Name with 'Adhik' prefix for an intercalary month.
      */
     display_name: string;
+    /**
+     * Display Name Label
+     *
+     * `display_name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    display_name_label?: string | null;
     /**
      * Is Adhik
      */
@@ -13502,6 +13664,12 @@ export type NakshatraSpan = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Index
      */
     index: number;
@@ -13557,6 +13725,12 @@ export type NakshatraWindow = {
      * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
      */
     nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
     /**
      * Nakshatra
      */
@@ -13635,6 +13809,12 @@ export type NameCorrectionNameScore = {
      * Compatibility
      */
     compatibility: string;
+    /**
+     * Compatibility Label
+     *
+     * `compatibility` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    compatibility_label?: string | null;
     /**
      * Harmony Score
      */
@@ -13970,6 +14150,12 @@ export type NatalCrystalEntry = {
      * Vedic Correspondence
      */
     vedic_correspondence: string;
+    /**
+     * Vedic Correspondence Label
+     *
+     * `vedic_correspondence` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    vedic_correspondence_label?: string | null;
     /**
      * Western Planet
      */
@@ -16064,6 +16250,12 @@ export type PlanetaryHour = {
      */
     period: 'day' | 'night';
     /**
+     * Period Label
+     *
+     * `period` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    period_label?: string | null;
+    /**
      * Planet
      *
      * Planet ruling this hour.
@@ -16484,6 +16676,12 @@ export type PrashnaHouseAnalysis = {
      */
     lord_dignity: string;
     /**
+     * Lord Dignity Label
+     *
+     * `lord_dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_dignity_label?: string | null;
+    /**
      * Lord House
      */
     lord_house: number;
@@ -16652,9 +16850,21 @@ export type PrashnaMoon = {
      */
     phase: string;
     /**
+     * Phase Label
+     *
+     * `phase` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    phase_label?: string | null;
+    /**
      * Dignity
      */
     dignity: string;
+    /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
     /**
      * Void Of Course
      */
@@ -16709,6 +16919,12 @@ export type PrashnaPlanetSummary = {
      * Dignity
      */
     dignity: string;
+    /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
 };
 
 /**
@@ -16818,9 +17034,21 @@ export type PrashnaVerdict = {
      */
     verdict: string;
     /**
+     * Verdict Label
+     *
+     * `verdict` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    verdict_label?: string | null;
+    /**
      * Confidence
      */
     confidence: string;
+    /**
+     * Confidence Label
+     *
+     * `confidence` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    confidence_label?: string | null;
     /**
      * Score
      */
@@ -17162,6 +17390,12 @@ export type ProgressedPlanetSchema = {
      */
     dignity: string;
     /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
+    /**
      * Dignity Score
      *
      * Weight of the primary sign-level dignity only: domicile=5, exaltation=4, detriment=-5, fall=-4, peregrine=0. Triplicity, term and face are not scored, and the weights are not summed (e.g. Mercury in Virgo scores 5 for domicile, not 5+4). This is a simple sign score, kept for compatibility; William Lilly's full tally is essential_dignities.total (natal, return and horary charts).
@@ -17483,6 +17717,12 @@ export type RangeEvent = {
      * Verdict
      */
     verdict?: 'favorable' | 'unfavorable' | 'neutral' | null;
+    /**
+     * Verdict Label
+     *
+     * `verdict` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    verdict_label?: string | null;
     /**
      * Verdict Rule
      */
@@ -18093,6 +18333,12 @@ export type SadeSatiPhase = {
      */
     intensity: string;
     /**
+     * Intensity Label
+     *
+     * `intensity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    intensity_label?: string | null;
+    /**
      * Segments
      *
      * Every stay of Saturn in the phase sign; phases can interleave around a retrograde loop.
@@ -18221,6 +18467,12 @@ export type SadeSatiResponse = {
      */
     current_phase?: string | null;
     /**
+     * Current Phase Label
+     *
+     * `current_phase` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    current_phase_label?: string | null;
+    /**
      * Current Phase Description
      */
     current_phase_description?: string | null;
@@ -18236,6 +18488,12 @@ export type SadeSatiResponse = {
      * high (70+), moderate (40-69) or low.
      */
     intensity_label?: string | null;
+    /**
+     * Intensity Label Text
+     *
+     * `intensity_label` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    intensity_label_text?: string | null;
     /**
      * Next Sade Sati
      *
@@ -18573,6 +18831,12 @@ export type SignSpan = {
      */
     nature?: string | null;
     /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
      * Index
      *
      * 0 = Mesha ... 11 = Meena (sidereal).
@@ -18619,6 +18883,12 @@ export type Signification = {
      */
     domain: string;
     /**
+     * Domain Label
+     *
+     * `domain` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    domain_label?: string | null;
+    /**
      * Source
      *
      * Verse or page the entry comes from.
@@ -18662,6 +18932,12 @@ export type SignificationsResponse = {
      * Tradition
      */
     tradition: 'vedic' | 'western';
+    /**
+     * Tradition Label
+     *
+     * `tradition` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    tradition_label?: string | null;
     /**
      * Version
      *
@@ -18822,6 +19098,12 @@ export type SolarArcPlanetSchema = {
      * Dignity
      */
     dignity: string;
+    /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
     /**
      * Dignity Score
      *
@@ -19806,6 +20088,12 @@ export type TarotCardSchema = {
      */
     suit?: string | null;
     /**
+     * Suit Label
+     *
+     * `suit` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    suit_label?: string | null;
+    /**
      * Number
      *
      * Card number. Major arcana: 0-21. Minor arcana: 1=Ace, 11=Page, 12=Knight, 13=Queen, 14=King.
@@ -19817,6 +20105,12 @@ export type TarotCardSchema = {
      * Elemental correspondence: fire, water, air, earth, spirit
      */
     element: string;
+    /**
+     * Element Label
+     *
+     * `element` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element_label?: string | null;
     /**
      * Astrology Correspondence
      *
@@ -19853,6 +20147,12 @@ export type TarotCardSchema = {
      * Yes/No polarity: 'yes', 'no', or 'maybe'
      */
     yes_no: string;
+    /**
+     * Yes No Label
+     *
+     * `yes_no` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    yes_no_label?: string | null;
     /**
      * Description
      *
@@ -20011,6 +20311,12 @@ export type TimeWindow = {
      * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
      */
     nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
 };
 
 /**
@@ -20447,6 +20753,12 @@ export type TransitsResponse = {
      */
     zodiac?: 'sidereal' | 'tropical';
     /**
+     * Zodiac Label
+     *
+     * `zodiac` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    zodiac_label?: string | null;
+    /**
      * Ayanamsa
      *
      * Ayanamsa used: lahiri (default), raman, kp, or tropical (no ayanamsa).
@@ -20684,6 +20996,12 @@ export type VarshaPati = {
      * Role
      */
     role: string;
+    /**
+     * Role Label
+     *
+     * `role` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    role_label?: string | null;
     /**
      * Pancha Vargeeya Bala
      */
@@ -21301,6 +21619,12 @@ export type VoidOfCourseLastAspect = {
      * Aspect type: conjunction, sextile, square, trine or opposition.
      */
     aspect: string;
+    /**
+     * Aspect Label
+     *
+     * `aspect` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    aspect_label?: string | null;
     /**
      * Exact At
      *
@@ -22315,6 +22639,12 @@ export type WesternElements = {
      * Most common element, or null if tied
      */
     dominant?: string | null;
+    /**
+     * Dominant Label
+     *
+     * `dominant` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dominant_label?: string | null;
 };
 
 /**
@@ -22579,6 +22909,12 @@ export type WesternHoraryResponse = {
      * Sect
      */
     sect: string;
+    /**
+     * Sect Label
+     *
+     * `sect` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sect_label?: string | null;
     /**
      * Ascendant
      */
@@ -22880,6 +23216,12 @@ export type WesternModalities = {
      * Dominant
      */
     dominant?: string | null;
+    /**
+     * Dominant Label
+     *
+     * `dominant` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dominant_label?: string | null;
 };
 
 /**
@@ -22959,6 +23301,12 @@ export type WesternNatalResponse = {
      */
     zodiac?: string;
     /**
+     * Zodiac Label
+     *
+     * `zodiac` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    zodiac_label?: string | null;
+    /**
      * House System
      *
      * House system used
@@ -23006,6 +23354,12 @@ export type WesternNatalResponse = {
      * Chart sect: 'day' when the Sun is above the horizon, else 'night'. Computed from the Sun's true altitude at the birth place and time (geometric horizon, Sun's centre, no refraction), so it is the same for every house system and stays right above the polar circles (midnight Sun = day). Selects Lilly's triplicity rulers in essential_dignities. Depends on the birth time: with no time supplied it reflects the default 06:00.
      */
     sect?: 'day' | 'night' | null;
+    /**
+     * Sect Label
+     *
+     * `sect` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sect_label?: string | null;
     /**
      * Birth Time Provided
      *
@@ -23086,6 +23440,12 @@ export type WesternPlanetPosition = {
      * Primary sign-level essential dignity: domicile | exaltation | detriment | fall | peregrine. 'peregrine' here means no sign-level dignity; triplicity, term and face are not assessed.
      */
     dignity: string;
+    /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
     /**
      * Dignity Score
      *
@@ -23320,6 +23680,12 @@ export type YearLordNatalSchema = {
      * Dignity
      */
     dignity: string;
+    /**
+     * Dignity Label
+     *
+     * `dignity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    dignity_label?: string | null;
 };
 
 /**
@@ -23356,11 +23722,23 @@ export type YesNoResponse = {
      */
     answer: string;
     /**
+     * Answer Label
+     *
+     * `answer` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    answer_label?: string | null;
+    /**
      * Confidence
      *
      * 'strong' = card directly says yes/no. 'leaning' = reversed card. 'unclear' = maybe card.
      */
     confidence: string;
+    /**
+     * Confidence Label
+     *
+     * `confidence` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    confidence_label?: string | null;
     /**
      * Question
      */
@@ -23767,17 +24145,41 @@ export type ZodiacCompatibilityResponse = {
      */
     element1: string;
     /**
+     * Element1 Label
+     *
+     * `element1` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element1_label?: string | null;
+    /**
      * Element2
      */
     element2: string;
+    /**
+     * Element2 Label
+     *
+     * `element2` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element2_label?: string | null;
     /**
      * Modality1
      */
     modality1: string;
     /**
+     * Modality1 Label
+     *
+     * `modality1` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    modality1_label?: string | null;
+    /**
      * Modality2
      */
     modality2: string;
+    /**
+     * Modality2 Label
+     *
+     * `modality2` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    modality2_label?: string | null;
     /**
      * Element Affinity
      *
@@ -23785,11 +24187,23 @@ export type ZodiacCompatibilityResponse = {
      */
     element_affinity: string;
     /**
+     * Element Affinity Label
+     *
+     * `element_affinity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    element_affinity_label?: string | null;
+    /**
      * Modality Affinity
      *
      * harmonious | neutral | challenging. From an Asterwise heuristic score (cardinal–mutable 75, fixed–mutable 70, mutable–mutable 65, cardinal–cardinal and fixed–fixed 55, cardinal–fixed 50; harmonious ≥ 78, neutral ≥ 55).
      */
     modality_affinity: string;
+    /**
+     * Modality Affinity Label
+     *
+     * `modality_affinity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    modality_affinity_label?: string | null;
     /**
      * Overall Score
      *
@@ -23967,13 +24381,31 @@ export type AppApiSchemasWesternCompatibilityResponse = {
      */
     sun_sign_affinity: string;
     /**
+     * Sun Sign Affinity Label
+     *
+     * `sun_sign_affinity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    sun_sign_affinity_label?: string | null;
+    /**
      * Moon Sign Affinity
      */
     moon_sign_affinity: string;
     /**
+     * Moon Sign Affinity Label
+     *
+     * `moon_sign_affinity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    moon_sign_affinity_label?: string | null;
+    /**
      * Rising Sign Affinity
      */
     rising_sign_affinity: string;
+    /**
+     * Rising Sign Affinity Label
+     *
+     * `rising_sign_affinity` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    rising_sign_affinity_label?: string | null;
     /**
      * Person1 Sun
      */
