@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 0.17.1 — 2026-12-04
+
+Generated from the API as deployed on 2026-12-04.
+
+### Changed
+
+- Descriptions only: the natal chart, Western natal chart, eclipses and
+  reference charts methods no longer name an ephemeris (Asterwise now
+  calculates with its own engine, built on NASA JPL DE440). No code,
+  field or type changed.
+
 ## 0.17.0 — 2026-12-02
 
 Generated from the API as deployed on 2026-12-02.

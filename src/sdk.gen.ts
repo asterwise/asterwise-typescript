@@ -200,7 +200,7 @@ export const chartSvg = <ThrowOnError extends boolean = false>(options: Options<
 /**
  * Natal Chart — Janam Kundali
  *
- * Calculate a complete Vedic natal chart using Swiss Ephemeris. Returns planet positions in sidereal zodiac, house placements (whole sign), ascendant, nakshatra data, Avakahada Chakra table, and optional classical Vedic interpretation for each planet placement. Also known as Janam Kundali or Janma Kundali. Returns planets (Grahas), houses (Bhavas), ascendant (Lagna), nakshatra positions, and avakahada table.
+ * Calculate a complete Vedic natal chart from a birth date, time and place. Returns planet positions in sidereal zodiac, house placements (whole sign), ascendant, nakshatra data, Avakahada Chakra table, and optional classical Vedic interpretation for each planet placement. Also known as Janam Kundali or Janma Kundali. Returns planets (Grahas), houses (Bhavas), ascendant (Lagna), nakshatra positions, and avakahada table.
  */
 export const natalChart = <ThrowOnError extends boolean = false>(options: Options<NatalChartData, ThrowOnError>): RequestResult<NatalChartResponses, NatalChartErrors, ThrowOnError> => (options.client ?? client).post<NatalChartResponses, NatalChartErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -215,7 +215,7 @@ export const natalChart = <ThrowOnError extends boolean = false>(options: Option
 /**
  * Western Natal Chart — Tropical
  *
- * Calculate a complete Western natal chart using the tropical zodiac and Swiss Ephemeris. Returns 10 planet positions (Sun through Pluto) plus the lunar nodes (mean and true), mean Black Moon Lilith and Chiron in `points`, with tropical longitudes, Placidus (or chosen) house placements, sign-level dignity (dignity, dignity_score) and full traditional essential dignities after William Lilly (essential_dignities: domicile, exaltation, triplicity by the chart's day/night sect, term, face, detriment, fall, peregrine, total), all active aspects using standard modern Western orbs, and element/modality/hemisphere statistics. House system options: placidus (default), koch, equal, whole_sign.
+ * Calculate a complete Western natal chart using the tropical zodiac. Returns 10 planet positions (Sun through Pluto) plus the lunar nodes (mean and true), mean Black Moon Lilith and Chiron in `points`, with tropical longitudes, Placidus (or chosen) house placements, sign-level dignity (dignity, dignity_score) and full traditional essential dignities after William Lilly (essential_dignities: domicile, exaltation, triplicity by the chart's day/night sect, term, face, detriment, fall, peregrine, total), all active aspects using standard modern Western orbs, and element/modality/hemisphere statistics. House system options: placidus (default), koch, equal, whole_sign.
  */
 export const westernNatalChart = <ThrowOnError extends boolean = false>(options: Options<WesternNatalChartData, ThrowOnError>): RequestResult<WesternNatalChartResponses, WesternNatalChartErrors, ThrowOnError> => (options.client ?? client).post<WesternNatalChartResponses, WesternNatalChartErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -327,7 +327,7 @@ export const westernTransitsMonthly = <ThrowOnError extends boolean = false>(opt
 /**
  * Published reference charts
  *
- * Test charts with reference values from an independent source, so anyone can check the maths. The 25 edge cases of the verification harness (clock changes, southern hemisphere, polar night and day, the date line, 45-minute zones, historical offsets, leap day, the range limits) and a sample of random charts, each with the sidereal longitudes, signs, nakshatras and ascendant from an independent reference implementation, plus a Moon-on-a-nakshatra-boundary case from a direct Swiss Ephemeris call and an unknown-birth-time behaviour case. Send each input to /v1/astro/natal and compare.
+ * Test charts with reference values from an independent source, so anyone can check the maths. The 25 edge cases of the verification harness (clock changes, southern hemisphere, polar night and day, the date line, 45-minute zones, historical offsets, leap day, the range limits) and a sample of random charts, each with the sidereal longitudes, signs, nakshatras and ascendant worked out from NASA JPL Horizons positions, plus a Moon-on-a-nakshatra-boundary case and an unknown-birth-time behaviour case. Send each input to /v1/astro/natal and compare.
  */
 export const referenceCharts = <ThrowOnError extends boolean = false>(options?: Options<ReferenceChartsData, ThrowOnError>): RequestResult<ReferenceChartsResponses, ReferenceChartsErrors, ThrowOnError> => (options?.client ?? client).get<ReferenceChartsResponses, ReferenceChartsErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -476,7 +476,7 @@ export const westernDay = <ThrowOnError extends boolean = false>(options: Option
 /**
  * Eclipses
  *
- * Solar and lunar eclipses in a date range, past or future, up to 10 years. Each gives the type, time of greatest eclipse, start and end (UTC) and the eclipse degree in the tropical zodiac (Swiss Ephemeris). Add birth data to get, for each eclipse, the natal planets and angles within 3° of the eclipse degree by conjunction or opposition. Without a birth time the Ascendant and MC are skipped and the natal Moon is approximate.
+ * Solar and lunar eclipses in a date range, past or future, up to 10 years. Each gives the type, time of greatest eclipse, start and end (UTC) and the eclipse degree in the tropical zodiac. Add birth data to get, for each eclipse, the natal planets and angles within 3° of the eclipse degree by conjunction or opposition. Without a birth time the Ascendant and MC are skipped and the natal Moon is approximate.
  */
 export const westernEclipses = <ThrowOnError extends boolean = false>(options: Options<WesternEclipsesData, ThrowOnError>): RequestResult<WesternEclipsesResponses, WesternEclipsesErrors, ThrowOnError> => (options.client ?? client).post<WesternEclipsesResponses, WesternEclipsesErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
