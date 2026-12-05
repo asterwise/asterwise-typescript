@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## 0.18.0 — 2026-12-05
+
+Generated from the API as deployed on 2026-12-05.
+
+### Added
+
+- **`lalKitabAnnualChart`** (`POST /v1/astro/lal-kitab/annual-chart`): the
+  Lal Kitab annual chart (varshphal) for one year of life, 1-120, from the
+  1952 Lal Kitab table, with the month each planet acts in, the planet of
+  deceit for the year and the 35-year cycle ruler.
+- **Lal Kitab chart, new fields** (all from the 1952 Lal Kitab): friends,
+  equals and enemies; aspects; sleeping and kayam (firm) state; house lords
+  of blank houses, fate-awakening planet and ages; artificial planets,
+  eclipses, special effects, confrontations; chart types (blind, adult,
+  minor, pious); the Moon chart; and the debt (rin) conditions.
+
+No field was removed or renamed.
+
 ## 0.17.1 — 2026-12-04
 
 Generated from the API as deployed on 2026-12-04.

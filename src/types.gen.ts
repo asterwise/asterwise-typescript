@@ -1244,6 +1244,36 @@ export type ApiResponseKarmicLessonsResponse = {
 };
 
 /**
+ * ApiResponse[LalKitabAnnualChartResponse]
+ */
+export type ApiResponseLalKitabAnnualChartResponse = {
+    /**
+     * Success
+     *
+     * True if the request succeeded
+     */
+    success?: boolean;
+    /**
+     * Message
+     *
+     * Human-readable status message
+     */
+    message?: string;
+    /**
+     * The endpoint response payload
+     */
+    data: LalKitabAnnualChartResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
+};
+
+/**
  * ApiResponse[LalKitabChartResponse]
  */
 export type ApiResponseLalKitabChartResponse = {
@@ -11416,6 +11446,173 @@ export type KarmicLessonsResponse = {
 };
 
 /**
+ * LalKitabAnnualChartRequest
+ */
+export type LalKitabAnnualChartRequest = {
+    /**
+     * Location
+     *
+     * City name to resolve to lat/lon/tz automatically. Example: 'Mumbai' or 'New Delhi, India'. If provided, latitude, longitude and timezone are not required.
+     */
+    location?: string | null;
+    /**
+     * Name
+     *
+     * Person name associated with the birth record
+     */
+    name?: string;
+    /**
+     * Date
+     *
+     * Birth date in YYYY-MM-DD format
+     */
+    date: string;
+    /**
+     * Time
+     *
+     * Birth time in HH:MM 24-hour format. If omitted, sunrise chart is used as fallback.
+     */
+    time?: string | null;
+    /**
+     * Latitude
+     *
+     * Latitude. Required if location not provided.
+     */
+    latitude?: number | null;
+    /**
+     * Longitude
+     *
+     * Longitude. Required if location not provided.
+     */
+    longitude?: number | null;
+    /**
+     * Timezone
+     *
+     * IANA timezone. Required if location not provided (unless utc_offset is given). For dates before the zone adopted a standard time, the birthplace's local mean time (longitude / 15 hours) is used.
+     */
+    timezone?: string | null;
+    /**
+     * Utc Offset
+     *
+     * Optional explicit UTC offset of the birth time, as ±HH:MM or ±HH:MM:SS (e.g. '+04:51:31' for Bombay mean time). Overrides the offset `timezone` would give. Use it when the birth record states the offset, or for historical local times the IANA database cannot represent.
+     */
+    utc_offset?: string | null;
+    /**
+     * Ayanamsa
+     *
+     * Sidereal ayanamsa used to cast the birth chart: lahiri (default), raman or kp. Tropical is rejected: Lal Kitab starts from the sidereal Indian chart.
+     */
+    ayanamsa?: 'lahiri' | 'raman' | 'kp';
+    /**
+     * Age
+     *
+     * Year of life, 1-120: from birth to the first birthday is year 1, so a person with 43 full years is in year 44.
+     */
+    age: number;
+};
+
+/**
+ * LalKitabAnnualChartResponse
+ */
+export type LalKitabAnnualChartResponse = {
+    /**
+     * System
+     */
+    system: string;
+    /**
+     * Ayanamsa
+     */
+    ayanamsa: string;
+    /**
+     * Birth Time Provided
+     *
+     * False when no birth time was given: a sunrise chart is used, so every house is approximate.
+     */
+    birth_time_provided?: boolean;
+    /**
+     * Age
+     *
+     * The year of life of this annual chart.
+     */
+    age: number;
+    ascendant: LalKitabAscendant;
+    /**
+     * Planets
+     *
+     * Each planet's `natal_house` and `annual_house` (1952 table pp.222-225), when it acts (`masa` for a house occupied at birth, else `month_from_birthday`), and the intermediary planets of the three 4-month parts of its year (`four_month_parts`).
+     */
+    planets: {
+        [key: string]: {
+            [key: string]: unknown;
+        };
+    };
+    /**
+     * Houses
+     *
+     * The 12 houses of the annual chart with their occupants and whether the house was occupied at birth.
+     */
+    houses: {
+        [key: string]: {
+            [key: string]: unknown;
+        };
+    };
+    /**
+     * Effect Month
+     *
+     * Month from the birthday in which the year's real effect comes: the Sun's house in the annual chart (1952 p.220).
+     */
+    effect_month: number;
+    /**
+     * Deceit Planets
+     *
+     * Planet(s) of deceit for this year (1952 pp.147-149): their effect is doubled, good or bad.
+     */
+    deceit_planets: Array<string>;
+    /**
+     * Deceit Planet Ids
+     *
+     * Fixed id of `deceit_planets` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    deceit_planet_ids?: Array<string> | null;
+    /**
+     * Deceit Planet Labels
+     *
+     * `deceit_planets` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    deceit_planet_labels?: Array<string> | null;
+    /**
+     * House 10 Returning
+     *
+     * Planets of birth house 10 that are in house 10 again this year: also planets of deceit (1952 p.149).
+     */
+    house_10_returning?: Array<string>;
+    /**
+     * House 10 Returning Ids
+     *
+     * Fixed id of `house_10_returning` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    house_10_returning_ids?: Array<string> | null;
+    /**
+     * House 10 Returning Labels
+     *
+     * `house_10_returning` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    house_10_returning_labels?: Array<string> | null;
+    /**
+     * Cycle
+     *
+     * The 35-year cycle (1952 pp.39-40, p.215): the `planet` ruling this year, the `sub_periods` of its round that fall in this year (planet and months from the birthday), and the `round` (1-4).
+     */
+    cycle: {
+        [key: string]: unknown;
+    };
+    /**
+     * Sources
+     */
+    sources: Array<string>;
+};
+
+/**
  * LalKitabAscendant
  */
 export type LalKitabAscendant = {
@@ -11484,6 +11681,110 @@ export type LalKitabChartResponse = {
             [key: string]: unknown;
         };
     };
+    /**
+     * Artificial Planets
+     *
+     * Two planets in one house that act together as a third (artificial, or masnui, planet): `planets`, `acts_as` and `artificial_form`.
+     */
+    artificial_planets?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Blank Mercury
+     *
+     * Present when the Sun and Saturn share a house, which makes a blank Mercury. `active` is true when the Sun or Saturn is malefic; `effect` then says what changes.
+     */
+    blank_mercury?: {
+        [key: string]: unknown;
+    } | null;
+    /**
+     * Eclipses
+     *
+     * Sun with Rahu (solar eclipse) or Moon with Ketu (lunar eclipse) in one house. Each takes 3 years off that planet's age.
+     */
+    eclipses?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Special Effects
+     *
+     * A planet in a given house that makes another planet exalted, ruined or eclipsed wherever that one sits (Lal Kitab 1952 table): `planet`, `house`, `target_planet`, `special_effect`.
+     */
+    special_effects?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Confrontations
+     *
+     * Bil-muqabil: two planets that are friends of each other while an `enemy` of one of them (`root_of`) sits in that planet's own, exaltation, debilitation or pakka house (`house`).
+     */
+    confrontations?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Mind And Conduct
+     *
+     * Lal Kitab 1952 p.91: `perception_and_conduct_excellent` when houses 2, 6 and 12 all hold a planet; `intellect_excellent` when houses 2 and 8 both hold one and no enemy of house 8's planets sits in 11.
+     */
+    mind_and_conduct?: {
+        [key: string]: boolean;
+    };
+    /**
+     * Multipliers
+     *
+     * Rahu or Ketu in house 3, 5, 9 or 11: `times` is 1 alone and 11 with Saturn beside it; Ketu in 11 is 11 times good when neither the Moon nor Jupiter is in house 5 (Lal Kitab 1952 pp.80, 86).
+     */
+    multipliers?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Aspects
+     *
+     * Lal Kitab aspects that land on a planet (1952 pp.102-104): only an earlier house looks at a later one (1->7 and 4->10 100%, 3->9, 3->11 and 5->9 50%, 6->12 and 8->2 25%; Saturn in 6 also looks back at 2). `aspect_effect` is improves (a friend) or spoils (an enemy).
+     */
+    aspects?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * House Relations
+     *
+     * Occupied houses that stand in a relation to another occupied house in the Lal Kitab 1952 p.112 table (mutual help, general condition, confrontation, foundation, deception, shared wall, sudden strike).
+     */
+    house_relations?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Final Judge
+     *
+     * Lal Kitab 1952 p.90: the Moon when house 1 is empty at birth; otherwise the planet(s) of house 1, which rule `until_age`.
+     */
+    final_judge?: {
+        [key: string]: unknown;
+    } | null;
+    /**
+     * Chart Types
+     *
+     * Lal Kitab chart types (1952 p.226 Farman 14, pp.43, 48-49, 227): `blind`, `half_blind`, `adult`, `minor`, `pious`, `jupiter_with_venus`; for a minor chart, `minor_age_houses` gives the helping house for each year of age 1-12.
+     */
+    chart_types?: {
+        [key: string]: unknown;
+    };
+    /**
+     * Birth Day Planet
+     *
+     * Lord of the weekday of birth (the day runs from sunrise), with the pakka house it is placed in (Lal Kitab 1952 pp.41-42). Absent without a birth time.
+     */
+    birth_day_planet?: {
+        [key: string]: unknown;
+    } | null;
+    /**
+     * Moon Chart
+     *
+     * Lal Kitab Moon chart (1952 p.144): each planet's house when the Moon's house is given the birth-lagna sign number. Used for the major period and the spouse's condition.
+     */
+    moon_chart?: {
+        [key: string]: number;
+    } | null;
     /**
      * Rin Analysis
      */
@@ -32142,6 +32443,63 @@ export type LalKitabRemediesResponses = {
 };
 
 export type LalKitabRemediesResponse2 = LalKitabRemediesResponses[keyof LalKitabRemediesResponses];
+
+export type LalKitabAnnualChartData = {
+    body: LalKitabAnnualChartRequest;
+    path?: never;
+    query?: never;
+    url: '/v1/astro/lal-kitab/annual-chart';
+};
+
+export type LalKitabAnnualChartErrors = {
+    /**
+     * Authentication failed
+     */
+    401: ErrorResponse;
+    /**
+     * Authorization failed
+     */
+    403: ErrorResponse;
+    /**
+     * Resource not found
+     */
+    404: ErrorResponse;
+    /**
+     * Payload too large
+     */
+    413: ErrorResponse;
+    /**
+     * Validation error
+     */
+    422: ErrorResponse;
+    /**
+     * Rate limit exceeded
+     */
+    429: ErrorResponse;
+    /**
+     * Internal error
+     */
+    500: ErrorResponse;
+    /**
+     * Upstream provider error
+     */
+    502: ErrorResponse;
+    /**
+     * Service unavailable
+     */
+    503: ErrorResponse;
+};
+
+export type LalKitabAnnualChartError = LalKitabAnnualChartErrors[keyof LalKitabAnnualChartErrors];
+
+export type LalKitabAnnualChartResponses = {
+    /**
+     * Successful Response
+     */
+    200: ApiResponseLalKitabAnnualChartResponse;
+};
+
+export type LalKitabAnnualChartResponse2 = LalKitabAnnualChartResponses[keyof LalKitabAnnualChartResponses];
 
 export type PrashnaData = {
     body: PrashnaRequest;
