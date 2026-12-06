@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## 0.19.0 — 2026-12-06
+
+Generated from the API as deployed on 2026-12-06.
+
+### Added
+
+- **Lal Kitab chart, new fields** (from the 1952 Lal Kitab): `alone_effect`
+  and `reference` on each planet, `reference` on each house,
+  `verse_effects`, `combination_items`, `house_1_strength`, and
+  `chart_types.notes`.
+- **Lal Kitab remedies, new fields**: on each remedy `quick_remedy`,
+  `protection`, `malefic_signs`, `helpful`, `helper_remedy` and `helped_by`;
+  `malefic_signs` on `not_remediable`; and `remedy_period`, `remedy_rules`
+  and `marriage_remedies` on the answer.
+- **Lal Kitab annual chart**: `grace_days`.
+
+No field was removed or renamed.
+
 ## 0.18.0 — 2026-12-05
 
 Generated from the API as deployed on 2026-12-05.

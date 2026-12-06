@@ -11599,6 +11599,14 @@ export type LalKitabAnnualChartResponse = {
      */
     house_10_returning_labels?: Array<string> | null;
     /**
+     * Grace Days
+     *
+     * Lal Kitab 1952 p.36: a bad planet's effect can last up to 40 days after this year ends and a good one's can start up to 40 days before it begins. Dates of the year (`year_from`, `year_to` = last day), `good_effects_may_start` (null in year 1), `bad_effects_may_last_until`, and the remedy period in days.
+     */
+    grace_days: {
+        [key: string]: unknown;
+    };
+    /**
      * Cycle
      *
      * The 35-year cycle (1952 pp.39-40, p.215): the `planet` ruling this year, the `sub_periods` of its round that fall in this year (planet and months from the birthday), and the `round` (1-4).
@@ -11667,6 +11675,8 @@ export type LalKitabChartResponse = {
     ascendant: LalKitabAscendant;
     /**
      * Planets
+     *
+     * Each planet's Lal Kitab placement and state. `reference` holds the book's reference tables (Ch.14 of the Goswami-Vashisth translation): `general` (deity, profession, quality, metal or gem, animal, tree and more; Mars takes its negative column when malefic) and `in_house` (the `articles`, `relatives` and `professions` of the planet in its house). Health, sexual, death, caste and religion items are left out.
      */
     planets: {
         [key: string]: {
@@ -11675,6 +11685,8 @@ export type LalKitabChartResponse = {
     };
     /**
      * Houses
+     *
+     * The 12 Lal Kitab houses. `reference` holds what the book's tables give for the house (inner and physical strength, place, direction, animals, worldly relations, type of dwelling and more).
      */
     houses: {
         [key: string]: {
@@ -11711,6 +11723,30 @@ export type LalKitabChartResponse = {
      * A planet in a given house that makes another planet exalted, ruined or eclipsed wherever that one sits (Lal Kitab 1952 table): `planet`, `house`, `target_planet`, `special_effect`.
      */
     special_effects?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Verse Effects
+     *
+     * Lal Kitab 1952 verse (pp.180-181) for planets in one house: Sun with Saturn quarrels with the Moon and Venus; Jupiter ends, and the Moon makes friends of, the enmity of planets with it. `verse_effect`, `house`, `planets`, `target_planets`, `text`.
+     */
+    verse_effects?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * Combination Items
+     *
+     * Lal Kitab reference table (1952 book, Goswami-Vashisth translation Ch.14): items that belong to two planets in one house (`planets`, `house`, `items`).
+     */
+    combination_items?: Array<{
+        [key: string]: unknown;
+    }>;
+    /**
+     * House 1 Strength
+     *
+     * Lal Kitab 1952 p.59 table: for a planet in house 1, the strength of each other planet measured against it (`others`: `planet`, `strength` as in the book, `value`, `strength_scope`; `strength_scope` mars_bad means the book's 'Mars bad'), with the book's `note`.
+     */
+    house_1_strength?: Array<{
         [key: string]: unknown;
     }>;
     /**
@@ -11764,7 +11800,7 @@ export type LalKitabChartResponse = {
     /**
      * Chart Types
      *
-     * Lal Kitab chart types (1952 p.226 Farman 14, pp.43, 48-49, 227): `blind`, `half_blind`, `adult`, `minor`, `pious`, `jupiter_with_venus`; for a minor chart, `minor_age_houses` gives the helping house for each year of age 1-12.
+     * Lal Kitab chart types (1952 p.226 Farman 14, pp.43, 48-49, 227): `blind`, `half_blind`, `adult`, `minor`, `pious`, `jupiter_with_venus`; for a minor chart, `minor_age_houses` gives the helping house for each year of age 1-12. `notes` gives the book's text for each type that applies (pp.226-227).
      */
     chart_types?: {
         [key: string]: unknown;
@@ -11827,6 +11863,12 @@ export type LalKitabNotRemediable = {
      * Why this placement is generally malefic.
      */
     reasons: Array<string>;
+    /**
+     * Malefic Signs
+     *
+     * Lal Kitab 1952 p.183: signs that the planet has turned bad (health, sexual and death items left out).
+     */
+    malefic_signs?: string | null;
 };
 
 /**
@@ -11905,6 +11947,46 @@ export type LalKitabPlanetRemedy = {
      * Remedies the book gives for this planet in this house; empty when it gives none.
      */
     remedies: Array<LalKitabRemedyItem>;
+    /**
+     * Quick Remedy
+     *
+     * Lal Kitab 1952 pp.153-154: the planet's quick remedy, for when the usual remedy does not work (for Mars, the book's Mars bad remedy).
+     */
+    quick_remedy?: string | null;
+    /**
+     * Protection
+     *
+     * Lal Kitab 1952 p.156 table: the planet's `deity`, its `remedy` (for children and other matters) and what to `donate` for its protection when it gives bad results.
+     */
+    protection?: {
+        [key: string]: string;
+    } | null;
+    /**
+     * Malefic Signs
+     *
+     * Lal Kitab 1952 p.183: signs that the planet has turned bad. Health, sexual and death items are left out; null for Venus, Mars and Mercury, which have only such items.
+     */
+    malefic_signs?: string | null;
+    /**
+     * Helpful
+     *
+     * Lal Kitab 1952 p.183: what helps while the planet is bad.
+     */
+    helpful?: string | null;
+    /**
+     * Helper Remedy
+     *
+     * Lal Kitab 1952 p.159: another planet's remedy or a general remedy that turns this planet's bad effect good (Rahu, Ketu, Saturn, Venus and Mars only).
+     */
+    helper_remedy?: string | null;
+    /**
+     * Helped By
+     *
+     * Lal Kitab 1952 p.153: the planet whose strength helps (`planet`) and the rule (`text`); for Saturn, Rahu or Ketu only when two of them share a house, and for the Moon and Venus.
+     */
+    helped_by?: {
+        [key: string]: unknown;
+    } | null;
 };
 
 /**
@@ -11946,6 +12028,28 @@ export type LalKitabRemediesResponse = {
      * Rule
      */
     rule: string;
+    /**
+     * Remedy Period
+     *
+     * Lal Kitab 1952 pp.36, 154: a remedy works fully in `min_days` (40) days, at most `max_days` (43); a family remedy runs once a week for `family_weeks_min` to `family_weeks_max` weeks. With the book's `note`.
+     */
+    remedy_period: {
+        [key: string]: unknown;
+    };
+    /**
+     * Remedy Rules
+     *
+     * Lal Kitab 1952 pp.151-156: how to do remedies (daylight only, a missed day restarts, a blood relative may do them, and more).
+     */
+    remedy_rules?: Array<string>;
+    /**
+     * Marriage Remedies
+     *
+     * Lal Kitab 1952 pp.156-159: remedies done at a wedding. `note`, then `items`: one per remediable planet, the Venus 6, Venus 4 and Mercury 12 placements, the silver / blanket / dogs remedy with the chart `conditions` that call for it, and a general gold gift.
+     */
+    marriage_remedies?: {
+        [key: string]: unknown;
+    };
     /**
      * Sources
      */
