@@ -764,6 +764,36 @@ export type ApiResponseDrawResponse = {
 };
 
 /**
+ * ApiResponse[DreamInterpretResponse]
+ */
+export type ApiResponseDreamInterpretResponse = {
+    /**
+     * Success
+     *
+     * True if the request succeeded
+     */
+    success?: boolean;
+    /**
+     * Message
+     *
+     * Human-readable status message
+     */
+    message?: string;
+    /**
+     * The endpoint response payload
+     */
+    data: DreamInterpretResponse;
+    /**
+     * Key Labels
+     *
+     * Labels of the names and ids this answer uses as map keys (`{"Sun": ...}` -> `{"Sun": "सूर्य"}`, `{"varna": ...}` -> `{"varna": "वर्ण"}`), in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; the keys themselves never change.
+     */
+    key_labels?: {
+        [key: string]: string;
+    } | null;
+};
+
+/**
  * ApiResponse[DreamSymbolListResponse]
  */
 export type ApiResponseDreamSymbolListResponse = {
@@ -6038,13 +6068,13 @@ export type ContextVariant = {
     /**
      * Context
      *
-     * The specific dream context or variant.
+     * A specific situation in the dream, e.g. 'Killing a snake'.
      */
     context: string;
     /**
      * Meaning
      *
-     * The interpretation for this specific context.
+     * The traditional reading of that situation.
      */
     meaning: string;
 };
@@ -6285,6 +6315,12 @@ export type CrystalEntry = {
      * Important safety or usage cautions. Null if none.
      */
     caution?: string | null;
+    /**
+     * Health Note
+     *
+     * One line saying the healing texts are given as per traditional belief. Present on every crystal; in the request's language.
+     */
+    health_note?: string | null;
 };
 
 /**
@@ -8089,6 +8125,96 @@ export type DrawnCardSchema = {
 };
 
 /**
+ * DreamInterpretMatch
+ */
+export type DreamInterpretMatch = {
+    /**
+     * Slug
+     *
+     * Fixed id of the symbol found.
+     */
+    slug: string;
+    /**
+     * Name
+     *
+     * Display name of the symbol found.
+     */
+    name: string;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
+     * Matched Words
+     *
+     * The words of the text that named it (once per mention).
+     */
+    matched_words: Array<string>;
+    /**
+     * Word Position
+     *
+     * Index of the first matched word among the words of the text (0 = first word).
+     */
+    word_position: number;
+    /**
+     * Matching Situations
+     *
+     * The symbol's situations whose words the text also uses, most shared words first. Empty when none fits; read `symbol.traditional_meaning` then.
+     */
+    matching_situations: Array<ContextVariant>;
+    /**
+     * The full symbol.
+     */
+    symbol: DreamSymbol;
+};
+
+/**
+ * DreamInterpretRequest
+ */
+export type DreamInterpretRequest = {
+    /**
+     * Text
+     *
+     * The dream as the dreamer tells it, in English (up to 5,000 characters).
+     */
+    text: string;
+    /**
+     * Max Symbols
+     *
+     * Most symbols to return (1-25), in the order the text names them.
+     */
+    max_symbols?: number;
+};
+
+/**
+ * DreamInterpretResponse
+ */
+export type DreamInterpretResponse = {
+    /**
+     * Symbols Found
+     *
+     * Number of different symbols the text names (before `max_symbols`).
+     */
+    symbols_found: number;
+    /**
+     * Matches
+     *
+     * Symbols in the order the text first names them.
+     */
+    matches: Array<DreamInterpretMatch>;
+    /**
+     * Tone Counts
+     *
+     * How many of the returned symbols carry each emotional tone, most frequent first.
+     */
+    tone_counts: {
+        [key: string]: number;
+    };
+};
+
+/**
  * DreamSymbol
  */
 export type DreamSymbol = {
@@ -8101,7 +8227,7 @@ export type DreamSymbol = {
     /**
      * Slug
      *
-     * URL-safe identifier.
+     * Fixed id of the symbol (URL-safe). Never renamed, removed or reused.
      */
     slug: string;
     /**
@@ -8111,21 +8237,33 @@ export type DreamSymbol = {
      */
     name: string;
     /**
+     * Aliases
+     *
+     * Other words for the same image (plurals, synonyms, older names), lower case and in English. GET /v1/dreams/symbol/{name}, the `q` search and POST /v1/dreams/interpret all accept them.
+     */
+    aliases?: Array<string>;
+    /**
      * Category
      *
      * Symbol category: animals, nature, people, places, objects, actions, body, or abstract.
      */
     category: string;
     /**
+     * Traditional Meaning
+     *
+     * The overall reading in the classic Western dream-book tradition. `context_variants` gives its situations. Absent for the few symbols that tradition does not cover.
+     */
+    traditional_meaning?: string | null;
+    /**
      * Jungian Meaning
      *
-     * Jungian/Western psychological interpretation.
+     * A Jungian (depth-psychology) reading of the image.
      */
     jungian_meaning: string;
     /**
      * Jungian Archetype
      *
-     * Primary Jungian archetype activated by this symbol.
+     * The Jungian archetype the image most expresses: Self, Shadow, Anima, Animus, Persona, Great Mother, Wise Old Man, Trickster or Hero.
      */
     jungian_archetype: string;
     /**
@@ -8143,19 +8281,25 @@ export type DreamSymbol = {
     /**
      * Vedic Meaning
      *
-     * Classical Vedic dream tradition interpretation.
+     * The classical Indian dream texts' reading of this image, or a statement that those texts do not name it (see `vedic_in_texts`).
      */
     vedic_meaning: string;
     /**
+     * Vedic In Texts
+     *
+     * True when the classical Indian dream texts (the dream chapters of the Agni, Matsya and Brahmavaivarta Puranas and of the Charaka and Sushruta Samhitas) name this image; `vedic_meaning` and `vedic_auspicious` then follow them. False when they do not.
+     */
+    vedic_in_texts?: boolean | null;
+    /**
      * Vedic Auspicious
      *
-     * True if auspicious (Shubha), False if inauspicious (Ashubha), null if mixed/context-dependent.
+     * True if those texts call the image auspicious (Shubha), False if inauspicious (Ashubha), null when they give both readings or do not name it.
      */
     vedic_auspicious?: boolean | null;
     /**
      * Traditions Agree
      *
-     * Whether Jungian and Vedic traditions agree: 'agree', 'conflict', or 'partial'.
+     * Whether the Western traditional reading and the Indian texts agree: 'agree', 'conflict', 'partial', or 'not_comparable' when the Indian texts do not name the image.
      */
     traditions_agree: string;
     /**
@@ -8167,7 +8311,7 @@ export type DreamSymbol = {
     /**
      * Emotional Tone
      *
-     * Primary emotional register: anxiety, transformation, auspicious, warning, grief, power, healing, clarity, confusion, or neutral.
+     * Primary emotional register of the traditional reading: anxiety, transformation, auspicious, warning, grief, power, healing, clarity, confusion, or neutral.
      */
     emotional_tone: string;
     /**
@@ -8179,13 +8323,13 @@ export type DreamSymbol = {
     /**
      * Themes
      *
-     * Thematic keywords used for AI synthesis and search.
+     * Keywords for the meaning, for search and grouping.
      */
     themes: Array<string>;
     /**
      * Context Variants
      *
-     * Alternative readings depending on dream context.
+     * Situations in the dream and the traditional reading of each, most common first.
      */
     context_variants: Array<ContextVariant>;
     /**
@@ -8203,9 +8347,27 @@ export type DreamSymbolListResponse = {
     /**
      * Total
      *
-     * Total number of symbols returned.
+     * Number of symbols in this answer (this page).
      */
     total: number;
+    /**
+     * Matched
+     *
+     * Number of symbols matching the filters and `q`, across all pages.
+     */
+    matched?: number | null;
+    /**
+     * Offset
+     *
+     * Position of the first symbol of this page among the matches.
+     */
+    offset?: number | null;
+    /**
+     * Next Offset
+     *
+     * `offset` for the next page; absent on the last page.
+     */
+    next_offset?: number | null;
     /**
      * Category Filter
      *
@@ -8213,9 +8375,15 @@ export type DreamSymbolListResponse = {
      */
     category_filter?: string | null;
     /**
+     * Query
+     *
+     * The `q` search applied, if any.
+     */
+    query?: string | null;
+    /**
      * Symbols
      *
-     * Dream symbols sorted alphabetically.
+     * Dream symbols: sorted by name, or best match first when `q` is given.
      */
     symbols: Array<DreamSymbol>;
 };
@@ -14613,6 +14781,12 @@ export type NatalCrystalEntry = {
      * Caution
      */
     caution: string | null;
+    /**
+     * Health Note
+     *
+     * One line saying the healing texts are given as per traditional belief. Present on every crystal; in the request's language.
+     */
+    health_note?: string | null;
     /**
      * Match Score
      *
@@ -31434,6 +31608,42 @@ export type DreamSymbolsData = {
          * Filter by category: animals, nature, people, places, objects, actions, body, abstract.
          */
         category?: string | null;
+        /**
+         * Q
+         *
+         * Search names and aliases (singular or plural, any case); themes match too. Best match first.
+         */
+        q?: string | null;
+        /**
+         * Archetype
+         *
+         * Filter by Jungian archetype id: self, shadow, anima, animus, persona, great_mother, wise_old_man, trickster, hero.
+         */
+        archetype?: string | null;
+        /**
+         * Tone
+         *
+         * Filter by emotional tone: anxiety, transformation, auspicious, warning, grief, power, healing, clarity, confusion, neutral.
+         */
+        tone?: string | null;
+        /**
+         * Letter
+         *
+         * Only symbols whose name starts with this letter.
+         */
+        letter?: string | null;
+        /**
+         * Limit
+         *
+         * Most symbols in this answer (1-500). Without it, every match is returned.
+         */
+        limit?: number | null;
+        /**
+         * Offset
+         *
+         * Skip this many matches (for paging with `limit`).
+         */
+        offset?: number;
     };
     url: '/v1/dreams/symbols';
 };
@@ -31549,6 +31759,63 @@ export type DreamSymbolResponses = {
 };
 
 export type DreamSymbolResponse = DreamSymbolResponses[keyof DreamSymbolResponses];
+
+export type DreamInterpretData = {
+    body: DreamInterpretRequest;
+    path?: never;
+    query?: never;
+    url: '/v1/dreams/interpret';
+};
+
+export type DreamInterpretErrors = {
+    /**
+     * Authentication failed
+     */
+    401: ErrorResponse;
+    /**
+     * Authorization failed
+     */
+    403: ErrorResponse;
+    /**
+     * Resource not found
+     */
+    404: ErrorResponse;
+    /**
+     * Payload too large
+     */
+    413: ErrorResponse;
+    /**
+     * Validation error
+     */
+    422: ErrorResponse;
+    /**
+     * Rate limit exceeded
+     */
+    429: ErrorResponse;
+    /**
+     * Internal error
+     */
+    500: ErrorResponse;
+    /**
+     * Upstream provider error
+     */
+    502: ErrorResponse;
+    /**
+     * Service unavailable
+     */
+    503: ErrorResponse;
+};
+
+export type DreamInterpretError = DreamInterpretErrors[keyof DreamInterpretErrors];
+
+export type DreamInterpretResponses = {
+    /**
+     * Successful Response
+     */
+    200: ApiResponseDreamInterpretResponse;
+};
+
+export type DreamInterpretResponse2 = DreamInterpretResponses[keyof DreamInterpretResponses];
 
 export type TarotCardsData = {
     body?: never;

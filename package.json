@@ -1,7 +1,7 @@
 {
   "name": "asterwise",
-  "version": "0.19.0",
-  "description": "Official TypeScript SDK for the Asterwise API: Vedic and Western astrology, numerology, tarot. 131 endpoints, generated from the OpenAPI document; positions checked against NASA JPL Horizons; MCP server for Claude and Cursor.",
+  "version": "0.20.0",
+  "description": "Official TypeScript SDK for the Asterwise API: Vedic and Western astrology, numerology, tarot. 132 endpoints, generated from the OpenAPI document; positions checked against NASA JPL Horizons; MCP server for Claude and Cursor.",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -23,7 +23,7 @@
     "generate": "openapi-ts && node scripts/post-generate.mjs",
     "generate:verify": "git diff --stat src/ && echo '--- src/ regeneration diff above ---'",
     "build": "tsc && node fix-esm.mjs",
-    "test": "npm run build && node --test tests/error_codes.test.mjs tests/usage.test.mjs",
+    "test": "npm run build && node --test tests/error_codes.test.mjs tests/usage.test.mjs tests/dreams.test.mjs",
     "verify:nodenext": "bash scripts/verify-nodenext.sh",
     "prepublishOnly": "npm run build"
   },

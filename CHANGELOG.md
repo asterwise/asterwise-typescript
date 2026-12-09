@@ -1,5 +1,30 @@
 # CHANGELOG
 
+## 0.20.0 — 2026-12-09
+
+Generated from the API as deployed on 2026-12-09.
+
+### Added
+
+- **`dreamInterpret`** (`POST /v1/dreams/interpret`): send a dream as the
+  dreamer tells it, in English (up to 5,000 characters), and get back every
+  dream symbol it names, in the order it names them, with the situations
+  whose words the text also uses and the full symbol. Optional
+  `max_symbols` (1-25, default 10). The same text always gives the same
+  answer. Types: `DreamInterpretRequest`, `DreamInterpretResponse`,
+  `DreamInterpretMatch`.
+- **`dreamSymbols`, new query options**: `q` (search names and aliases),
+  `archetype`, `tone`, `letter`, and paging with `limit` and `offset`.
+- **Dream symbols, new fields**: `aliases`, `traditional_meaning` and
+  `vedic_in_texts` on each symbol; `matched`, `offset`, `next_offset` and
+  `query` on the list answer. `traditions_agree` can now also be
+  `not_comparable`.
+- **Crystals, new field**: `health_note` on each crystal (also in the natal
+  crystal recommendations): one line saying the healing texts are given as
+  per traditional belief.
+
+No field was removed or renamed.
+
 ## 0.19.0 — 2026-12-06
 
 Generated from the API as deployed on 2026-12-06.
