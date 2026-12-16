@@ -6302,7 +6302,7 @@ export type CrystalEntry = {
      *
      * @deprecated
      */
-    origins: Array<string>;
+    origins?: Array<string> | null;
     /**
      * Affirmation
      *
@@ -7025,9 +7025,9 @@ export type DashakootResponse = {
      *
      * @deprecated
      */
-    breakdown: {
+    breakdown?: {
         [key: string]: number;
-    };
+    } | null;
     /**
      * Max Per Koota
      *
@@ -7035,9 +7035,9 @@ export type DashakootResponse = {
      *
      * @deprecated
      */
-    max_per_koota: {
+    max_per_koota?: {
         [key: string]: number;
-    };
+    } | null;
     /**
      * Kootas
      *
@@ -12799,9 +12799,9 @@ export type MatchmakingResponse = {
      *
      * @deprecated
      */
-    breakdown: {
+    breakdown?: {
         [key: string]: number;
-    };
+    } | null;
     /**
      * Kootas
      *
@@ -14772,7 +14772,7 @@ export type NatalCrystalEntry = {
      *
      * @deprecated
      */
-    origins: Array<string>;
+    origins?: Array<string> | null;
     /**
      * Affirmation
      */
@@ -17189,9 +17189,9 @@ export type PoruthamResponse = {
      *
      * @deprecated
      */
-    breakdown: {
+    breakdown?: {
         [key: string]: unknown;
-    };
+    } | null;
     /**
      * Poruthams
      *
@@ -20843,9 +20843,9 @@ export type ThirumanaPoruthamResponse = {
      *
      * @deprecated
      */
-    breakdown: {
+    breakdown?: {
         [key: string]: unknown;
-    };
+    } | null;
     /**
      * Poruthams
      *
