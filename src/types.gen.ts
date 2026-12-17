@@ -6298,7 +6298,7 @@ export type CrystalEntry = {
     /**
      * Origins
      *
-     * Deprecated, removed on 2026-12-21: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
+     * Deprecated, removed on 2027-02-01: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
      *
      * @deprecated
      */
@@ -7021,7 +7021,7 @@ export type DashakootResponse = {
     /**
      * Breakdown
      *
-     * Deprecated, removed on 2026-12-21: points per koota keyed by the old names (Dina, Gana, Mahendra, StreeDeergha, Yoni, Rasi, RasiAdhipati, Vashya, Rajju, Vedha). Use kootas.
+     * Deprecated, removed on 2027-02-01: points per koota keyed by the old names (Dina, Gana, Mahendra, StreeDeergha, Yoni, Rasi, RasiAdhipati, Vashya, Rajju, Vedha). Use kootas.
      *
      * @deprecated
      */
@@ -7031,7 +7031,7 @@ export type DashakootResponse = {
     /**
      * Max Per Koota
      *
-     * Deprecated, removed on 2026-12-21: maximum points per koota keyed by the old names. Use koota_max.
+     * Deprecated, removed on 2027-02-01: maximum points per koota keyed by the old names. Use koota_max.
      *
      * @deprecated
      */
@@ -7910,7 +7910,7 @@ export type DoshaEndpointResponse = {
     /**
      * Doshas
      *
-     * Every dosha, keyed by fixed id. Three keys were renamed on 2026-11-19 (kala_sarpa -> kaal_sarp, kala_amrita -> kaal_amrit, paap_kartari -> papa_kartari); until 2026-12-21 the old keys are returned too, with the same content: count only one of each pair.
+     * Every dosha, keyed by fixed id. Three keys were renamed on 2026-11-19 (kala_sarpa -> kaal_sarp, kala_amrita -> kaal_amrit, paap_kartari -> papa_kartari); until 2027-02-01 the old keys are returned too, with the same content: count only one of each pair.
      */
     doshas: {
         [key: string]: DoshaResult;
@@ -12475,7 +12475,7 @@ export type LoShuNumberEntry = {
      *
      * @deprecated
      */
-    plane: string;
+    plane?: string | null;
     /**
      * Plane Label
      *
@@ -12795,7 +12795,7 @@ export type MatchmakingResponse = {
     /**
      * Breakdown
      *
-     * Deprecated, removed on 2026-12-21: per-koota score keyed by the old names (Varna, Vashya, Tara, Yoni, GrahaMaitri, Gana, Bhakoot, Nadi). Use kootas.
+     * Deprecated, removed on 2027-02-01: per-koota score keyed by the old names (Varna, Vashya, Tara, Yoni, GrahaMaitri, Gana, Bhakoot, Nadi). Use kootas.
      *
      * @deprecated
      */
@@ -14768,7 +14768,7 @@ export type NatalCrystalEntry = {
     /**
      * Origins
      *
-     * Deprecated, removed on 2026-12-21: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
+     * Deprecated, removed on 2027-02-01: places the stone is said to be mined. It has no source and is not translated; do not rely on it.
      *
      * @deprecated
      */
@@ -17185,7 +17185,7 @@ export type PoruthamResponse = {
     /**
      * Breakdown
      *
-     * Deprecated, removed on 2026-12-21: the same results keyed by the old names (Dinam, Ganam, Rasiyathipaty, Vasya, ...). Use poruthams.
+     * Deprecated, removed on 2027-02-01: the same results keyed by the old names (Dinam, Ganam, Rasiyathipaty, Vasya, ...). Use poruthams.
      *
      * @deprecated
      */
@@ -20839,7 +20839,7 @@ export type ThirumanaPoruthamResponse = {
     /**
      * Breakdown
      *
-     * Deprecated, removed on 2026-12-21: the same results keyed by the old names ("Dina Porutham" ... "Varna Porutham"). Use poruthams.
+     * Deprecated, removed on 2027-02-01: the same results keyed by the old names ("Dina Porutham" ... "Varna Porutham"). Use poruthams.
      *
      * @deprecated
      */

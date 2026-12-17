@@ -1,0 +1,1690 @@
+{
+ "about": "Real answers from the Asterwise API (written by asterwise-api tests/test_deprecated_fields.py), long lists cut to their first 3 items. 'strip' names the deprecated fields: a.b, a[].b (every list item), a.*.b (every dict value). The SDK must parse each answer with and without them.",
+ "removal_date": "2027-02-01",
+ "cases": [
+  {
+   "id": "matchmaking",
+   "operation_id": "matchmaking",
+   "method": "POST",
+   "path": "/v1/astro/matchmaking",
+   "path_params": {},
+   "body": {
+    "person1": {
+     "date": "1985-11-12",
+     "time": "06:45",
+     "latitude": 19.076,
+     "longitude": 72.8777,
+     "timezone": "Asia/Kolkata"
+    },
+    "person2": {
+     "date": "1990-06-21",
+     "time": "15:30",
+     "latitude": 41.9028,
+     "longitude": 12.4964,
+     "timezone": "Europe/Rome"
+    }
+   },
+   "strip": [
+    "data.breakdown"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total_score": 15.5,
+     "breakdown": {
+      "Varna": 0.0,
+      "Vashya": 1.0,
+      "Tara": 1.5,
+      "Yoni": 2.0,
+      "GrahaMaitri": 5.0,
+      "Gana": 6.0,
+      "Bhakoot": 0.0,
+      "Nadi": 0.0
+     },
+     "kootas": {
+      "varna": 0.0,
+      "vashya": 1.0,
+      "tara": 1.5,
+      "yoni": 2.0,
+      "graha_maitri": 5.0,
+      "gana": 6.0,
+      "bhakoot": 0.0,
+      "nadi": 0.0
+     },
+     "compatibility_level": "Not Recommended",
+     "compatibility_level_id": "not_recommended",
+     "doshas": {
+      "nadi_dosha": true,
+      "bhakoot_dosha": true,
+      "bhakoot_dosha_type": "Shadashtak",
+      "varna_dosha": true,
+      "bhakoot_dosha_type_id": "shadashtak"
+     },
+     "dosha_cancellations": {
+      "bhakoot_dosha_cancelled": true
+     },
+     "analysis": {
+      "major_doshas": 2,
+      "cancelled_doshas": 1,
+      "verdict_reason": "Nadi Dosha",
+      "recommendation": "Union is not recommended due to Nadi Dosha."
+     },
+     "classical_vetoes": {
+      "has_veto": true,
+      "vedha": {
+       "present": true,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "rajju": {
+       "present": true,
+       "description": "Rajju Dosha (Kantha/Neck) — same neck Rajju detected. Classical tradition warns this threatens the spouse's longevity. Requires serious remedial consideration.",
+       "rajju_type": "Kantha",
+       "rajju_type_id": "kantha"
+      },
+      "veto_note": "One or more classical veto conditions are present. Rajju and Vedha are checked independently of the Guna Milan score per classical South Indian matchmaking tradition. Both have mitigation conditions in classical texts — a practitioner should evaluate these alongside the overall chart before concluding."
+     },
+     "mangal_compatibility": {
+      "person_a_manglik": true,
+      "person_a_severity": "medium",
+      "person_a_cancellations": [],
+      "person_b_manglik": false,
+      "person_b_severity": null,
+      "person_b_cancellations": [],
+      "match_status": "mismatch",
+      "description": "One partner is Manglik (medium severity tier). Traditional concern — remedial measures are advisable."
+     },
+     "supplementary_checks": {
+      "mahendra": {
+       "is_auspicious": false,
+       "distance": 12,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "stree_deergha": {
+       "distance": 12,
+       "quality": "average",
+       "is_favorable": false,
+       "description": "Stree Deergha count is 12 (9-15 inclusive) — average. The bride's wellbeing is moderately supported."
+      }
+     },
+     "compatibility_narrative": {
+      "overall": "Not recommended by classical Ashtakoota standards (Guna Milan score 15.5/36), due to Nadi Dosha.",
+      "strengths": [
+       "Gana Koota perfect (6/6) — temperaments and behavioral patterns are fully compatible.",
+       "Graha Maitri perfect (5/5) — excellent mental wavelength and intellectual harmony."
+      ],
+      "concerns": [
+       "Nadi Dosha present — same constitutional type detected. Traditional remedies advised before marriage.",
+       "Low Varna score — spiritual and value-orientation compatibility.",
+       {
+        "veto_type": "Vedha",
+        "veto_type_id": "vedha",
+        "severity": "critical",
+        "description": "Vedha present — these Nakshatras obstruct each other. Caution advised.",
+        "nakshatra_pair": "Swati ↔ Rohini"
+       },
+       {
+        "veto_type": "Rajju",
+        "veto_type_id": "rajju",
+        "severity": "critical",
+        "description": "Rajju Dosha (Kantha/Neck) — same neck Rajju detected. Classical tradition warns this threatens the spouse's longevity. Requires serious remedial consideration.",
+        "body_part": "Kantha",
+        "body_part_id": "kantha"
+       }
+      ],
+      "recommendation": "Union is not recommended due to Nadi Dosha."
+     },
+     "birth_time_provided": true
+    }
+   }
+  },
+  {
+   "id": "matchmaking_dashakoot",
+   "operation_id": "matchmaking_dashakoot",
+   "method": "POST",
+   "path": "/v1/astro/matchmaking/dashakoot",
+   "path_params": {},
+   "body": {
+    "person1": {
+     "date": "1985-11-12",
+     "time": "06:45",
+     "latitude": 19.076,
+     "longitude": 72.8777,
+     "timezone": "Asia/Kolkata"
+    },
+    "person2": {
+     "date": "1990-06-21",
+     "time": "15:30",
+     "latitude": 41.9028,
+     "longitude": 12.4964,
+     "timezone": "Europe/Rome"
+    }
+   },
+   "strip": [
+    "data.breakdown",
+    "data.max_per_koota"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total_score": 7.0,
+     "max_score": 10.0,
+     "percentage": 70.0,
+     "compatibility_level": "Good",
+     "compatibility_level_id": "good",
+     "breakdown": {
+      "Dina": 1.0,
+      "Gana": 1.0,
+      "Mahendra": 0.0,
+      "StreeDeergha": 1.0,
+      "Yoni": 1.0,
+      "Rasi": 0.0,
+      "RasiAdhipati": 1.0,
+      "Vashya": 1.0,
+      "Rajju": 1.0,
+      "Vedha": 0.0
+     },
+     "max_per_koota": {
+      "Dina": 1.0,
+      "Gana": 1.0,
+      "Mahendra": 1.0,
+      "StreeDeergha": 1.0,
+      "Yoni": 1.0,
+      "Rasi": 1.0,
+      "RasiAdhipati": 1.0,
+      "Vashya": 1.0,
+      "Rajju": 1.0,
+      "Vedha": 1.0
+     },
+     "doshas": {
+      "nadi_dosha": true,
+      "nadi_cancelled": false,
+      "bhakoot_dosha": true,
+      "bhakoot_cancelled": true,
+      "rajju_dosha": false,
+      "rajju_group_boy": "Kantha",
+      "rajju_group_boy_id": "kantha",
+      "rajju_group_girl": "Kantha",
+      "rajju_group_girl_id": "kantha",
+      "vedha_dosha": true,
+      "vedha_pair": null
+     },
+     "supplementary": {
+      "mahendra": {
+       "is_auspicious": false,
+       "distance": 12,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "stree_deergha": {
+       "distance": 12,
+       "is_favorable": true,
+       "description": "Inclusive count bride→groom = 12 (pass, needs more than 7)."
+      },
+      "rajju": {
+       "boy_rajju": "Kantha",
+       "boy_rajju_id": "kantha",
+       "girl_rajju": "Kantha",
+       "girl_rajju_id": "kantha",
+       "same_rajju": true,
+       "is_dosha": false,
+       "description": "Same Rajju group (Kantha), but one star is ascending and the other descending — no Rajju Dosha in the Tamil reckoning."
+      },
+      "vedha": {
+       "has_vedha": true,
+       "boy_nakshatra": 14,
+       "girl_nakshatra": 3,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "dina_inclusive_count": 17
+     },
+     "kootas": {
+      "dina": 1.0,
+      "gana": 1.0,
+      "mahendra": 0.0,
+      "stree_deergha": 1.0,
+      "yoni": 1.0,
+      "rasi": 0.0,
+      "rasi_adhipati": 1.0,
+      "vashya": 1.0,
+      "rajju": 1.0,
+      "vedha": 0.0
+     },
+     "koota_max": {
+      "dina": 1.0,
+      "gana": 1.0,
+      "mahendra": 1.0,
+      "stree_deergha": 1.0,
+      "yoni": 1.0,
+      "rasi": 1.0,
+      "rasi_adhipati": 1.0,
+      "vashya": 1.0,
+      "rajju": 1.0,
+      "vedha": 1.0
+     },
+     "birth_time_provided": true,
+     "person1_birth_time_provided": true,
+     "person2_birth_time_provided": true
+    }
+   }
+  },
+  {
+   "id": "matchmaking_porutham",
+   "operation_id": "matchmaking_porutham",
+   "method": "POST",
+   "path": "/v1/astro/matchmaking/porutham",
+   "path_params": {},
+   "body": {
+    "person1": {
+     "date": "1985-11-12",
+     "time": "06:45",
+     "latitude": 19.076,
+     "longitude": 72.8777,
+     "timezone": "Asia/Kolkata"
+    },
+    "person2": {
+     "date": "1990-06-21",
+     "time": "15:30",
+     "latitude": 41.9028,
+     "longitude": 12.4964,
+     "timezone": "Europe/Rome"
+    }
+   },
+   "strip": [
+    "data.breakdown"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total_passed": 7,
+     "total_poruthams": 10,
+     "compatibility_level": "Prohibited",
+     "compatibility_level_id": "prohibited",
+     "rajju_veto": false,
+     "vedha_veto": true,
+     "hard_veto": true,
+     "minimum_poruthams_met": false,
+     "breakdown": {
+      "Dinam": {
+       "passed": true,
+       "count": 17,
+       "position": 8,
+       "tara": "Mitra",
+       "tara_id": "mitra",
+       "description": "Count 17 from groom to bride (Mitra) — auspicious: count in the auspicious list."
+      },
+      "Ganam": {
+       "passed": true,
+       "boy_gana": "Deva",
+       "boy_gana_id": "deva",
+       "girl_gana": "Manushya",
+       "girl_gana_id": "manushya",
+       "description": "Groom: Deva, Bride: Manushya — compatible."
+      },
+      "Mahendra": {
+       "passed": false,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "StreeDeergha": {
+       "passed": true,
+       "distance": 12,
+       "description": "Count 12 from bride to groom — favorable (>7)."
+      },
+      "Yoni": {
+       "passed": true,
+       "boy_yoni": "Buffalo",
+       "boy_yoni_id": "buffalo",
+       "girl_yoni": "Serpent",
+       "girl_yoni_id": "serpent",
+       "description": "Groom: Buffalo, Bride: Serpent — compatible."
+      },
+      "Rasi": {
+       "passed": false,
+       "count": 6,
+       "description": "Rasi incompatible — groom not more than 6 signs from bride."
+      },
+      "Rasiyathipaty": {
+       "passed": true,
+       "boy_lord": "Venus",
+       "boy_lord_id": "venus",
+       "girl_lord": "Venus",
+       "girl_lord_id": "venus",
+       "description": "Groom's sign lord Venus, bride's Venus — agreeable."
+      },
+      "Rajju": {
+       "passed": true,
+       "is_veto": true,
+       "boy_rajju": "Kantha",
+       "boy_rajju_id": "kantha",
+       "girl_rajju": "Kantha",
+       "girl_rajju_id": "kantha",
+       "boy_ascending": false,
+       "girl_ascending": true,
+       "description": "Same Rajju group (Kantha), but one star is ascending and the other descending — no Rajju Dosha in the Tamil reckoning."
+      },
+      "Vedha": {
+       "passed": false,
+       "is_veto": true,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "Vasya": {
+       "passed": true,
+       "description": "Groom's sign is vasya to the bride's sign."
+      }
+     },
+     "poruthams": {
+      "dina": {
+       "passed": true,
+       "count": 17,
+       "position": 8,
+       "tara": "Mitra",
+       "tara_id": "mitra",
+       "description": "Count 17 from groom to bride (Mitra) — auspicious: count in the auspicious list."
+      },
+      "gana": {
+       "passed": true,
+       "boy_gana": "Deva",
+       "boy_gana_id": "deva",
+       "girl_gana": "Manushya",
+       "girl_gana_id": "manushya",
+       "description": "Groom: Deva, Bride: Manushya — compatible."
+      },
+      "mahendra": {
+       "passed": false,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "stree_deergha": {
+       "passed": true,
+       "distance": 12,
+       "description": "Count 12 from bride to groom — favorable (>7)."
+      },
+      "yoni": {
+       "passed": true,
+       "boy_yoni": "Buffalo",
+       "boy_yoni_id": "buffalo",
+       "girl_yoni": "Serpent",
+       "girl_yoni_id": "serpent",
+       "description": "Groom: Buffalo, Bride: Serpent — compatible."
+      },
+      "rasi": {
+       "passed": false,
+       "count": 6,
+       "description": "Rasi incompatible — groom not more than 6 signs from bride."
+      },
+      "rasi_adhipati": {
+       "passed": true,
+       "boy_lord": "Venus",
+       "boy_lord_id": "venus",
+       "girl_lord": "Venus",
+       "girl_lord_id": "venus",
+       "description": "Groom's sign lord Venus, bride's Venus — agreeable."
+      },
+      "rajju": {
+       "passed": true,
+       "is_veto": true,
+       "boy_rajju": "Kantha",
+       "boy_rajju_id": "kantha",
+       "girl_rajju": "Kantha",
+       "girl_rajju_id": "kantha",
+       "boy_ascending": false,
+       "girl_ascending": true,
+       "description": "Same Rajju group (Kantha), but one star is ascending and the other descending — no Rajju Dosha in the Tamil reckoning."
+      },
+      "vedha": {
+       "passed": false,
+       "is_veto": true,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "vashya": {
+       "passed": true,
+       "description": "Groom's sign is vasya to the bride's sign."
+      }
+     },
+     "birth_time_provided": true,
+     "person1_birth_time_provided": true,
+     "person2_birth_time_provided": true
+    }
+   }
+  },
+  {
+   "id": "matchmaking_thirumana_porutham",
+   "operation_id": "matchmaking_thirumana_porutham",
+   "method": "POST",
+   "path": "/v1/astro/matchmaking/thirumana-porutham",
+   "path_params": {},
+   "body": {
+    "person1": {
+     "date": "1985-11-12",
+     "time": "06:45",
+     "latitude": 19.076,
+     "longitude": 72.8777,
+     "timezone": "Asia/Kolkata"
+    },
+    "person2": {
+     "date": "1990-06-21",
+     "time": "15:30",
+     "latitude": 41.9028,
+     "longitude": 12.4964,
+     "timezone": "Europe/Rome"
+    }
+   },
+   "strip": [
+    "data.breakdown"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total_passed": 7,
+     "total_poruthams": 12,
+     "compatibility_level": "Prohibited",
+     "compatibility_level_id": "prohibited",
+     "rajju_veto": false,
+     "vedha_veto": true,
+     "hard_veto": true,
+     "rajju_severity": 0,
+     "rajju_severity_label": null,
+     "tradition": "Tamil Thirumana Porutham",
+     "breakdown": {
+      "Dina Porutham": {
+       "passed": true,
+       "count": 17,
+       "position": 8,
+       "tara": "Mitra",
+       "tara_id": "mitra",
+       "description": "Count 17 from groom to bride (Mitra) — auspicious: count in the auspicious list."
+      },
+      "Gana Porutham": {
+       "passed": true,
+       "boy_gana": "Deva",
+       "boy_gana_id": "deva",
+       "girl_gana": "Manushya",
+       "girl_gana_id": "manushya",
+       "description": "Groom: Deva, Bride: Manushya — compatible."
+      },
+      "Mahendra Porutham": {
+       "passed": false,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "Stree Deergha Porutham": {
+       "passed": true,
+       "distance": 12,
+       "description": "Count 12 from bride to groom — favorable (>7)."
+      },
+      "Yoni Porutham": {
+       "passed": true,
+       "boy_yoni": "Buffalo",
+       "boy_yoni_id": "buffalo",
+       "girl_yoni": "Serpent",
+       "girl_yoni_id": "serpent",
+       "description": "Groom: Buffalo, Bride: Serpent — compatible."
+      },
+      "Rasi Porutham": {
+       "passed": false,
+       "count": 6,
+       "description": "Rasi incompatible — groom not more than 6 signs from bride."
+      },
+      "Rasi Adhipati Porutham": {
+       "passed": true,
+       "boy_lord": "Venus",
+       "boy_lord_id": "venus",
+       "girl_lord": "Venus",
+       "girl_lord_id": "venus",
+       "description": "Groom's sign lord Venus, bride's Venus — agreeable."
+      },
+      "Rajju Porutham": {
+       "passed": true,
+       "is_veto": true,
+       "boy_rajju": "Kantha",
+       "boy_rajju_id": "kantha",
+       "girl_rajju": "Kantha",
+       "girl_rajju_id": "kantha",
+       "boy_ascending": false,
+       "girl_ascending": true,
+       "description": "Same Rajju group (Kantha), but one star is ascending and the other descending — no Rajju Dosha in the Tamil reckoning."
+      },
+      "Vedha Porutham": {
+       "passed": false,
+       "is_veto": true,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "Vasya Porutham": {
+       "passed": true,
+       "description": "Groom's sign is vasya to the bride's sign."
+      },
+      "Nadi Porutham": {
+       "passed": false,
+       "description": "Nadi Porutham absent — same Nadi (Nadi Dosha, #99)."
+      },
+      "Varna Porutham": {
+       "passed": false,
+       "description": "Varna Porutham absent — groom Varna < bride (#92)."
+      }
+     },
+     "poruthams": {
+      "dina": {
+       "passed": true,
+       "count": 17,
+       "position": 8,
+       "tara": "Mitra",
+       "tara_id": "mitra",
+       "description": "Count 17 from groom to bride (Mitra) — auspicious: count in the auspicious list."
+      },
+      "gana": {
+       "passed": true,
+       "boy_gana": "Deva",
+       "boy_gana_id": "deva",
+       "girl_gana": "Manushya",
+       "girl_gana_id": "manushya",
+       "description": "Groom: Deva, Bride: Manushya — compatible."
+      },
+      "mahendra": {
+       "passed": false,
+       "description": "Mahendra is not favorable — no major harm, but this factor is neutral."
+      },
+      "stree_deergha": {
+       "passed": true,
+       "distance": 12,
+       "description": "Count 12 from bride to groom — favorable (>7)."
+      },
+      "yoni": {
+       "passed": true,
+       "boy_yoni": "Buffalo",
+       "boy_yoni_id": "buffalo",
+       "girl_yoni": "Serpent",
+       "girl_yoni_id": "serpent",
+       "description": "Groom: Buffalo, Bride: Serpent — compatible."
+      },
+      "rasi": {
+       "passed": false,
+       "count": 6,
+       "description": "Rasi incompatible — groom not more than 6 signs from bride."
+      },
+      "rasi_adhipati": {
+       "passed": true,
+       "boy_lord": "Venus",
+       "boy_lord_id": "venus",
+       "girl_lord": "Venus",
+       "girl_lord_id": "venus",
+       "description": "Groom's sign lord Venus, bride's Venus — agreeable."
+      },
+      "rajju": {
+       "passed": true,
+       "is_veto": true,
+       "boy_rajju": "Kantha",
+       "boy_rajju_id": "kantha",
+       "girl_rajju": "Kantha",
+       "girl_rajju_id": "kantha",
+       "boy_ascending": false,
+       "girl_ascending": true,
+       "description": "Same Rajju group (Kantha), but one star is ascending and the other descending — no Rajju Dosha in the Tamil reckoning."
+      },
+      "vedha": {
+       "passed": false,
+       "is_veto": true,
+       "description": "Vedha present — these Nakshatras obstruct each other. Caution advised."
+      },
+      "vashya": {
+       "passed": true,
+       "description": "Groom's sign is vasya to the bride's sign."
+      },
+      "nadi": {
+       "passed": false,
+       "description": "Nadi Porutham absent — same Nadi (Nadi Dosha, #99)."
+      },
+      "varna": {
+       "passed": false,
+       "description": "Varna Porutham absent — groom Varna < bride (#92)."
+      }
+     },
+     "birth_time_provided": true,
+     "person1_birth_time_provided": true,
+     "person2_birth_time_provided": true
+    }
+   }
+  },
+  {
+   "id": "crystals_list",
+   "operation_id": "crystals_list",
+   "method": "GET",
+   "path": "/v1/crystals",
+   "path_params": {},
+   "body": null,
+   "strip": [
+    "data.crystals[].origins"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total": 54,
+     "crystals": [
+      {
+       "slug": "amazonite",
+       "name": "Amazonite",
+       "colors": [
+        "blue-green",
+        "turquoise-green"
+       ],
+       "hardness_mohs": 6.5,
+       "chakras": [
+        "Heart",
+        "Throat"
+       ],
+       "chakra_ids": [
+        "heart",
+        "throat"
+       ],
+       "element": "Earth",
+       "element_id": "earth",
+       "zodiac_signs": [
+        "Virgo",
+        "Aquarius"
+       ],
+       "zodiac_sign_ids": [
+        "virgo",
+        "aquarius"
+       ],
+       "vedic_planet": null,
+       "vedic_correspondence": "none_classical",
+       "western_planet": "Uranus",
+       "western_planet_id": "uranus",
+       "keywords": [
+        "authentic expression",
+        "harmony",
+        "truth",
+        "nervous system",
+        "self-discovery"
+       ],
+       "healing_physical": "Harmonizes the nervous system and supports musculoskeletal health.",
+       "healing_emotional": "Bridges the heart and throat for authentic self-expression free from judgment.",
+       "healing_spiritual": "Balances masculine and feminine energies. No classical Vedic planetary assignment.",
+       "description": "Green feldspar named after the Amazon River. Bridges Heart and Throat chakras for harmonious authentic expression.",
+       "origins": [
+        "Brazil",
+        "Russia",
+        "USA",
+        "Madagascar"
+       ],
+       "affirmation": "I speak my truth with a heart full of compassion.",
+       "caution": null,
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "amethyst",
+       "name": "Amethyst",
+       "colors": [
+        "purple",
+        "violet"
+       ],
+       "hardness_mohs": 7.0,
+       "chakras": [
+        "Third Eye",
+        "Crown"
+       ],
+       "chakra_ids": [
+        "third_eye",
+        "crown"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Aquarius",
+        "Pisces"
+       ],
+       "zodiac_sign_ids": [
+        "aquarius",
+        "pisces"
+       ],
+       "vedic_planet": "Saturn",
+       "vedic_planet_id": "saturn",
+       "vedic_correspondence": "uparatna",
+       "western_planet": "Jupiter",
+       "western_planet_id": "jupiter",
+       "keywords": [
+        "protection",
+        "intuition",
+        "clarity",
+        "spiritual awareness",
+        "calm"
+       ],
+       "healing_physical": "Supports the nervous system and hormonal balance; helps with headaches and insomnia.",
+       "healing_emotional": "Calms anxiety, reduces anger, promotes emotional centering.",
+       "healing_spiritual": "Opens Third Eye, enhances intuition, supports meditation and psychic protection.",
+       "description": "A violet variety of quartz revered across cultures for spiritual protection and mental clarity. Its purple hue ranges from pale lavender to deep violet.",
+       "origins": [
+        "Brazil",
+        "Uruguay",
+        "Zambia",
+        "South Korea"
+       ],
+       "affirmation": "I trust my intuition and am protected by divine light.",
+       "caution": "In Jyotish, deep purple Amethyst invokes Saturn's karmic energy. Consult a practitioner before wearing for astrological purposes.",
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "angelite",
+       "name": "Angelite",
+       "colors": [
+        "pale blue",
+        "periwinkle blue"
+       ],
+       "hardness_mohs": 3.5,
+       "chakras": [
+        "Throat",
+        "Crown"
+       ],
+       "chakra_ids": [
+        "throat",
+        "crown"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Aquarius",
+        "Pisces"
+       ],
+       "zodiac_sign_ids": [
+        "aquarius",
+        "pisces"
+       ],
+       "vedic_planet": null,
+       "vedic_correspondence": "none_classical",
+       "western_planet": "Uranus",
+       "western_planet_id": "uranus",
+       "keywords": [
+        "angelic connection",
+        "telepathy",
+        "peace",
+        "compassion",
+        "spiritual communication"
+       ],
+       "healing_physical": "Supports throat, thyroid, and fluid balance.",
+       "healing_emotional": "Promotes telepathy, spiritual communication, and a state of deep tranquil peace.",
+       "healing_spiritual": "Blue anhydrite — assists in connecting with angelic realms and spirit guides. No classical Vedic assignment.",
+       "description": "Blue anhydrite (calcium sulfate) formed over millions of years. No classical Vedic assignment.",
+       "origins": [
+        "Peru",
+        "UK",
+        "Germany",
+        "Egypt"
+       ],
+       "affirmation": "I am in peaceful communion with my highest guidance.",
+       "caution": "Will dissolve in water. Never cleanse with water or use in elixirs.",
+       "health_note": "As per traditional belief."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "crystal",
+   "operation_id": "crystal",
+   "method": "GET",
+   "path": "/v1/crystals/amethyst",
+   "path_params": {
+    "name": "amethyst"
+   },
+   "body": null,
+   "strip": [
+    "data.origins"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "slug": "amethyst",
+     "name": "Amethyst",
+     "colors": [
+      "purple",
+      "violet"
+     ],
+     "hardness_mohs": 7.0,
+     "chakras": [
+      "Third Eye",
+      "Crown"
+     ],
+     "chakra_ids": [
+      "third_eye",
+      "crown"
+     ],
+     "element": "Air",
+     "element_id": "air",
+     "zodiac_signs": [
+      "Aquarius",
+      "Pisces"
+     ],
+     "zodiac_sign_ids": [
+      "aquarius",
+      "pisces"
+     ],
+     "vedic_planet": "Saturn",
+     "vedic_planet_id": "saturn",
+     "vedic_correspondence": "uparatna",
+     "western_planet": "Jupiter",
+     "western_planet_id": "jupiter",
+     "keywords": [
+      "protection",
+      "intuition",
+      "clarity"
+     ],
+     "healing_physical": "Supports the nervous system and hormonal balance; helps with headaches and insomnia.",
+     "healing_emotional": "Calms anxiety, reduces anger, promotes emotional centering.",
+     "healing_spiritual": "Opens Third Eye, enhances intuition, supports meditation and psychic protection.",
+     "description": "A violet variety of quartz revered across cultures for spiritual protection and mental clarity. Its purple hue ranges from pale lavender to deep violet.",
+     "origins": [
+      "Brazil",
+      "Uruguay",
+      "Zambia"
+     ],
+     "affirmation": "I trust my intuition and am protected by divine light.",
+     "caution": "In Jyotish, deep purple Amethyst invokes Saturn's karmic energy. Consult a practitioner before wearing for astrological purposes.",
+     "health_note": "As per traditional belief."
+    }
+   }
+  },
+  {
+   "id": "crystals_by_planet",
+   "operation_id": "crystals_by_planet",
+   "method": "GET",
+   "path": "/v1/crystals/by-planet/saturn",
+   "path_params": {
+    "planet": "saturn"
+   },
+   "body": null,
+   "strip": [
+    "data.crystals[].origins"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total": 4,
+     "crystals": [
+      {
+       "slug": "blue-sapphire",
+       "name": "Blue Sapphire",
+       "colors": [
+        "blue",
+        "navy",
+        "cornflower blue"
+       ],
+       "hardness_mohs": 9.0,
+       "chakras": [
+        "Third Eye",
+        "Throat"
+       ],
+       "chakra_ids": [
+        "third_eye",
+        "throat"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Capricorn",
+        "Aquarius"
+       ],
+       "zodiac_sign_ids": [
+        "capricorn",
+        "aquarius"
+       ],
+       "vedic_planet": "Saturn",
+       "vedic_planet_id": "saturn",
+       "vedic_correspondence": "navaratna",
+       "western_planet": "Saturn",
+       "western_planet_id": "saturn",
+       "keywords": [
+        "discipline",
+        "focus",
+        "karmic restructuring",
+        "wisdom",
+        "mental clarity"
+       ],
+       "healing_physical": "Supports nervous system, bones, and endocrine function.",
+       "healing_emotional": "Brings severe discipline, mental focus, and rapid karmic restructuring.",
+       "healing_spiritual": "Neelam — primary Navaratna gemstone for Saturn. One of the most powerful and potentially volatile gems in Jyotish.",
+       "description": "Corundum variety second only to Diamond in hardness. The primary Saturn gemstone — one of the nine Navaratna. Extremely powerful.",
+       "origins": [
+        "Sri Lanka",
+        "Kashmir",
+        "Burma",
+        "Madagascar"
+       ],
+       "affirmation": "I embrace discipline and trust the wisdom of Saturn's timing.",
+       "caution": "CRITICAL: Blue Sapphire is the most volatile of the Navaratna. In Jyotish, it is said to bring sudden wealth or sudden ruin depending on Saturn's position in the natal chart. NEVER wear without a qualified Jyotish assessment.",
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "amethyst",
+       "name": "Amethyst",
+       "colors": [
+        "purple",
+        "violet"
+       ],
+       "hardness_mohs": 7.0,
+       "chakras": [
+        "Third Eye",
+        "Crown"
+       ],
+       "chakra_ids": [
+        "third_eye",
+        "crown"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Aquarius",
+        "Pisces"
+       ],
+       "zodiac_sign_ids": [
+        "aquarius",
+        "pisces"
+       ],
+       "vedic_planet": "Saturn",
+       "vedic_planet_id": "saturn",
+       "vedic_correspondence": "uparatna",
+       "western_planet": "Jupiter",
+       "western_planet_id": "jupiter",
+       "keywords": [
+        "protection",
+        "intuition",
+        "clarity",
+        "spiritual awareness",
+        "calm"
+       ],
+       "healing_physical": "Supports the nervous system and hormonal balance; helps with headaches and insomnia.",
+       "healing_emotional": "Calms anxiety, reduces anger, promotes emotional centering.",
+       "healing_spiritual": "Opens Third Eye, enhances intuition, supports meditation and psychic protection.",
+       "description": "A violet variety of quartz revered across cultures for spiritual protection and mental clarity. Its purple hue ranges from pale lavender to deep violet.",
+       "origins": [
+        "Brazil",
+        "Uruguay",
+        "Zambia",
+        "South Korea"
+       ],
+       "affirmation": "I trust my intuition and am protected by divine light.",
+       "caution": "In Jyotish, deep purple Amethyst invokes Saturn's karmic energy. Consult a practitioner before wearing for astrological purposes.",
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "iolite",
+       "name": "Iolite",
+       "colors": [
+        "violet-blue",
+        "indigo",
+        "purplish-grey"
+       ],
+       "hardness_mohs": 7.5,
+       "chakras": [
+        "Third Eye"
+       ],
+       "chakra_ids": [
+        "third_eye"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Libra",
+        "Sagittarius"
+       ],
+       "zodiac_sign_ids": [
+        "libra",
+        "sagittarius"
+       ],
+       "vedic_planet": "Saturn",
+       "vedic_planet_id": "saturn",
+       "vedic_correspondence": "uparatna",
+       "western_planet": "Saturn",
+       "western_planet_id": "saturn",
+       "keywords": [
+        "inner vision",
+        "shamanic journeying",
+        "self-reliance",
+        "clarity of direction",
+        "overcoming codependency"
+       ],
+       "healing_physical": "Supports sinuses, liver detoxification, and addiction recovery.",
+       "healing_emotional": "Assists with shamanic journeying, inner vision, and overcoming codependent behaviors.",
+       "healing_spiritual": "Saturn Uparatna in Jyotish. Vikings used Iolite as a navigation tool — the original compass stone.",
+       "description": "Magnesium iron aluminum silicate with strong pleochroism (different colors at different angles). Saturn substitute in Jyotish.",
+       "origins": [
+        "India",
+        "Sri Lanka",
+        "Tanzania",
+        "Brazil"
+       ],
+       "affirmation": "I trust my inner guidance and navigate with clarity.",
+       "caution": null,
+       "health_note": "As per traditional belief."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "crystals_recommend",
+   "operation_id": "crystals_recommend",
+   "method": "POST",
+   "path": "/v1/crystals/recommend",
+   "path_params": {},
+   "body": {
+    "zodiac_sign": "Taurus",
+    "limit": 3
+   },
+   "strip": [
+    "data.crystals[].origins"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "total": 3,
+     "filters_applied": {
+      "zodiac_sign": "Taurus",
+      "zodiac_sign_id": "taurus"
+     },
+     "crystals": [
+      {
+       "slug": "chrysocolla",
+       "name": "Chrysocolla",
+       "colors": [
+        "blue-green",
+        "turquoise",
+        "teal"
+       ],
+       "hardness_mohs": 3.0,
+       "chakras": [
+        "Throat",
+        "Heart"
+       ],
+       "chakra_ids": [
+        "throat",
+        "heart"
+       ],
+       "element": "Water",
+       "element_id": "water",
+       "zodiac_signs": [
+        "Taurus",
+        "Gemini"
+       ],
+       "zodiac_sign_ids": [
+        "taurus",
+        "gemini"
+       ],
+       "vedic_planet": null,
+       "vedic_correspondence": "none_classical",
+       "western_planet": "Venus",
+       "western_planet_id": "venus",
+       "keywords": [
+        "feminine wisdom",
+        "compassionate communication",
+        "empowerment",
+        "inner strength",
+        "teaching"
+       ],
+       "healing_physical": "Supports metabolism, thyroid, and hormonal balance.",
+       "healing_emotional": "Empowers feminine energy and teaches the value of quiet, wise, and compassionate communication.",
+       "healing_spiritual": "The stone of empowered feminine wisdom. Bridges Throat and Heart for heartfelt speech.",
+       "description": "Copper-bearing phyllosilicate mineral. No classical Vedic assignment. Strongly associated with the Divine Feminine.",
+       "origins": [
+        "Peru",
+        "USA",
+        "Chile",
+        "Congo"
+       ],
+       "affirmation": "I speak from the heart with wisdom and compassionate strength.",
+       "caution": null,
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "diamond",
+       "name": "Diamond",
+       "colors": [
+        "colourless",
+        "white",
+        "near-colourless"
+       ],
+       "hardness_mohs": 10.0,
+       "chakras": [
+        "Crown"
+       ],
+       "chakra_ids": [
+        "crown"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Taurus",
+        "Libra"
+       ],
+       "zodiac_sign_ids": [
+        "taurus",
+        "libra"
+       ],
+       "vedic_planet": "Venus",
+       "vedic_planet_id": "venus",
+       "vedic_correspondence": "navaratna",
+       "western_planet": "Venus",
+       "western_planet_id": "venus",
+       "keywords": [
+        "refinement",
+        "beauty",
+        "harmony",
+        "clarity",
+        "commitment"
+       ],
+       "healing_physical": "Traditionally linked with the reproductive system and kidneys in Jyotish remedial practice.",
+       "healing_emotional": "Associated with refinement, harmony in relationships, and a clear sense of personal worth.",
+       "healing_spiritual": "Heera (Vajra) — the primary Navaratna gemstone for Venus (Shukra) in the Phaladeepika gemstone table.",
+       "description": "Crystalline carbon (C), the hardest natural mineral at Mohs 10. Heera in Hindi, Vajra in Sanskrit — the primary Navaratna gemstone for Venus.",
+       "origins": [
+        "Botswana",
+        "Russia",
+        "Canada",
+        "South Africa"
+       ],
+       "affirmation": "I welcome beauty, harmony, and refinement into my life.",
+       "caution": "Wear only on qualified Jyotish recommendation. Strengthens Venus — not suitable where Venus is a functional malefic for the ascendant.",
+       "health_note": "As per traditional belief."
+      },
+      {
+       "slug": "emerald",
+       "name": "Emerald",
+       "colors": [
+        "green",
+        "deep green",
+        "vivid green"
+       ],
+       "hardness_mohs": 7.5,
+       "chakras": [
+        "Heart"
+       ],
+       "chakra_ids": [
+        "heart"
+       ],
+       "element": "Earth",
+       "element_id": "earth",
+       "zodiac_signs": [
+        "Gemini",
+        "Taurus"
+       ],
+       "zodiac_sign_ids": [
+        "gemini",
+        "taurus"
+       ],
+       "vedic_planet": "Mercury",
+       "vedic_planet_id": "mercury",
+       "vedic_correspondence": "navaratna",
+       "western_planet": "Mercury",
+       "western_planet_id": "mercury",
+       "keywords": [
+        "intellect",
+        "commercial success",
+        "communication",
+        "memory",
+        "growth"
+       ],
+       "healing_physical": "Supports eyes, liver, and nervous system.",
+       "healing_emotional": "Enhances intellect, commercial success, memory, and articulate communication.",
+       "healing_spiritual": "Panna — the primary Navaratna gemstone for Mercury. Activates Mercury's intelligence, communication, and business acumen.",
+       "description": "Green variety of Beryl. Panna is the primary Mercury gemstone in the classical Navaratna. Associated with Budha (Mercury) in Vedic astrology.",
+       "origins": [
+        "Colombia",
+        "Zambia",
+        "Brazil",
+        "Zimbabwe"
+       ],
+       "affirmation": "My intellect is sharp, my words precise, and prosperity flows.",
+       "caution": "Wear only on qualified Jyotish recommendation. Strengthens Mercury significantly.",
+       "health_note": "As per traditional belief."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "crystals_recommend_natal",
+   "operation_id": "crystals_recommend_natal",
+   "method": "POST",
+   "path": "/v1/crystals/recommend/natal",
+   "path_params": {},
+   "body": {
+    "date": "1985-11-12",
+    "time": "06:45",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "timezone": "Asia/Kolkata"
+   },
+   "strip": [
+    "data.crystals[].origins"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "natal_context": {
+      "lagna_sign": "Libra",
+      "lagna_sign_id": "libra",
+      "lagna_lord": "Venus",
+      "lagna_lord_id": "venus",
+      "fifth_sign": "Aquarius",
+      "fifth_sign_id": "aquarius",
+      "fifth_lord": "Saturn",
+      "fifth_lord_id": "saturn",
+      "ninth_sign": "Gemini",
+      "ninth_sign_id": "gemini",
+      "ninth_lord": "Mercury",
+      "ninth_lord_id": "mercury",
+      "yogakaraka": "Saturn",
+      "yogakaraka_id": "saturn",
+      "contraindicated_lords": [
+       "Jupiter",
+       "Moon",
+       "Saturn",
+       "Sun"
+      ],
+      "contraindicated_lord_ids": [
+       "jupiter",
+       "moon",
+       "saturn",
+       "sun"
+      ],
+      "ayanamsa": "lahiri"
+     },
+     "total": 5,
+     "crystals": [
+      {
+       "slug": "diamond",
+       "name": "Diamond",
+       "colors": [
+        "colourless",
+        "white",
+        "near-colourless"
+       ],
+       "hardness_mohs": 10.0,
+       "chakras": [
+        "Crown"
+       ],
+       "chakra_ids": [
+        "crown"
+       ],
+       "element": "Air",
+       "element_id": "air",
+       "zodiac_signs": [
+        "Taurus",
+        "Libra"
+       ],
+       "zodiac_sign_ids": [
+        "taurus",
+        "libra"
+       ],
+       "vedic_planet": "Venus",
+       "vedic_planet_id": "venus",
+       "vedic_correspondence": "navaratna",
+       "western_planet": "Venus",
+       "western_planet_id": "venus",
+       "keywords": [
+        "refinement",
+        "beauty",
+        "harmony",
+        "clarity",
+        "commitment"
+       ],
+       "healing_physical": "Traditionally linked with the reproductive system and kidneys in Jyotish remedial practice.",
+       "healing_emotional": "Associated with refinement, harmony in relationships, and a clear sense of personal worth.",
+       "healing_spiritual": "Heera (Vajra) — the primary Navaratna gemstone for Venus (Shukra) in the Phaladeepika gemstone table.",
+       "description": "Crystalline carbon (C), the hardest natural mineral at Mohs 10. Heera in Hindi, Vajra in Sanskrit — the primary Navaratna gemstone for Venus.",
+       "origins": [
+        "Botswana",
+        "Russia",
+        "Canada",
+        "South Africa"
+       ],
+       "affirmation": "I welcome beauty, harmony, and refinement into my life.",
+       "caution": "Wear only on qualified Jyotish recommendation. Strengthens Venus — not suitable where Venus is a functional malefic for the ascendant.",
+       "health_note": "As per traditional belief.",
+       "match_score": 5,
+       "match_reasons": [
+        "Lagna lord (Venus) — primary Life Stone"
+       ],
+       "warnings": [
+        "Wear only on qualified Jyotish recommendation. Strengthens Venus — not suitable where Venus is a functional malefic for the ascendant."
+       ]
+      },
+      {
+       "slug": "clear-quartz",
+       "name": "Clear Quartz",
+       "colors": [
+        "clear",
+        "white"
+       ],
+       "hardness_mohs": 7.0,
+       "chakras": [
+        "Crown"
+       ],
+       "chakra_ids": [
+        "crown"
+       ],
+       "element": "All",
+       "zodiac_signs": [
+        "Aries",
+        "Leo"
+       ],
+       "zodiac_sign_ids": [
+        "aries",
+        "leo"
+       ],
+       "vedic_planet": "Venus",
+       "vedic_planet_id": "venus",
+       "vedic_correspondence": "uparatna",
+       "western_planet": "Sun",
+       "western_planet_id": "sun",
+       "keywords": [
+        "amplification",
+        "clarity",
+        "programmable",
+        "master healer",
+        "energy"
+       ],
+       "healing_physical": "Amplifies energy of other crystals, supports immune system and overall vitality.",
+       "healing_emotional": "Brings mental clarity and helps dissolve confusion.",
+       "healing_spiritual": "Known as Sphatik in classical Indian tradition — used for rosaries and as a minor substitute for Diamond (Venus). Harmonizes all chakras.",
+       "description": "The most versatile and widely used crystal. Known as Sphatik in Vedic tradition, it is used in temple worship and as a minor Venus substitute.",
+       "origins": [
+        "Brazil",
+        "Arkansas (USA)",
+        "China",
+        "Madagascar"
+       ],
+       "affirmation": "I am clear, focused, and open to receive.",
+       "caution": null,
+       "health_note": "As per traditional belief.",
+       "match_score": 4,
+       "match_reasons": [
+        "Lagna lord (Venus) — primary Life Stone"
+       ],
+       "warnings": []
+      },
+      {
+       "slug": "emerald",
+       "name": "Emerald",
+       "colors": [
+        "green",
+        "deep green",
+        "vivid green"
+       ],
+       "hardness_mohs": 7.5,
+       "chakras": [
+        "Heart"
+       ],
+       "chakra_ids": [
+        "heart"
+       ],
+       "element": "Earth",
+       "element_id": "earth",
+       "zodiac_signs": [
+        "Gemini",
+        "Taurus"
+       ],
+       "zodiac_sign_ids": [
+        "gemini",
+        "taurus"
+       ],
+       "vedic_planet": "Mercury",
+       "vedic_planet_id": "mercury",
+       "vedic_correspondence": "navaratna",
+       "western_planet": "Mercury",
+       "western_planet_id": "mercury",
+       "keywords": [
+        "intellect",
+        "commercial success",
+        "communication",
+        "memory",
+        "growth"
+       ],
+       "healing_physical": "Supports eyes, liver, and nervous system.",
+       "healing_emotional": "Enhances intellect, commercial success, memory, and articulate communication.",
+       "healing_spiritual": "Panna — the primary Navaratna gemstone for Mercury. Activates Mercury's intelligence, communication, and business acumen.",
+       "description": "Green variety of Beryl. Panna is the primary Mercury gemstone in the classical Navaratna. Associated with Budha (Mercury) in Vedic astrology.",
+       "origins": [
+        "Colombia",
+        "Zambia",
+        "Brazil",
+        "Zimbabwe"
+       ],
+       "affirmation": "My intellect is sharp, my words precise, and prosperity flows.",
+       "caution": "Wear only on qualified Jyotish recommendation. Strengthens Mercury significantly.",
+       "health_note": "As per traditional belief.",
+       "match_score": 4,
+       "match_reasons": [
+        "9th lord (Mercury) — Fortune Stone (Bhagyesh)"
+       ],
+       "warnings": [
+        "Wear only on qualified Jyotish recommendation. Strengthens Mercury significantly.",
+        "Mercury also owns the 12th house (a dusthana). Trikona lordship keeps it a functional benefic, but its gem can also strengthen that house's matters — check the planet's strength before wearing."
+       ]
+      }
+     ],
+     "birth_time_provided": true
+    }
+   }
+  },
+  {
+   "id": "lo_shu",
+   "operation_id": "lo_shu",
+   "method": "POST",
+   "path": "/v1/numerology/lo-shu",
+   "path_params": {},
+   "body": {
+    "date": "1985-11-12"
+   },
+   "strip": [
+    "data.number_analysis.*.plane"
+   ],
+   "response": {
+    "success": true,
+    "message": "success",
+    "data": {
+     "birth_date": "1985-11-12",
+     "grid": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       4,
+       0
+      ]
+     ],
+     "present_numbers": [
+      1,
+      2,
+      5
+     ],
+     "missing_numbers": [
+      3,
+      4,
+      6
+     ],
+     "repeated_numbers": [
+      1
+     ],
+     "plane_analysis": {
+      "mental_plane": {
+       "numbers": [
+        4,
+        9,
+        2
+       ],
+       "description": "Top row 4-9-2: thinking, planning and memory",
+       "complete": false
+      },
+      "emotional_plane": {
+       "numbers": [
+        3,
+        5,
+        7
+       ],
+       "description": "Middle row 3-5-7: feelings, sensitivity and inner balance",
+       "complete": false
+      },
+      "practical_plane": {
+       "numbers": [
+        8,
+        1,
+        6
+       ],
+       "description": "Bottom row 8-1-6: practical, material and physical life",
+       "complete": false
+      },
+      "thought_plane": {
+       "numbers": [
+        4,
+        3,
+        8
+       ],
+       "description": "Left column 4-3-8: ideas and the planning of action",
+       "complete": false
+      },
+      "will_plane": {
+       "numbers": [
+        9,
+        5,
+        1
+       ],
+       "description": "Center column 9-5-1: willpower and determination",
+       "complete": true
+      },
+      "action_plane": {
+       "numbers": [
+        2,
+        7,
+        6
+       ],
+       "description": "Right column 2-7-6: carrying plans into action",
+       "complete": false
+      },
+      "diagonal_4_5_6": {
+       "numbers": [
+        4,
+        5,
+        6
+       ],
+       "description": "Diagonal 4-5-6 (top-left to bottom-right)",
+       "complete": false
+      },
+      "diagonal_2_5_8": {
+       "numbers": [
+        2,
+        5,
+        8
+       ],
+       "description": "Diagonal 2-5-8 (top-right to bottom-left)",
+       "complete": true
+      },
+      "golden_yod": {
+       "numbers": [
+        3,
+        5,
+        7
+       ],
+       "description": "Deprecated: same line as the emotional plane (middle row 3-5-7), not a diagonal. Use emotional_plane.",
+       "complete": false
+      },
+      "silver_yod": {
+       "numbers": [
+        1,
+        5,
+        9
+       ],
+       "description": "Deprecated: same line as the will plane (center column 9-5-1), not a diagonal. Use will_plane.",
+       "complete": true
+      }
+     },
+     "number_analysis": {
+      "1": {
+       "count": 4,
+       "plane": "mental",
+       "lo_shu_plane": "practical",
+       "trait": "Communication & confidence",
+       "status": "strong",
+       "note": "Highly expressive and confident."
+      },
+      "2": {
+       "count": 1,
+       "plane": "mental",
+       "lo_shu_plane": "mental",
+       "trait": "Intuition & sensitivity",
+       "status": "present",
+       "note": "Intuition & sensitivity"
+      },
+      "3": {
+       "count": 0,
+       "plane": "mental",
+       "lo_shu_plane": "emotional",
+       "trait": "Memory & intellect",
+       "status": "missing",
+       "note": "Memory issues; mental blocks."
+      },
+      "4": {
+       "count": 0,
+       "plane": "physical",
+       "lo_shu_plane": "mental",
+       "trait": "Practicality & hard work",
+       "status": "missing",
+       "note": "Lack of patience; avoids manual work."
+      },
+      "5": {
+       "count": 1,
+       "plane": "physical",
+       "lo_shu_plane": "emotional",
+       "trait": "Emotional balance (center)",
+       "status": "present",
+       "note": "Emotional balance (center)"
+      },
+      "6": {
+       "count": 0,
+       "plane": "physical",
+       "lo_shu_plane": "practical",
+       "trait": "Creativity & vision",
+       "status": "missing",
+       "note": "Difficulty visualizing goals."
+      },
+      "7": {
+       "count": 0,
+       "plane": "spiritual",
+       "lo_shu_plane": "emotional",
+       "trait": "Sacrifice & learning",
+       "status": "missing",
+       "note": "Fear of loss; attachment issues."
+      },
+      "8": {
+       "count": 1,
+       "plane": "spiritual",
+       "lo_shu_plane": "practical",
+       "trait": "Wisdom & organization",
+       "status": "present",
+       "note": "Wisdom & organization"
+      },
+      "9": {
+       "count": 1,
+       "plane": "spiritual",
+       "lo_shu_plane": "mental",
+       "trait": "Ambition & idealism",
+       "status": "present",
+       "note": "Ambition & idealism"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,5 +1,27 @@
 # CHANGELOG
 
+## 0.21.0 — 2026-12-17
+
+Generated from the API spec that ships with this release. The answers do not
+change.
+
+A minor release, not a patch: the types of these fields change (they can
+now be missing), so typed code that reads them may need a check.
+
+### Fixed
+
+- **Types for the old fields.** These are now optional (`?`), so code
+  written against the types handles their absence:
+  - `breakdown` on `matchmaking`, `matchmakingDashakoot`,
+    `matchmakingPorutham` and `matchmakingThirumanaPorutham`, and
+    `max_per_koota` on `matchmakingDashakoot`. Use `kootas`, `poruthams`
+    and `koota_max`.
+  - `origins` on every crystal answer. It has no replacement.
+  - `plane` on each Lo Shu number (`loShu`). It is still sent.
+- The SDK does not check answers at run time, so calls did not fail before;
+  only the types said these fields were always there.
+- The old fields now stay until **2027-02-01** (was 2026-12-21).
+
 ## 0.20.0 — 2026-12-09
 
 Generated from the API as deployed on 2026-12-09.
