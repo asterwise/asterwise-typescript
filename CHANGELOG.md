@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## 0.22.0 — 2026-12-19
+
+Generated from the API as deployed on 2026-12-19.
+
+### Changed
+
+- **Dates from 1800 to 2399.** This is the range the calculations cover.
+  The descriptions of `westernMoonPhase`, `westernMoonCalendar` (`year`) and
+  `ayanamsha` say so (was 1-3000 on the moon calls). A date outside it gets
+  a 422 validation error with a clear message.
+- **Porutham and Thirumana Porutham** follow Kalaprakasika (1917). The
+  descriptions say so. See the API changelog for what changed in the
+  answers.
+
+### Added
+
+- `from_date` and `to_date` on `AshtottariRequest`: get only the periods
+  running in a date range, as in Vimshottari.
+- `attribution` on the `geocode` answer: credit for the place data.
+
 ## 0.21.0 — 2026-12-17
 
 Generated from the API spec that ships with this release. The answers do not

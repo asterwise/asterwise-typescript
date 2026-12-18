@@ -3828,6 +3828,18 @@ export type AshtottariRequest = {
      * Depth of sub-periods to return, as in Vimshottari: 1 Maha only, 2 adds Antar, 3 Pratyantar, 4 Sookshma, 5 Prana. Default 2.
      */
     levels?: number;
+    /**
+     * From Date
+     *
+     * Return only periods still running on or after this day (YYYY-MM-DD, UTC), at every level. Leave out to start at birth.
+     */
+    from_date?: string | null;
+    /**
+     * To Date
+     *
+     * Return only periods that have started by the end of this day (YYYY-MM-DD, UTC, inclusive), at every level. Leave out for the whole timeline.
+     */
+    to_date?: string | null;
 };
 
 /**
@@ -9178,6 +9190,12 @@ export type GeocodeResponse = {
      * Disambiguation hint when ambiguous is True.
      */
     tip?: string | null;
+    /**
+     * Attribution
+     *
+     * Credit for the place data the results come from (GeoNames and OpenStreetMap).
+     */
+    attribution?: string | null;
 };
 
 /**
@@ -9229,7 +9247,7 @@ export type GeocodeResult = {
     /**
      * Place Id
      *
-     * Nominatim place ID.
+     * Our id for the place: 'gn:<GeoNames id>' or 'osm:<OpenStreetMap id>'. Stable between data refreshes for the same source record.
      */
     place_id: string;
 };
@@ -12589,7 +12607,7 @@ export type LuckyNumbersApiResponse = {
     /**
      * Lucky Numbers
      *
-     * Lucky numbers, no repeats: first the Life Path, Expression, Soul Urge, Personality and Birth Day (these may be master numbers 11, 22, 33), then digits 1-9 from the birth date in ascending order, topped up with unused digits 1-9 (at most 9 are guaranteed)
+     * Lucky numbers, no repeats: first the Life Path, Expression, Soul Urge, Personality and Birth Day (these may be master numbers 11, 22, 33), then digits 1-9 from the birth date in ascending order, topped up with unused digits 1-9, so the list always has six
      */
     lucky_numbers: Array<number>;
     /**
@@ -15282,7 +15300,7 @@ export type NumerologyProfileResponse = {
     /**
      * Lucky Numbers
      *
-     * Six lucky numbers, no repeats: first the Life Path, Expression, Soul Urge, Personality and Birth Day (these may be master numbers 11, 22, 33), then digits 1-9 from the birth date in ascending order, topped up with unused digits 1-9 (at most 9 are guaranteed)
+     * Six lucky numbers, no repeats: first the Life Path, Expression, Soul Urge, Personality and Birth Day (these may be master numbers 11, 22, 33), then digits 1-9 from the birth date in ascending order, topped up with unused digits 1-9, so the list always has six
      */
     lucky_numbers?: Array<number>;
     /**
@@ -25461,7 +25479,7 @@ export type WesternMoonPhaseData = {
         /**
          * Date
          *
-         * Date in YYYY-MM-DD format, years 1-3000. Defaults to today (UTC).
+         * Date in YYYY-MM-DD format, years 1800-2399. Defaults to today (UTC).
          */
         date?: string | null;
     };
@@ -25525,7 +25543,7 @@ export type WesternMoonCalendarData = {
         /**
          * Year
          *
-         * Year (e.g. 2026), 1-3000. Defaults to the current year (UTC).
+         * Year (e.g. 2026), 1800-2399. Defaults to the current year (UTC).
          */
         year?: number | null;
         /**
@@ -33190,7 +33208,7 @@ export type AyanamshaData = {
         /**
          * Date
          *
-         * Date, YYYY-MM-DD. Omit for today's UTC date.
+         * Date, YYYY-MM-DD, years 1800-2399. Omit for today's UTC date.
          */
         date?: string | null;
     };

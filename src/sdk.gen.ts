@@ -142,6 +142,12 @@ export const ashtakavarga = <ThrowOnError extends boolean = false>(options: Opti
  * - `levels: 2` — returns Maha Dasha with Antar Dasha sub-periods (default)
  * - `levels: 3`–`5` — adds Pratyantar, Sookshma and Prana (same rule at every level)
  *
+ * **Date range:** send `from_date` and/or `to_date` (YYYY-MM-DD, UTC) to get
+ * only the periods running in that range, at every level, as in Vimshottari.
+ * A five-level timeline is many megabytes; one year of it is small.
+ * Levels 4 and 5 count as 3 and 10 calls toward the per-minute limit; with
+ * both dates set no more than 10 years apart they count as 1 (as in Vimshottari).
+ *
  * **Date format:** All dates are returned in DD/MM/YYYY format.
  *
  * **Ayanamsa:** Default is Lahiri; the request's `ayanamsa` is applied.
@@ -1072,7 +1078,7 @@ export const matchmakingPapasamyam = <ThrowOnError extends boolean = false>(opti
 /**
  * Kerala Porutham — 10-Porutham Compatibility
  *
- * Computes all 10 Kerala Poruthams: Dinam, Ganam, Mahendra, Stree Deergha, Yoni, Rasi, Rasiyathipaty, Rajju, Vedha, and Vasya. Rajju and Vedha are absolute vetoes — if either fails the match is prohibited. person1 = groom, person2 = bride.
+ * Computes all 10 Kerala Poruthams: Dinam, Ganam, Mahendra, Stree Deergha, Yoni, Rasi, Rasiyathipaty, Rajju, Vedha, and Vasya. Rules follow Kalaprakasika (tr. N.P. Subramania Iyer, 1917). Rajju and Vedha are vetoes — if either fails the match is prohibited — unless the two Moon signs have the same lord, lords that are friends, or are opposite each other: then a failed Rajju, Vedha, Ganam or Rasi is not counted and its entry names the reason in `exception`. person1 = groom, person2 = bride.
  */
 export const matchmakingPorutham = <ThrowOnError extends boolean = false>(options: Options<MatchmakingPoruthamData, ThrowOnError>): RequestResult<MatchmakingPoruthamResponses, MatchmakingPoruthamErrors, ThrowOnError> => (options.client ?? client).post<MatchmakingPoruthamResponses, MatchmakingPoruthamErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -1087,7 +1093,7 @@ export const matchmakingPorutham = <ThrowOnError extends boolean = false>(option
 /**
  * Thirumana Porutham (12 Poruthams)
  *
- * Computes the 12 Tamil Thirumana Poruthams: the 10 standard Poruthams plus Nadi and Varna, with Tamil names. Includes Rajju severity classification (Siro=most severe to Pada=least severe). Rajju and Vedha are absolute vetoes. person1 = groom, person2 = bride.
+ * Computes the 12 Tamil Thirumana Poruthams: the 10 standard Poruthams plus Nadi and Varna, with Tamil names. Includes Rajju severity classification (Siro=most severe to Pada=least severe). The 10 follow Kalaprakasika (1917). Rajju and Vedha are vetoes unless the book's sign-lord exception holds (same lord, friendly lords or opposite Moon signs). person1 = groom, person2 = bride.
  */
 export const matchmakingThirumanaPorutham = <ThrowOnError extends boolean = false>(options: Options<MatchmakingThirumanaPoruthamData, ThrowOnError>): RequestResult<MatchmakingThirumanaPoruthamResponses, MatchmakingThirumanaPoruthamErrors, ThrowOnError> => (options.client ?? client).post<MatchmakingThirumanaPoruthamResponses, MatchmakingThirumanaPoruthamErrors, ThrowOnError>({
     security: [{ scheme: 'bearer', type: 'http' }],
