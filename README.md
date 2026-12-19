@@ -66,7 +66,7 @@ Get a free API key at [asterwise.com](https://asterwise.com).
 
 - **Classical interpretation text** alongside the calculations on chart endpoints (natal chart, dasha, yogas, doshas)
 - **5-level Vimshottari Dasha** (Maha → Antar → Pratyantar → Sookshma → Prana) — most APIs return two
-- **Rajju and Vedha as hard vetoes** in matchmaking — not just point scores
+- **Rajju and Vedha beside the score** in matchmaking, with the classical sign-lord exception applied, never folded into the points
 - **HMAC-signed responses** for auditability
 - **Panchanga as printed panchangs show it**: every tithi, nakshatra, yoga and karana of the day with start and end times, the festival and vrat calendar, and muhurta search with exact ISO times
 - **Typed responses** for every operation, generated from the OpenAPI document
