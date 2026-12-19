@@ -3535,6 +3535,12 @@ export type AshtakavargaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -3823,6 +3829,12 @@ export type AshtottariRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Levels
      *
      * Depth of sub-periods to return, as in Vimshottari: 1 Maha only, 2 adds Antar, 3 Pratyantar, 4 Sookshma, 5 Prana. Default 2.
@@ -3915,6 +3927,12 @@ export type AtmakarakaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -4455,6 +4473,12 @@ export type BirthInput = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -5189,6 +5213,12 @@ export type CharDashaRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Cycles
      *
      * Dasha cycles to compute (1-3). K.N. Rao: every cycle repeats the first cycle's signs, order and years.
@@ -5456,6 +5486,12 @@ export type ChartRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Vargas
      *
@@ -5755,7 +5791,7 @@ export type ChoghadiyaResponse = {
 /**
  * CivilDay
  *
- * Windows of the calendar day (local midnight to midnight), for apps that think in civil days.
+ * The calendar day (local midnight to midnight), for apps that think in civil days.
  */
 export type CivilDay = {
     /**
@@ -5794,6 +5830,384 @@ export type CivilDay = {
             [key: string]: unknown;
         }>;
     };
+    /**
+     * Tithis
+     *
+     * Every tithi that overlaps this civil day, in time order, including the ones that end before sunrise. Start and end are the tithi's own, so the first may begin the day before and the last may end the day after. No at_sunrise, is_kshaya or is_vriddhi: those compare a tithi with one sunrise; the sunrise answer has them.
+     */
+    tithis?: Array<CivilDayTithi> | null;
+    /**
+     * Nakshatras
+     *
+     * Every nakshatra that overlaps this civil day, as for tithis; padas are those that overlap the day.
+     */
+    nakshatras?: Array<CivilDayNakshatra> | null;
+    /**
+     * Yogas
+     *
+     * Every yoga that overlaps this civil day, as for tithis.
+     */
+    yogas?: Array<CivilDayYoga> | null;
+    /**
+     * Karanas
+     *
+     * Every karana that overlaps this civil day, as for tithis.
+     */
+    karanas?: Array<CivilDayKarana> | null;
+};
+
+/**
+ * CivilDayKarana
+ */
+export type CivilDayKarana = {
+    /**
+     * Start
+     *
+     * Start. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    start: string;
+    /**
+     * End
+     *
+     * End. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    end: string;
+    /**
+     * Start Utc
+     *
+     * Start, ISO 8601 UTC with Z.
+     */
+    start_utc?: string | null;
+    /**
+     * End Utc
+     *
+     * End, ISO 8601 UTC with Z.
+     */
+    end_utc?: string | null;
+    /**
+     * Nature
+     *
+     * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
+     */
+    nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
+     * Number
+     *
+     * 1 to 60 within the lunar month.
+     */
+    number: number;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
+     * Lord
+     */
+    lord?: string | null;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
+    /**
+     * Is Vishti
+     *
+     * Vishti karana, also called Bhadra.
+     */
+    is_vishti: boolean;
+};
+
+/**
+ * CivilDayNakshatra
+ */
+export type CivilDayNakshatra = {
+    /**
+     * Start
+     *
+     * Start. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    start: string;
+    /**
+     * End
+     *
+     * End. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    end: string;
+    /**
+     * Start Utc
+     *
+     * Start, ISO 8601 UTC with Z.
+     */
+    start_utc?: string | null;
+    /**
+     * End Utc
+     *
+     * End, ISO 8601 UTC with Z.
+     */
+    end_utc?: string | null;
+    /**
+     * Nature
+     *
+     * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
+     */
+    nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
+     * Index
+     *
+     * 0 = Ashwini ... 26 = Revati.
+     */
+    index: number;
+    /**
+     * Number
+     *
+     * 1 to 27.
+     */
+    number: number;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
+     * Lord
+     *
+     * Vimshottari lord.
+     */
+    lord: string;
+    /**
+     * Lord Id
+     *
+     * Fixed id of `lord` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    lord_id?: string | null;
+    /**
+     * Lord Label
+     *
+     * `lord` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    lord_label?: string | null;
+    /**
+     * Padas
+     *
+     * Pada changes within the day (single-day endpoint only).
+     */
+    padas?: Array<DayPada> | null;
+};
+
+/**
+ * CivilDayTithi
+ */
+export type CivilDayTithi = {
+    /**
+     * Start
+     *
+     * Start. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    start: string;
+    /**
+     * End
+     *
+     * End. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    end: string;
+    /**
+     * Start Utc
+     *
+     * Start, ISO 8601 UTC with Z.
+     */
+    start_utc?: string | null;
+    /**
+     * End Utc
+     *
+     * End, ISO 8601 UTC with Z.
+     */
+    end_utc?: string | null;
+    /**
+     * Nature
+     *
+     * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
+     */
+    nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
+     * Number
+     *
+     * 1 to 30 (1-15 Shukla, 16-30 Krishna).
+     */
+    number: number;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
+     * Paksha
+     *
+     * Shukla or Krishna.
+     */
+    paksha: string;
+    /**
+     * Paksha Id
+     *
+     * Fixed id of `paksha` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    paksha_id?: string | null;
+    /**
+     * Paksha Label
+     *
+     * `paksha` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    paksha_label?: string | null;
+    /**
+     * Fivefold
+     *
+     * Nanda, Bhadra, Jaya, Rikta or Purna.
+     */
+    fivefold: string;
+    /**
+     * Fivefold Id
+     *
+     * Fixed id of `fivefold` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    fivefold_id?: string | null;
+    /**
+     * Fivefold Label
+     *
+     * `fivefold` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    fivefold_label?: string | null;
+    /**
+     * Is Chidra
+     */
+    is_chidra: boolean;
+};
+
+/**
+ * CivilDayYoga
+ */
+export type CivilDayYoga = {
+    /**
+     * Start
+     *
+     * Start. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    start: string;
+    /**
+     * End
+     *
+     * End. ISO 8601 local time with UTC offset, e.g. 2026-11-06T10:31:09+05:30.
+     */
+    end: string;
+    /**
+     * Start Utc
+     *
+     * Start, ISO 8601 UTC with Z.
+     */
+    start_utc?: string | null;
+    /**
+     * End Utc
+     *
+     * End, ISO 8601 UTC with Z.
+     */
+    end_utc?: string | null;
+    /**
+     * Nature
+     *
+     * auspicious or inauspicious, as a printed panchang labels this kind of window (sought for beginnings, or avoided). Absent on neutral divisions such as horas and day parts. The rule behind the window is in its field description.
+     */
+    nature?: string | null;
+    /**
+     * Nature Label
+     *
+     * `nature` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    nature_label?: string | null;
+    /**
+     * Index
+     */
+    index: number;
+    /**
+     * Number
+     */
+    number: number;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Id
+     *
+     * Fixed id of `name` (see https://docs.asterwise.com/reference/names-and-ids/). Stays the same in every language; store and compare this, not the name.
+     */
+    id?: string | null;
+    /**
+     * Label
+     *
+     * `name` in the answer's language (see https://docs.asterwise.com/reference/names-and-ids/). Only in answers asked for in a language other than English; show it to people, never store or compare it.
+     */
+    label?: string | null;
+    /**
+     * Is Inauspicious
+     */
+    is_inauspicious: boolean;
 };
 
 /**
@@ -6753,6 +7167,12 @@ export type DashaRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Levels
      *
      * Depth of dasha hierarchy to compute (1 to 5)
@@ -6836,6 +7256,12 @@ export type DashaTransitsRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Target Date
      *
@@ -7760,6 +8186,12 @@ export type DivisionalRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Chart Type
      *
      * Return only this divisional chart (e.g. D9). Omit for all standard charts.
@@ -7993,6 +8425,12 @@ export type DoshaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -9082,6 +9520,12 @@ export type GemstoneRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -9312,6 +9756,12 @@ export type GhatChakraRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -9618,6 +10068,12 @@ export type GocharRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Target Date
      *
@@ -9988,6 +10444,12 @@ export type HarshaBalaEntry = {
  * HarshaBalaResponse
  */
 export type HarshaBalaResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Birth Time Provided
      *
@@ -10773,6 +11235,12 @@ export type IshtaDevtaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -10994,12 +11462,24 @@ export type KpBirthRequest = {
      * Ignored: KP always uses the Krishnamurti (KP) ayanamsa. Accepted so requests that send it keep working.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
  * KPChartResponse
  */
 export type KpChartResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Birth Time Provided
      *
@@ -11254,7 +11734,7 @@ export type KpPlanet = {
     /**
      * Is Retrograde
      *
-     * True when the longitude speed is negative. Rahu and Ketu are the mean node, which is always retrograde.
+     * True when the longitude speed is negative. Rahu and Ketu follow node_type: the mean node (the default) is always retrograde; the true node is retrograde on most days but moves forward for a few days at a time.
      */
     is_retrograde: boolean;
     /**
@@ -11490,6 +11970,12 @@ export type KpRulingPlanetsResponse = {
  */
 export type KpSignificatorsResponse = {
     /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Birth Time Provided
      *
      * Always true: this endpoint requires the birth time and has no sunrise fallback, so house, Ascendant and Moon-dependent results use the time you sent.
@@ -11690,6 +12176,12 @@ export type LalKitabAnnualChartRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Age
      *
      * Year of life, 1-120: from birth to the first birthday is year 1, so a person with 43 full years is in year 44.
@@ -11701,6 +12193,12 @@ export type LalKitabAnnualChartRequest = {
  * LalKitabAnnualChartResponse
  */
 export type LalKitabAnnualChartResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * System
      */
@@ -11844,6 +12342,12 @@ export type LalKitabAscendant = {
  * LalKitabChartResponse
  */
 export type LalKitabChartResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * System
      */
@@ -12180,6 +12684,12 @@ export type LalKitabPlanetRemedy = {
  */
 export type LalKitabRemediesResponse = {
     /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * System
      */
     system: string;
@@ -12342,6 +12852,12 @@ export type LalKitabRequest = {
      * Sidereal ayanamsa used to cast the birth chart: lahiri (default), raman or kp. Tropical is rejected: Lal Kitab starts from the sidereal Indian chart.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -12714,6 +13230,12 @@ export type LunarReturnRequest = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * After Date
      *
@@ -14136,6 +14658,12 @@ export type NakshatraPredictionRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Target Date
      *
      * Date for the prediction day; defaults to today
@@ -14495,6 +15023,12 @@ export type NameOnlyRequest = {
  * NatalCrystalContext
  */
 export type NatalCrystalContext = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Lagna Sign
      *
@@ -14886,6 +15420,12 @@ export type NatalCrystalRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -14968,6 +15508,12 @@ export type NatalRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Include Interpretation
      *
      * Whether to include planet-in-house interpretation layer
@@ -14979,6 +15525,12 @@ export type NatalRequest = {
  * NatalResponse
  */
 export type NatalResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Planets
      *
@@ -15522,9 +16074,15 @@ export type PanchangaRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Day
      *
-     * sunrise (default): the panchanga day runs from this date's sunrise to the next. civil: also return civil_day, the windows that fall between local midnight and midnight of this date, for calendar-day apps. The sunrise-day fields are unchanged.
+     * sunrise (default): the panchanga day runs from this date's sunrise to the next. civil: also return civil_day, the windows and the tithis, nakshatras, yogas and karanas that fall between local midnight and midnight of this date, for calendar-day apps. The sunrise-day fields are unchanged.
      */
     day?: 'sunrise' | 'civil';
 };
@@ -16156,6 +16714,12 @@ export type PitruDoshaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -17109,6 +17673,12 @@ export type PlanetaryReturnRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Planet
      *
      * Planet name for the return chart
@@ -17570,12 +18140,24 @@ export type PrashnaRequest = {
      * Ayanamsa system: lahiri (default), raman, kp, or tropical for a zero offset, as on every other chart endpoint
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
  * PrashnaResponse
  */
 export type PrashnaResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Ayanamsa
      */
@@ -17806,6 +18388,12 @@ export type ProfectionsRequest = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * House System
      *
@@ -18064,6 +18652,12 @@ export type ProgressionRequest = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Target Date
      *
@@ -18580,6 +19174,12 @@ export type RemediesRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Top N
      *
      * Max planets to prescribe remedies for (1-9)
@@ -19008,6 +19608,12 @@ export type SadeSatiRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Check Date
      *
      * Date to check Sade Sati status. Defaults to today. Format: YYYY-MM-DD
@@ -19205,6 +19811,12 @@ export type SahamEntry = {
  * SahamResponse
  */
 export type SahamResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Birth Time Provided
      *
@@ -19852,6 +20464,12 @@ export type SolarReturnRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Year
      *
      * Year for the solar return (e.g. 2026)
@@ -20023,6 +20641,12 @@ export type StrengthRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -20569,6 +21193,12 @@ export type TarabalaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Target Date
      *
@@ -21337,12 +21967,24 @@ export type TransitsRequest = {
      * Zodiac for the sign changes. lahiri (default), raman and kp are sidereal ayanamsas (Vedic). tropical is the Western zodiac with no ayanamsa, so ingresses become Western sign changes (Sun into Aries at the March equinox, Moon sign changes every ~2.5 days). Station moments do not depend on this; only their reported longitude does.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
  * TransitsResponse
  */
 export type TransitsResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Zodiac
      *
@@ -21781,6 +22423,12 @@ export type VarshaphalRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Target Year
      *
      * Varshaphal year, e.g. 2026: the solar return nearest the birthday in this year (in UT it can fall the day before or after the birthday, or on 31 December for a 1 January birthday). Each year gives a different return. Must not be before the birth year.
@@ -21792,6 +22440,12 @@ export type VarshaphalRequest = {
  * VarshaphalResponse
  */
 export type VarshaphalResponse = {
+    /**
+     * Node Type
+     *
+     * Lunar node used for Rahu and Ketu in this answer: "mean" or "true" (the request's node_type).
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Birth Time Provided
      *
@@ -22001,6 +22655,12 @@ export type VedicDailyFactorsRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * Target Date
      *
      * Day to read (YYYY-MM-DD, civil day in target_timezone). Defaults to today in the birth timezone.
@@ -22160,6 +22820,12 @@ export type VedicEventsRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Target Latitude
      *
@@ -22604,6 +23270,12 @@ export type WesternBirthInput = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -22736,6 +23408,12 @@ export type WesternChartRequest = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * House System
      *
@@ -22890,6 +23568,12 @@ export type WesternDailyFactorsRequest = {
      * Ignored on Western endpoints: positions are always tropical (no ayanamsa). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * House System
      *
@@ -23395,6 +24079,12 @@ export type WesternEventsRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * House System
      *
      * Natal house system for the Ascendant and MC.
@@ -23880,6 +24570,12 @@ export type WesternNatalRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * House System
      *
      * House system for Western natal chart. Placidus is the modern default. Koch is the second most popular. Equal and Whole Sign are sign-based systems.
@@ -24204,6 +24900,12 @@ export type WesternTransitRequest = {
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
     /**
+     * Node Type
+     *
+     * Ignored on Western endpoints: Western answers name their nodes themselves (north_node_mean, north_node_true). Accepted so one birth object can be sent to Vedic and Western endpoints alike.
+     */
+    node_type?: 'mean' | 'true';
+    /**
      * House System
      *
      * House system for the natal houses that transiting planets are placed in (natal_house on each transit planet). Same choices as the natal chart; Placidus is the default.
@@ -24466,6 +25168,12 @@ export type YogaRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
 };
 
 /**
@@ -24683,6 +25391,12 @@ export type YoginiRequest = {
      * Sidereal ayanamsa mode used in calculations
      */
     ayanamsa?: 'lahiri' | 'raman' | 'kp' | 'tropical';
+    /**
+     * Node Type
+     *
+     * Lunar node for Rahu and Ketu: "mean" (the mean node, the default) or "true" (the true, osculating node). Ketu is always exactly opposite Rahu. One value applies to every calculation in the request.
+     */
+    node_type?: 'mean' | 'true';
     /**
      * Levels
      *
@@ -27453,7 +28167,7 @@ export type PanchangaGetData = {
         /**
          * Day
          *
-         * civil also returns civil_day: the windows between local midnight and midnight.
+         * civil also returns civil_day: the windows, tithis, nakshatras, yogas and karanas between local midnight and midnight.
          */
         day?: 'sunrise' | 'civil';
     };

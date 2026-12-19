@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 0.23.0 — 2026-12-19
+
+Generated from the API as deployed on 2026-12-19. Everything new is
+optional, so existing code keeps working.
+
+### Added
+
+- **`node_type` on every Vedic request: `"mean"` (default) or `"true"`.**
+  It picks the lunar node used for Rahu and Ketu in the whole calculation.
+  Answers carry `node_type`, the node that was used. Western requests accept
+  the field; Western answers do not use it.
+- **Calendar-day lists in `CivilDay`** (Panchanga with `day: "civil"`):
+  `tithis`, `nakshatras`, `yogas` and `karanas`, each with its own start and
+  end, covering local midnight to midnight. New types: `CivilDayTithi`,
+  `CivilDayNakshatra`, `CivilDayYoga`, `CivilDayKarana`.
+
 ## 0.22.0 — 2026-12-19
 
 Generated from the API as deployed on 2026-12-19.
