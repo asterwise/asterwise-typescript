@@ -9,7 +9,8 @@ optional, so existing code keeps working.
 
 - **`node_type` on every Vedic request: `"mean"` (default) or `"true"`.**
   It picks the lunar node used for Rahu and Ketu in the whole calculation.
-  Answers carry `node_type`, the node that was used. Western requests accept
+  Natal, KP, Lal Kitab,
+  Varshaphal, Prashna and transit answers carry `node_type`, the node used. Western requests accept
   the field; Western answers do not use it.
 - **Calendar-day lists in `CivilDay`** (Panchanga with `day: "civil"`):
   `tithis`, `nakshatras`, `yogas` and `karanas`, each with its own start and
